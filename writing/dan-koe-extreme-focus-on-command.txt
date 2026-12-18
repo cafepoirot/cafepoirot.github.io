@@ -1,0 +1,1190 @@
+1:"$Sreact.fragment"
+2:I[48245,["7177","static/chunks/app/layout-a4020a707966f3ad.js"],"ThemeProvider"]
+3:I[92233,["7177","static/chunks/app/layout-a4020a707966f3ad.js"],"default"]
+4:I[48350,[],""]
+5:I[11412,[],""]
+6:I[43714,["4345","static/chunks/app/not-found-d958f5a82c6bd60e.js"],"default"]
+7:I[74646,["6711","static/chunks/6711-28504c068f3cc299.js","3814","static/chunks/app/writing/layout-8a1925e3e456474e.js"],"default"]
+9:I[96727,[],"OutletBoundary"]
+b:I[14038,[],"AsyncMetadataOutlet"]
+d:I[96727,[],"ViewportBoundary"]
+f:I[96727,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[92950,[],""]
+:HL["/_next/static/media/8760c4774489e4ba-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0dfb7953300d8ee7.css","style"]
+:HL["/_next/static/css/d3281eaf3cab9132.css","style"]
+:HL["/_next/static/css/f18ff65194ef1f2e.css","style"]
+:HL["/_next/static/css/6a64424697caf6b1.css","style"]
+0:{"P":null,"b":"RhEB2yPOoc1b5btCK1n8n","p":"","c":["","writing","dan-koe-extreme-focus-on-command"],"i":false,"f":[[["",{"children":["writing",{"children":[["slug","dan-koe-extreme-focus-on-command","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0dfb7953300d8ee7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d3281eaf3cab9132.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"jialin's RSS Feed","href":"https://jialin00.com/rss.xml"}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/fav.svg"}],["$","link",null,{"rel":"apple-touch-icon","sizes":"180x180","href":"/apple-touch-icon-180x180.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href=\"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap\";document.head.appendChild(l)})()"}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap"}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org/\",\"@type\":\"WebSite\",\"name\":\"jialin00.com\",\"author\":{\"@type\":\"Person\",\"name\":\"JiaLin Huang\"},\"datePublished\":\"2022-05-17\",\"description\":\"Exploring web technologies, cloud computing, and AWS, while integrating philosophical perspectives. We examine technological advancements and their impact on human understanding, emphasizing the essential role of philosophy in tech-driven life.\",\"keywords\":\"cloud, cicd, Nextjs, philosophy, simplification\"}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]]}],{"children":["writing",["$","$1","c",{"children":[null,[["$","$L7",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]]}],{"children":[["slug","dan-koe-extreme-focus-on-command","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f18ff65194ef1f2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6a64424697caf6b1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"}]]
+a:null
+13:I[40248,["7654","static/chunks/7654-d69a5f0032edda0c.js","5851","static/chunks/app/writing/%5Bslug%5D/page-df2ea9d466ee5461.js"],"MdDoc"]
+14:T10365,<ul>
+<li>原題：Full guide: how to unlock extreme focus on command</li>
+<li>作者：Dan Koe（@thedankoe），X 長文，發文日 2026 年 1 月 18 日</li>
+<li>原文連結：<a href="https://x.com/thedankoe/status/2012956603297964167">https://x.com/thedankoe/status/2012956603297964167</a></li>
+<li>依據：api.fxtwitter.com 回傳的文章全文</li>
+<li>小字是英文原文，下一行是中文。原文的錯照原樣保留，用螢光筆標出來，說明放在文末註腳；中文照原文翻，不修正</li>
+</ul>
+<hr>
+<p><img src="https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-cover.webp" alt="原文封面圖"><br>
+<small>credit to Dan Koe（@thedankoe）</small></p>
+<p><small>You haven't experienced anything near what you're capable of.</small><br>
+你經歷過的，還遠遠不到你能力所及的程度。</p>
+<p><small>And if you learn how to unlock that power, you can do what most people consider impossible.</small><br>
+如果你學會怎麼解鎖那股力量，你就能做到多數人認為不可能的事。</p>
+<p><small>Unfortunately, most people have the idea of success completely backward.</small><br>
+可惜的是，多數人對成功的想像完全是反過來的。</p>
+<p><small>They think they need to grind for 12 hours a day like their favorite entrepreneur to see any form of result.</small><br>
+他們以為要像自己崇拜的創業家那樣，每天拚 12 個小時，才會看到一點成果。</p>
+<p><small>The reality is, you have responsibilities. I get it. Some of you can't just magically scrape back time. You may have a job, kids, spouse. Those things are important. Meaning, you probably have one hour a day you can put toward a better future.</small><br>
+現實是，你有責任要扛。我懂。有些人沒辦法變魔術似地把時間擠回來。你可能有工作、有小孩、有另一半，這些都很重要。也就是說，你每天大概只有一個小時，可以投資在更好的未來上。</p>
+<p><small>And that's a great thing, because you can drastically change your life in 365 hours.</small><br>
+這其實挺好的，因為 365 個小時就足以大幅改變你的人生。</p>
+<p><small>One hour a day.</small><br>
+每天一小時。</p>
+<p><small>One meaningful project.</small><br>
+一個有意義的專案。</p>
+<p><small>One vision for your future.</small><br>
+一個對未來的願景。</p>
+<p><small>If you can spend 8 hours building someone else's dreams, you can spend 1 hour building your own.</small><br>
+你能花 8 個小時替別人實現夢想，就能花 1 個小時打造自己的。</p>
+<p><small>And if you have more time to spare, even better, but do not think that you "need more time." You need a deep sense of clarity that allows you to make the most of the time you currently have. And you need to feel like your efforts are making a difference in your life.</small><br>
+如果你有更多時間可以用，那更好，但不要以為你「需要更多時間」。你需要的是一種深刻的清晰感，讓你把現有的時間用到最好。你也需要感覺到，自己的努力正在讓人生有所不同。</p>
+<p><small>A pattern I've noticed in successful creatives and CEOs - that didn't sacrifice their life for success - is that they physically worked very little, yet people see them as hard workers. Mentally, they were always thinking, plotting, and scheming. They worked in their mind. And once they were clear on their idea, they executed with speed that others couldn't compete with.</small><br>
+我在一些成功的創作者和 CEO 身上（沒有為了成功犧牲人生的那種）注意到一個模式：他們實際動手的時間很少，可是大家都覺得他們很拚。在腦袋裡，他們一直在想、在盤算、在謀劃。他們的工作是在腦中完成的。一旦想法清楚了，他們執行的速度快到別人跟不上。</p>
+<p><small>Productivity is like fitness, and you wouldn't train 8 hours a day with no food or sleep and expect to make progress. The same applies to the mind.</small><br>
+生產力就像健身。你不會一天練 8 小時、不吃不睡，還期待自己有進步。心智也是一樣。</p>
+<p><small>With that, there are 3 types of work:</small><br>
+基於這一點，工作分成 3 種：</p>
+<ol>
+<li><small>Building – Intense bursts of deep work to bring a project to life, like a product, service, or brand.</small><br><strong>建造</strong>：一陣一陣高強度的深度工作，把一個專案做出來，像是一個產品、一項服務或一個品牌。</li>
+<li><small>Maintenance – Consistent and often repetitive work that you've systemized to keep what you built alive, like marketing or customer service.</small><br><strong>維護</strong>：你已經系統化、穩定而且常常重複的工作，用來讓你建好的東西持續運作，像是行銷或客服。</li>
+<li><small>Recovery – Subconscious work that almost everyone ignores. The rest, leisure, and lack of narrow focused stress that allows breakthrough ideas to form the future of your work.</small><br><strong>恢復</strong>：幾乎所有人都忽略的潛意識工作。休息、閒暇，還有不被狹窄的專注壓力綁住的狀態，讓突破性的想法得以成形，塑造你未來的工作。</li>
+</ol>
+<p><small>Your goal, then, is to build for one hour a day until you are able to pursue what you want full time. Then you start to think about transitioning into maintenance work.</small><br>
+所以你的目標，是每天花一小時建造，直到你能全職追求你想要的東西。到那時，再開始考慮轉向維護型的工作。</p>
+<p><small>But what do you build?</small><br>
+可是要建造什麼？</p>
+<p><small>How do you pierce through the distractions and inner voice that seems to be your enemy?</small><br>
+你要怎麼穿過那些干擾，還有那個好像處處跟你作對的內心聲音？</p>
+<p><small>Where do you find a never-ending source of motivation to show up every day?</small><br>
+你要去哪裡找一個永遠用不完的動力來源，讓自己每天都出現？</p>
+<p><small>The answers to those questions determine much of your life.</small><br>
+這些問題的答案，決定了你人生的一大部分。</p>
+<p><small>I have 6 ideas to share with you on deep productivity. Not just "sit down and do the work" because that's <mark>been ran through</mark> enough and obviously hasn't fixed everyone's problems. You need understanding. We need to dissect the psychology of focus, how distractions work, and finally a protocol you can use to make your one hour a day count.</small><sup><a href="#user-content-fn-1" id="user-content-fnref-1" data-footnote-ref="" aria-describedby="footnote-label">1</a></sup><br>
+關於深度生產力，我有 6 個想法要跟你分享。不只是「坐下來做事」，因為這句話已經<mark>被講到爛了</mark>，而且顯然沒解決大家的問題。你需要的是理解。我們要拆解專注的心理學、干擾怎麼運作，最後給你一套流程，讓你每天那一小時算數。</p>
+<p><small>This will be comprehensive. A complete focus masterclass so you can get 10 books worth of knowledge from one article.</small><br>
+這篇會很完整。一堂完整的專注大師課，讓你從一篇文章拿到 10 本書份量的知識。</p>
+<p><small>My hope is that I leave you with no option but to feel clear on what you want out of life and how to get it.</small><br>
+我希望讀完之後，你別無選擇，只能清楚知道自己想從人生得到什麼，又要怎麼得到。</p>
+<p><small>Because of that, this will be long. All I ask is that you dedicate your full attention. If you don't have the time, bookmark it and come back to it.</small><br>
+也因為這樣，這篇會挺長的。我只要求你全神貫注。如果現在沒時間，先收藏起來，之後再回來讀。</p>
+<p><small>Let's begin.</small><br>
+我們開始吧。</p>
+<h2>I：為什麼坐下來做事這麼難</h2>
+<blockquote>
+<p><small>The optimal state of inner experience is one in which there is order in consciousness. This happens when psychic energy—or attention—is invested in realistic goals, and when skills match the opportunities for action. The pursuit of a goal brings order in awareness because a person must concentrate attention on the task at hand and momentarily forget everything else.</small><br>
+內在經驗的最佳狀態，是意識裡有秩序的狀態。當心理能量，也就是注意力，投注在實際可行的目標上，而且技能跟行動的機會相稱時，這種狀態就會出現。追求一個目標會讓覺知有秩序，因為人必須把注意力集中在眼前的任務上，暫時忘掉其他一切。</p>
+<p><small>– Mihaly Csikszentmihalyi</small><br>
+——米哈里・契克森米哈伊</p>
+</blockquote>
+<p><small>Your mind is a supercomputer running the game of life.</small><br>
+你的心智是一台跑著人生這場遊戲的超級電腦。</p>
+<p><small>Your attention (an incredibly scarce resource), is the RAM.</small><br>
+你的注意力（一種極度稀缺的資源）就是 RAM。</p>
+<p><small>RAM, for the non-technical, means "random access memory." It determines the performance of the computer.</small><br>
+給不懂技術的人：RAM 是「隨機存取記憶體」，它決定電腦的效能。</p>
+<p><small>The more programs and browser tabs you have open, the slower your computer will be. The mind works the same way, but there's one major caveat... you have a threshold for how much your mind can process.</small><br>
+你開的程式和瀏覽器分頁越多，電腦就越慢。心智也是這樣運作，但有一個重要的但書……你的心智能處理的量有上限。</p>
+<p><small>Humans can process around 50 bits of conscious information per second. The unconscious mind can manage about 11 million bits per second (this is for things like walking, sensing, accessing stored habits or patterns), but that's <mark>aside the point</mark>.</small><sup><a href="#user-content-fn-2" id="user-content-fnref-2" data-footnote-ref="" aria-describedby="footnote-label">2</a></sup><br>
+人類每秒大約能處理 50 bits 的意識資訊。潛意識每秒大約能處理 1,100 萬 bits（用在走路、感知、調用存好的習慣或模式這類事情上），不過這<mark>不是重點</mark>。</p>
+<p><small>In other words, when you add it up, you have about 125 billion bits of information to "use up" in your lifetime. That's it. That's your potential. Every single thing you give your attention lowers that number by a small amount. That should terrify you.</small><br>
+換句話說，全部加起來，你這輩子大約有 1,250 億 bits 的資訊可以「用掉」。就這樣。這就是你的潛能。你把注意力給出去的每一件事，都會讓這個數字少一點點。這應該讓你害怕。</p>
+<p><small>Sadly, most people live with multiple high-demand programs running at the same time. It's no wonder they can't focus. Their attention is split between thoughts about regretful past mistakes, thoughts about stressful future tasks, desires for pleasure and entertainment to escape those, and open loops of tasks they were supposed to complete but forgot about (I'm looking at you dudes who forgot to take out the trash).</small><br>
+可悲的是，多數人活著的時候，同時跑著好幾個吃資源的程式。難怪他們沒辦法專注。他們的注意力被拆成好幾塊：對過去錯誤的後悔、對未來任務的壓力、想靠享樂和娛樂逃開這些的渴望，還有本來該做完卻忘了的未完成事項（說的就是你們這些忘記倒垃圾的傢伙）。</p>
+<p><small>The list of distractions goes on, and that's the danger.</small><br>
+干擾的清單還長得很，這就是危險所在。</p>
+<p><small>If you understand entropy, you understand that by doing nothing with your life, it only becomes more chaotic and overwhelming.</small><br>
+如果你懂熵，你就會懂：什麼都不做，你的人生只會變得更混亂、更讓人喘不過氣。</p>
+<p><small>You don't stay the same.</small><br>
+你不會維持原樣。</p>
+<p><small>You dig yourself deeper into a rut without trying.</small><br>
+你不用費力，就會把自己挖進更深的車轍裡。</p>
+<p><small>The good life demands consistent effort toward your own goals. You know the feeling. When everything aligns and you enter a blur of fulfilling work. I want to show you how to replicate it.</small><br>
+好的人生需要持續朝自己的目標努力。你知道那種感覺：一切都對上了，你進入一段充實到時間都模糊掉的工作狀態。我想讓你知道怎麼重現它。</p>
+<p><small>Entropy, for those wondering, is one of the most fundamental principles in physics. The simple version is that there are vastly more ways for things to be disorganized than organized, so systems naturally tend toward messier and often more chaotic states. Energy needs to be put into keeping things ordered.</small><br>
+給好奇的人：熵是物理學最基本的原理之一。簡單版是，事物變亂的方式遠比保持整齊的方式多，所以系統自然會往更亂、常常也更混沌的狀態走。要維持秩序，就得投入能量。</p>
+<p><small>As an everyday example, if you don't put energy into maintaining your bookshelf, books will end up all over your house, at your friend's house, and in places you didn't think they could end up. The longer you go without organizing your shelf, the more effort it will take when you finally decide to.</small><br>
+舉個日常的例子：如果你不花力氣整理書架，書會散落在家裡各處、朋友家，還有你想都想不到的地方。你越久不整理書架，等你終於決定要整理時，要花的力氣就越大。</p>
+<p><small>Further, if you don't put effort into cleaning your room, it will slowly get messier and messier until you're late for work because your good socks are under a pizza box from last week.</small><br>
+再來，如果你不花力氣打掃房間，它會慢慢越來越亂，亂到你上班遲到，因為你那雙好襪子壓在上週的披薩盒底下。</p>
+<p><small>Psychic entropy (or the mind tending toward disorder) can then be a useful metaphor to view focus and distractions through. This can be useful for creativity, as we will learn when we talk about a better type of routine, but when it comes to focused work, it's obvious why you can't laser in on one thing.</small><br>
+所以，心理熵（也就是心智往失序走的傾向）是一個挺好用的比喻，可以拿來看專注和干擾。等我們談到一種更好的作息時會講到，這對創意其實有幫助；但說到專注工作，你為什麼沒辦法盯死一件事，原因就很明顯了。</p>
+<p><small>You aren't productive because you don't have clarity.</small><br>
+你沒有生產力，是因為你不夠清楚。</p>
+<p><small>You don't have clarity because you allow your attention to drift toward one distraction, and before you know it, your mind is like the end of a frat party. People passed out everywhere and you don't even know where to start cleaning.</small><br>
+你不夠清楚，是因為你放任注意力飄向一個干擾，回過神來，你的腦袋已經像兄弟會派對散場後的現場：到處都是醉倒的人，你連要從哪裡開始收拾都不知道。</p>
+<p><small>The good thing is that the solution is simple, but powerful.</small><br>
+好消息是，解法很簡單，而且有力。</p>
+<h2>II：怎麼隨時解鎖瘋狂的專注力</h2>
+<p><img src="https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-i1.webp" alt="挑戰與技能的心流象限圖"><br>
+<small>credit to Dan Koe（@thedankoe）</small></p>
+<p><small>Clarity, importance, and urgency.</small><br>
+清晰、重要、急迫。</p>
+<p><small>Those are the critical ingredients that prevent distractions from penetrating your mind. Those are the requirements needed for deep focused work.</small><br>
+這三樣是讓干擾鑽不進你腦袋的關鍵成分，也是深度專注工作的必要條件。</p>
+<ul>
+<li><small>To gain clarity, you need to choose a task that is challenging enough to be novel.</small><br>要得到清晰，你得選一個有挑戰性、挑戰到讓你覺得新鮮的任務。</li>
+<li><small>If that task overwhelms you, you need to break the task down into sub-goals that you do have clarity on. Then, you execute and acquire the skill that allows you to continue moving to the main task.</small><br>如果那個任務讓你招架不住，就把它拆成你確實清楚的子目標。然後去執行，學到讓你能繼續往主任務前進的技能。</li>
+<li><small>For you to find something important, you need to fully understand (1) where your life will end up without achieving the goal and (2) what your potential could be if you achieved the goal.</small><br>要讓一件事對你來說重要，你得完全理解兩件事：(1) 沒達成這個目標，你的人生會走到哪裡；(2) 達成這個目標，你的潛力可以到哪裡。</li>
+</ul>
+<p><small>Urgency is what gets you to sit down and work right now rather than later, but we'll discuss the exact protocol for all of this in a few paragraphs.</small><br>
+急迫感讓你現在就坐下來工作，而不是等一下。不過這一切的具體流程，我們再過幾段會講。</p>
+<p><small>The simplest formula for reaching the flow state, or the most optimal state of experience, is to ensure that the challenge you are taking on is just barely above your skill level.</small><br>
+進入心流（也就是最佳的經驗狀態）最簡單的公式，是確保你接下的挑戰，只比你的技能水準高一點點。</p>
+<p><small>Because think about it.</small><br>
+因為你想想看。</p>
+<p><small>If the challenge of a goal is too high for your skill level, you get anxious. If the challenge is too low, you get bored. In a video game, you wouldn't fight a level 100 character when you are a level 1. It wouldn't be fun, obviously.</small><br>
+目標的挑戰太高、超出你的技能，你會焦慮；挑戰太低，你會無聊。玩電玩的時候，你不會在 1 級時去打 100 級的角色。那顯然不好玩。</p>
+<p><small>Imagine you're at a job. The work is repetitive and doesn't challenge you in the slightest. You get bored, and that boredom leads to self-centeredness. Your focus breaks and you start to think of better things you could be doing.</small><br>
+想像你在上班。工作重複，一點挑戰性都沒有。你覺得無聊，而無聊會讓你變得以自我為中心。你的專注斷掉，開始想著自己本來可以去做的更好的事。</p>
+<p><small>Now imagine you're forced to speak in front of a thousand people. You haven't practiced before. It's overwhelming, so you become anxious. That anxiety leads to self-consciousness. Your focus turns inward and negative thoughts flood your mind about how you aren't good enough.</small><br>
+再想像你被迫在一千個人面前演講。你從沒練習過。這讓你招架不住，所以你焦慮。焦慮讓你變得在意自己的樣子。你的注意力轉向內在，腦中湧進一堆「我不夠好」的負面念頭。</p>
+<p><small>But these aren't always a bad thing.</small><br>
+但這些不一定是壞事。</p>
+<p><small>They are only the enemies when you are trying to focus. And that's just it... People aren't focused on the tasks that will actually create the life they want. They get stuck in "doing mode" (a narrow state of stress that prevents you from registering ideas or opportunities that could change your life) and feel like they are worthless if they aren't being productive, because society has convinced them that productivity is the highest value.</small><br>
+只有在你想專注的時候，它們才是敵人。重點就在這裡……大家專注的，並不是真正能創造他們想要的人生的那些任務。他們卡在「做事模式」裡（一種狹窄的壓力狀態，會讓你察覺不到可能改變人生的想法或機會），而且一沒有生產力就覺得自己沒價值，因為社會說服了他們：生產力是最高的價值。</p>
+<p><small>Boredom, in fact, can be a gateway to novelty.</small><br>
+事實上，無聊可以是通往新鮮事物的入口。</p>
+<p><small>Anxiety can very well be the chaos you need for ultimate creativity.</small><br>
+焦慮也很可能正是你發揮極致創意所需要的混亂。</p>
+<p><small>Your inability to sit in a room alone is likely the source of most of your problems.</small><br>
+你沒辦法獨自待在一個房間裡，這大概就是你大部分問題的根源。</p>
+<p><small>So what's missing?</small><br>
+那到底少了什麼？</p>
+<p><small>The answer lies in the fact that everyone works too much.</small><br>
+答案在於：每個人都工作得太多了。</p>
+<h2>III：極度成功的創作者怎麼安排一天</h2>
+<blockquote>
+<p><small>Fill your brain in the afternoons with books, learning, and socialization</small><br>
+下午，用書、學習和社交把腦袋填滿</p>
+<p><small>Empty your brain before bed with journaling, planning, and meditation</small><br>
+睡前，用寫日記、做計畫和冥想把腦袋清空</p>
+<p><small>Use your brain in the morning with creation, output, and focus</small><br>
+早上，用創作、產出和專注把腦袋用起來</p>
+</blockquote>
+<p><small>I've always had some form of aversion toward Western work culture.</small><br>
+我對西方的工作文化，一直有某種反感。</p>
+<ul>
+<li><small>80-hour work weeks</small><br>一週工作 80 小時</li>
+<li><small>High-pressure environments</small><br>高壓環境</li>
+<li><small>Little time for rest and recovery</small><br>幾乎沒時間休息和恢復</li>
+</ul>
+<p><small>It never seemed "right" to me. It was mechanical. Robotic. Soulless. Why would I work on something I dislike, for people I dislike, knowing that my actions don't contribute to my future? Because if they did, I wouldn't have a problem working, because it wouldn't feel like work.</small><br>
+我從來不覺得那是「對的」。它很機械、像機器人、沒有靈魂。我為什麼要替我不喜歡的人，做我不喜歡的事，還明知道我做的事對我的未來沒有貢獻？因為如果有貢獻，我工作起來就不會有問題，因為那感覺不像工作。</p>
+<p><small>Most people wear overwork as a badge of honor.</small><br>
+多數人把過勞當成榮譽勳章戴在身上。</p>
+<p><small>But the artists, creatives, and visionaries we actually remember aren't participating in that imaginary race.</small><br>
+可是我們真正記得的那些藝術家、創作者和遠見者，都沒有參加那場想像出來的賽跑。</p>
+<p><small>The ancient Greeks, as an example, saw rest as a gift. It was the pinnacle of civilized life. Almost every ancient society recognized that both work and rest were necessary for a good life. One provided the means to live, the other gave meaning to life. It wasn't until industrialization that 9-5 jobs even became a thing, and now we can't imagine our lives any other way. Before that, most people were self-employed farmers and artisans. They directed their own work, which is going to be a critical decision one must make as AI continues to accelerate the automation of jobs.</small><br>
+舉例來說，古希臘人把休息看成一種恩賜，那是文明生活的頂點。幾乎每個古代社會都承認，工作和休息都是好生活不可少的：一個提供活下去的手段，一個賦予生活意義。直到工業化，朝九晚五的工作才出現，而現在我們已經想像不出別種過日子的方式。在那之前，多數人是自雇的農夫和工匠，自己決定自己的工作。隨著 AI 持續加速讓工作自動化，這會是每個人都得做的關鍵決定。</p>
+<p><small>When we reverse engineer the lifestyles of highly successful creatives, we see the same pattern.</small><br>
+當我們回頭拆解極度成功的創作者怎麼過生活，會看到同樣的模式。</p>
+<p><img src="https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-i2.webp" alt="著名創作者的每日作息表"><br>
+<small>credit to Dan Koe（@thedankoe）</small></p>
+<p><small>They didn't grind 16 hours a day (well, sometimes they did, but it was because they chose to, not because they were forced to, massive difference).</small><br>
+他們沒有每天拚 16 個小時（好啦，有時候會，但那是因為他們自己選擇，不是被逼的，這兩者天差地遠）。</p>
+<p><small>In fact, most of their time was spent in leisure, yet they contributed some of the most important ideas to society that have impacted our lives today. They lounged by the pool, played tennis, or paced the grounds of the Apple campus because they were one of the few people who realized what happens in the brain while at rest. That's when their best "work" was done.</small><br>
+事實上，他們大部分的時間都花在閒暇上，卻為社會貢獻了一些最重要、影響到我們今天生活的想法。他們在泳池邊躺著、打網球，或是在 Apple 園區裡來回踱步，因為他們是少數明白大腦在休息時會發生什麼事的人。他們最好的「工作」，就是在那時候完成的。</p>
+<p><small>(By the way, when I say "rest," I don't mean bubblebaths and wine. Most people use cheap pleasures as an escape from the life they hate and call it rest.)</small><br>
+（順帶一提，我說的「休息」不是泡泡浴配紅酒。多數人用廉價的享樂逃離自己討厭的生活，然後把這叫做休息。）</p>
+<p><small>Rest occurs when focus shifts inward.</small><br>
+當注意力轉向內在，休息才會發生。</p>
+<p><small>When you stop focusing on external tasks, your brain automatically shifts into the Default Mode Network, which connects regions of the brain associated with visual thinking and creativity.</small><br>
+當你不再專注於外在任務，大腦會自動切換到預設模式網路（Default Mode Network），它連接了大腦裡跟視覺思考和創意有關的區域。</p>
+<p><small>The interesting thing is, our brains don't use much less energy in this mode. Meaning, while you are at rest, your brain is still at work, and it is working quite hard. This is the secret of successful creatives. They take their rest, because society isn't going to give it to them, and their brain lights up with ideas that they can quickly jot down. Then, when it's time for a deep focus session, they bring those ideas to life by applying them to a meaningful project that leads to the future they desire.</small><br>
+有趣的是，大腦在這個模式下用的能量並沒有少很多。也就是說，你在休息的時候，大腦還在工作，而且工作得挺賣力的。這就是成功創作者的秘密。他們主動拿回自己的休息時間，因為社會不會給他們；而他們的大腦會冒出一堆想法，讓他們快速記下來。然後，到了深度專注的時段，他們把這些想法用在一個有意義的專案上，把它們變成真的，通往他們想要的未來。</p>
+<p><small>With that, the best daily routine does not come from the latest podcast you listened to. It comes from 3 activities.</small><br>
+所以，最好的每日作息不是來自你最近聽的那集 podcast，而是來自 3 種活動。</p>
+<ul>
+<li><small>One that fills your mind – you need education, ideas, and novel resources you can apply toward your goals. This leads to intrinsic motivation.</small><br><strong>填滿心智的活動</strong>：你需要學習、想法，以及能用在目標上的新資源。這會帶來內在動機。</li>
+<li><small>One that empties your mind – you don't want to be trapped in a chaotic bubble of thoughts and useful ideas. That's exactly how you make zero progress. Write things down.</small><br><strong>清空心智的活動</strong>：你不會想困在一團混亂的念頭和有用想法裡。那正是你毫無進展的原因。把東西寫下來。</li>
+<li><small>One that uses your mind – you need a vessel to focus your efforts. A project. A business. Something of your own that you can apply your education and ideas to.</small><br><strong>使用心智的活動</strong>：你需要一個容器來集中你的努力。一個專案、一門生意，某個屬於你自己、能把所學和想法用上去的東西。</li>
+</ul>
+<p><small>We will discuss the last one so you can get into a state of deep focused work, but for now, you have my permission to rest, because that is what makes your work impactful.</small><br>
+我們會再談最後一種，讓你能進入深度專注的工作狀態。但現在，我准許你休息，因為休息才會讓你的工作有影響力。</p>
+<p><small>Go on a walk.</small><br>
+去散個步。</p>
+<p><small>Drive up to the woods for a day.</small><br>
+開車去樹林裡待一天。</p>
+<p><small>Pull out a notebook and imagine a better future.</small><br>
+拿出一本筆記本，想像一個更好的未來。</p>
+<p><small>Of course, this all sounds cute, but it still doesn't help the people who don't know what to do. And it especially doesn't help the people who don't have the motivation to step into a new life.</small><br>
+當然，這些聽起來都挺可愛的，但對不知道該做什麼的人還是沒幫助，對沒有動力踏進新生活的人更沒幫助。</p>
+<h2>IV：想讓人生改變，你就得極端</h2>
+<p><small>There are a few moments in my life that I remember vividly.</small><br>
+我人生裡有幾個時刻，我記得特別清楚。</p>
+<p><small>They always followed the same pattern.</small><br>
+它們總是照著同一個模式走。</p>
+<p><small>First, I felt a sense of tension with the lack of progress I was making. I knew something had to change.</small><br>
+第一，我對自己沒有進展感到一種緊繃。我知道有些事非改變不可。</p>
+<p><small>Second, that tension became unbearable. I knew that I was letting my future self down.</small><br>
+第二，那股緊繃變得讓人受不了。我知道我正在辜負未來的自己。</p>
+<p><small>Third, I disappeared. I started over from scratch. My life seemingly flipped in an instant and I entered a season of deep obsession towards a goal.</small><br>
+第三，我消失了。我從零開始。我的人生好像轉眼間翻了過來，我進入一段對某個目標深深著迷的時期。</p>
+<p><small>I wanted to understand this process, so I went looking. Here's what I found.</small><br>
+我想搞懂這個過程，所以去找了答案。以下是我找到的。</p>
+<h3>1) 極端會改變你的大腦</h3>
+<p><small>"Neurons that fire together, wire together."</small><br>
+「一起放電的神經元會連在一起。」</p>
+<p><small>That's Hebb's Law, a famous saying that summarizes a neuropsychological theory related to neuroplasticity.</small><br>
+這是赫布定律（Hebb's Law），一句有名的話，總結了一個跟神經可塑性有關的神經心理學理論。</p>
+<p><small>Neuroplasticity, as you may know, is your brain's ability to rewire itself by forming new neural connections throughout life. Your brain isn't fixed and rigid. It can adapt, learn, and change based on your experiences, thoughts, and actions.</small><br>
+你可能知道，神經可塑性是大腦一輩子都能形成新的神經連結、重新接線的能力。你的大腦不是固定死板的，它會根據你的經驗、想法和行動去適應、學習和改變。</p>
+<p><small>Being extreme about changing your life helps quicken this process.</small><br>
+用極端的方式改變人生，會加快這個過程。</p>
+<p><small>People scream about how "consistency is key," which is true due to repetition reinforcing neural pathways through consistent effort, but we can take it a step further.</small><br>
+大家拚命喊「持之以恆是關鍵」。這沒錯，因為持續的努力帶來重複，重複會強化神經通路。但我們可以再往前走一步。</p>
+<p><small>Novelty and challenge stimulate neuroplasticity even more.</small><br>
+新鮮感和挑戰，對神經可塑性的刺激更大。</p>
+<p><small>So, when you flip the switch and pursue a goal with all your might, you put your brain in an environment that quickly adapts and helps that become your new standard.</small><br>
+所以，當你切換開關、用盡全力追求一個目標，你就把大腦放進一個會快速適應的環境，幫你把這變成新的標準。</p>
+<h3>2) 強度和著迷會調出一杯神經化學雞尾酒</h3>
+<p><small>Most people fall into a rut because they seek extrinsic motivators.</small><br>
+多數人陷進車轍，是因為他們追求外在的動機。</p>
+<p><small>But when you're obsessed in the context of this discussion, you are fueled by intrinsic motivators.</small><br>
+但在我們討論的這個脈絡下，當你著迷的時候，推動你的是內在的動機。</p>
+<p><small>Each of which stacks onto and strengthens each other in a way that sustains some degree of flow (optimal experience, or one of the most enjoyable states of mind):</small><br>
+這些動機會一層層疊上去、互相強化，讓你維持某種程度的心流（最佳經驗，也就是最享受的心智狀態之一）：</p>
+<ol>
+<li><small>Curiosity – The desire to explore the unknown, learn how to change, and fill knowledge gaps. Results in good dopamine from novelty and norepinephrine which heightens attention preparing you to learn.</small><br><strong>好奇心</strong>：想探索未知、學會怎麼改變、補上知識缺口的渴望。新鮮感帶來好的多巴胺，還有正腎上腺素，它會提高注意力，讓你準備好學習。</li>
+<li><small>Passion – An intense enthusiasm is built for the path that allows you to change your life. Results in more good dopamine and norepinephrine.</small><br><strong>熱情</strong>：對那條能改變你人生的路，建立起強烈的熱忱。帶來更多好的多巴胺和正腎上腺素。</li>
+<li><small>Purpose – The feeling that your actions contribute to something larger than yourself. Achieving goals results in more dopamine which reinforces behavior. Serotonin stems from significance and belonging. Oxytocin stems from connection.</small><br><strong>使命感</strong>：覺得自己的行動是在為比自己更大的東西做貢獻。達成目標會帶來更多多巴胺，強化這個行為。血清素來自意義感和歸屬感，催產素來自連結。</li>
+<li><small>Autonomy – The desire to direct your own life and work. To control your choices, actions, and environment. Results in yet again more dopamine and a reduction in cortisol (the stress from feeling put in a box), allowing for creative decision making.</small><br><strong>自主</strong>：想主導自己的人生和工作，掌控自己的選擇、行動和環境的渴望。又帶來更多多巴胺，皮質醇也會降低（那是被關進框框裡的壓力），讓你能做出有創意的決定。</li>
+<li><small>Mastery – The process of learning and growing is its own reward. Results in sustainable good dopamine that keeps you in the game.</small><br><strong>精通</strong>：學習和成長的過程本身就是獎勵。帶來可以持續的好多巴胺，讓你一直留在場上。</li>
+</ol>
+<p><small>You start with curiosity and experimentation until you find one thing that pulls you deeper.</small><br>
+你從好奇和實驗開始，直到找到一件把你越拉越深的事。</p>
+<p><small>You become passionate in the goal once enough effort is invested. You don't just choose your passion.</small><br>
+投入夠多的努力之後，你就會對那個目標產生熱情。熱情不是你直接挑出來的。</p>
+<p><small>You attach that passion to something greater than yourself – a purpose.</small><br>
+你把那份熱情連到比你自己更大的東西上，也就是使命。</p>
+<p><small>You break off the default path and acquire the skill to be autonomous and direct your own work, often through entrepreneurship.</small><br>
+你脫離預設的道路，學會自主、主導自己工作的技能，通常是透過創業。</p>
+<p><small>You shift from shallow reasoning (making money, etc) to a philosophical sense of mastery, allowing you to stay in the game.</small><br>
+你從膚淺的理由（賺錢之類的）轉向一種哲學層次的精通感，讓你能一直留在場上。</p>
+<p><small>You will understand how all of these come into play when we incorporate them into a daily focused work block.</small><br>
+等我們把這些放進每天的專注工作時段，你就會懂它們怎麼一起發揮作用。</p>
+<h3>3) 你的心智會根據你著迷的東西過濾現實</h3>
+<blockquote>
+<p><small>The man who conceives himself to be a "failure-type person" will find some way to fail, in spite of all his good intentions, or his willpower, even if opportunity is literally dumped in his lap. The person who conceives himself to be a victim of injustice, one "who was meant to suffer," will invariably find circumstances to verify his opinions.</small><br>
+認為自己是「失敗型的人」的人，不管他的本意多好、意志力多強，就算機會真的直接掉到他腿上，他也會想辦法失敗。認為自己是不公義的受害者、「注定要受苦」的人，總是會找到能證實自己看法的處境。</p>
+<p><small>– Maxwell Maltz</small><br>
+——麥斯威爾・馬爾茲</p>
+</blockquote>
+<p><small>Your brain operates on a salience network.</small><br>
+你的大腦靠一個顯著性網路（salience network）運作。</p>
+<p><small>Meaning, whatever provides the most dopamine becomes the most important.</small><br>
+意思是，哪樣東西給的多巴胺最多，哪樣東西就變得最重要。</p>
+<p><small>For our ancestors, their sole goal was sex and survival. That was what was important to them. Their minds were biased toward noticing scarce resources, such as fat, sugar, or salt.</small><br>
+對我們的祖先來說，唯一的目標是性和生存，那才是重要的。他們的心智偏向注意稀缺的資源，像是脂肪、糖或鹽。</p>
+<p><small>In today's world, corporations and social media companies have hijacked this part of our brain. Digital fat, sugar, and salt. They've studied how this mechanism works endlessly and have weaponized it to keep you on their platform.</small><br>
+在今天的世界，企業和社群媒體公司劫持了大腦的這個部分：數位的脂肪、糖和鹽。他們沒完沒了地研究這個機制怎麼運作，把它變成武器，讓你一直留在他們的平台上。</p>
+<p><small>This has led to the cheap dopamine epidemic we find ourselves in.</small><br>
+這造成了我們現在身處的廉價多巴胺流行病。</p>
+<p><small>Our brain used to point out resources that would allow us to survive and thrive, but now there are so many distractions that we get trapped in this overwhelming bubble of nothingness. Our lives only become substantially worse unless we rip the band-aid off and laser in on a goal we choose for ourselves.</small><br>
+我們的大腦以前會指出能讓我們生存、茁壯的資源，但現在干擾多到讓我們困在一個讓人窒息、什麼都沒有的泡泡裡。除非我們一口氣撕掉 OK 繃，死盯著一個自己選的目標，否則人生只會明顯變得更糟。</p>
+<p><small>Then, when you are obsessed with that goal, your mind starts to heal, and your newfound curiosity will guide you toward the knowledge, skills, and actions required for your unique form of success.</small><br>
+接著，當你對那個目標著迷，你的心智就開始復原，而你新找到的好奇心，會帶你走向你獨有的那種成功所需要的知識、技能和行動。</p>
+<p><small>That leads us into how to structure your life to maximize this effect.</small><br>
+這就帶到下一個問題：要怎麼安排你的生活，把這個效果放到最大。</p>
+<h2>V：改變我人生的深度工作作息</h2>
+<p><small>You need a routine.</small><br>
+你需要一套作息。</p>
+<p><small>And if you think you don't, you may not realize that you already have a routine that you didn't create. Your parents, teachers, employers, and society did.</small><br>
+如果你覺得自己不需要，你可能沒發現，你早就有一套不是你自己訂的作息。那是你的父母、老師、雇主和社會替你訂的。</p>
+<p><small>Or your "routine" is not having a routine, which is still a routine.</small><br>
+或者你的「作息」就是沒有作息，而這也還是一種作息。</p>
+<p><small>But we don't just want any old routine.</small><br>
+但我們要的不是隨便一套作息。</p>
+<p><small>We want to ensure that what you are working on moves the needle toward the life you want.</small><br>
+我們要確保你在做的事，確實把你往想要的人生推進。</p>
+<p><small>Especially if you only have one hour to spare.</small><br>
+特別是當你只有一個小時可以用的時候。</p>
+<p><small>The protocol below will help you determine what is worth that one hour of your time.</small><br>
+下面這套流程會幫你判斷，什麼東西值得你花那一小時。</p>
+<p><small>Other than that, I would highly encourage you to take intentional rest throughout your days.</small><br>
+除此之外，我挺鼓勵你在一天當中，刻意安排休息。</p>
+<p><small>Personally, I structure my days as a priority ladder.</small><br>
+我自己是把每天排成一道優先順序的梯子。</p>
+<p><small>I write first thing in the morning, as that is my highest leverage task. In my businesses, I'm the distribution guy. The success of the company is dependent on how well my writing does. 1 post can reach millions, which is an absurd amount of leverage (of course, that doesn't happen every time).</small><br>
+我早上第一件事就是寫作，因為那是我槓桿最大的任務。在我的公司裡，我是負責通路的人，公司的成敗跟著我寫的東西的表現走。一篇貼文可以觸及幾百萬人，這是誇張的槓桿（當然，不是每次都會這樣）。</p>
+<p><small>For other people, especially if they haven't started on their own path, building the product could be the most important task to spend their one hour on. Then, once it's built (remember that there are 3 types of work - building, maintenance, recovery), they can start to shift their priorities around.</small><br>
+對其他人來說，特別是還沒踏上自己的路的人，打造產品可能就是那一小時最該做的事。等產品做好了（記得工作有 3 種：建造、維護、恢復），再開始調整優先順序。</p>
+<p><small>I tend to structure my work blocks in two ways - productivity blocks and creativity blocks. Two completely different modes of focus. One narrow one open.</small><br>
+我的工作時段通常分兩種：生產力時段和創意時段。兩種完全不同的專注模式，一種窄，一種開。</p>
+<p><small>I work on the highest priority task for block one, first thing in the morning, then I go on a walk as a creativity block (remember the Default Mode Network in the brain). On that walk, sometimes I read, sometimes I think, other times I try to solve a problem. Then I repeat the process for a few more rounds until that day's work is done. That acts as a hard stop for thinking about work, allowing my mind to do what it does best.</small><br>
+早上一起來，第一個時段我做優先順序最高的任務，然後去散步，當作創意時段（記得大腦的預設模式網路嗎）。散步的時候，有時候我讀東西，有時候想事情，有時候試著解決一個問題。接著我重複這個流程幾輪，直到那天的工作做完。這就是我停止想工作的硬性終點，讓我的心智去做它最擅長的事。</p>
+<p><small>With that out of the way, here's the protocol to launch into a season of intense progress toward your goals.</small><br>
+講完這些，下面是讓你進入一段朝目標高速前進時期的流程。</p>
+<p><img src="https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-i3.webp" alt="願景金字塔：vision、anti-vision、mission、goals、projects、education、levers"><br>
+<small>credit to Dan Koe（@thedankoe）</small></p>
+<h3>1) 願景與反願景</h3>
+<p><small>Become brutally aware of 2 things:</small><br>
+毫不留情地認清 2 件事：</p>
+<ul>
+<li><small>What you don't want</small><br>你不想要什麼</li>
+<li><small>Where you will end up if you keep taking the same actions</small><br>如果你繼續做一樣的事，你會落到哪裡</li>
+</ul>
+<p><small>Observe the masses and see where mindless action leads. It's not pretty. Sit with your thoughts here. It's easier to know what you don't want (from experience) than what you want (from imagination).</small><br>
+觀察大眾，看看不經思考的行動會把人帶到哪裡。那不好看。在這裡跟自己的念頭待一會兒。知道自己不想要什麼（來自經驗），比知道自己想要什麼（來自想像）容易。</p>
+<p><small>So, create an anti-vision for your future.</small><br>
+所以，替你的未來建立一個反願景。</p>
+<p><small>Sit with a notebook and get specific.</small><br>
+拿一本筆記本坐下來，寫得具體一點。</p>
+<p><small>Write out every single thing that you don't want and why. You should feel this deep sense of discomfort <mark>start to do it</mark>. Do not stop writing until you feel this.</small><sup><a href="#user-content-fn-3" id="user-content-fnref-3" data-footnote-ref="" aria-describedby="footnote-label">3</a></sup><br>
+把每一件你不想要的事和原因都寫出來。你應該會感覺到一種深深的不舒服<mark>開始去做</mark>。在感覺到它之前，不要停筆。</p>
+<p><small>With that discomfort, get <mark>petty</mark>. Like really <mark>petty</mark>. Write down exactly what your life would look like if you were able to create it from scratch. Think of the big goals you've always thought of achieving but set on the bookshelf because they aren't "rational."</small><sup><a href="#user-content-fn-4" id="user-content-fnref-4" data-footnote-ref="" aria-describedby="footnote-label">4</a></sup><br>
+帶著那股不舒服，變得<mark>小心眼</mark>一點。真的很<mark>小心眼</mark>的那種。把你的人生如果能從零打造，會長什麼樣子，精確地寫下來。想想那些你一直想達成、卻因為「不理性」而擱在書架上的大目標。</p>
+<p><small>If your friends and family think you wouldn't achieve these goals, even better.</small><br>
+如果你的朋友和家人覺得你達不到這些目標，那更好。</p>
+<p><small>In that same notebook from above, write out exactly what you are going to do to achieve those things. Write down every little thing you will need to learn. From the top down - your ideal future to the exact step you must take - map out what needs to be done.</small><br>
+在同一本筆記本裡，精確寫出你要做些什麼來達成這些事。把你需要學的每一件小事都寫下來。從上往下，從理想的未來一路寫到你必須踏出的那一步，把該做的事畫成一張地圖。</p>
+<p><small>The last thing you are going to write down is all of the potential distractions standing in the way of the life you want.</small><br>
+最後要寫的，是所有可能擋在你和你想要的人生之間的干擾。</p>
+<p><small>Success is less about being disciplined and more about removing the distractions that make discipline difficult.</small><br>
+成功跟自律的關係比較小，跟移除那些讓自律變困難的干擾關係比較大。</p>
+<p><small>Next, disappear.</small><br>
+接著，消失。</p>
+<p><small>Not from life, but from what is binding you to your old ways.</small><br>
+不是從人生裡消失，是從那些把你綁在舊習慣上的東西裡消失。</p>
+<p><small>These can be people, games, apps. It's easier to remove everything at once and deal with the pain than it is to tell everyone your plans (and listen to their crab-in-a-bucket opinions).</small><br>
+這些可能是人、遊戲、app。一次全部移除，然後承受那份痛，比跟每個人說你的計畫（再聽他們那些桶中螃蟹式的意見）容易。</p>
+<p><small>In other words, break your addiction with feeling horrible.</small><br>
+換句話說，戒掉你對「感覺很糟」的上癮。</p>
+<p><small>Usually due to giving time and energy to people, activities, and things that don't care for your well-being.</small><br>
+這通常是因為你把時間和精力給了不在乎你好不好的人、活動和事物。</p>
+<p><small>You don't need to explain yourself.</small><br>
+你不需要解釋。</p>
+<h3>2) 建立目標的階層</h3>
+<p><small>The mind craves order.</small><br>
+心智渴望秩序。</p>
+<p><small>You need to create a new mental frame that you can tap into at anytime. And remember, you need to put energy into the system that will create the life you want, or else your mind will slowly become more disordered and chaotic, whether you like it or not.</small><br>
+你需要建立一個隨時都能取用的新心智框架。記得，你得把能量投入那個會創造你想要的人生的系統，不然不管你喜不喜歡，你的心智都會慢慢變得更失序、更混亂。</p>
+<p><small>That's what we're doing here.</small><br>
+這就是我們現在在做的事。</p>
+<p><small>We're creating an impenetrable frame.</small><br>
+我們在建立一個打不穿的框架。</p>
+<p><small>We aren't setting goals in hopes that we achieve them.</small><br>
+我們設目標，不是為了期望達成它們。</p>
+<p><small>Big goals are for direction. Small goals are for clarity. You are simply making an educated guess at the path you need to take. When it comes to actually moving along that path, you will need to adapt in real time, which is what we will learn last.</small><br>
+大目標給方向，小目標給清晰。你只是對自己該走的路做一個有根據的猜測。真的沿著那條路走的時候，你得即時調整，這是我們最後要學的。</p>
+<p><small>You don't need endless motivation when the task in front of you is so stupidly simple that you can't help but complete it.</small><br>
+當眼前的任務簡單到蠢，蠢到你忍不住就把它做完，你就不需要無窮的動力。</p>
+<p><small>Break down your vision into small pieces.</small><br>
+把你的願景拆成小塊。</p>
+<p><small>Create a 10-year goal.</small><br>
+訂一個 10 年目標。</p>
+<p><small>Then a 1-year goal.</small><br>
+再訂一個 1 年目標。</p>
+<p><small>Then a 1-month goal.</small><br>
+再訂一個 1 個月目標。</p>
+<p><small>Then a 1-week goal.</small><br>
+再訂一個 1 週目標。</p>
+<p><small>But now we need something worth working on. That is arguably the missing piece from most people's lives.</small><br>
+但現在我們需要一個值得投入的東西。這大概就是多數人生活裡缺的那塊拼圖。</p>
+<h3>3) 用專案來學習</h3>
+<p><small>You know what you don't want out of life.</small><br>
+你知道自己不想從人生得到什麼。</p>
+<p><small>You have an idea of what you want out of life.</small><br>
+你大概知道自己想從人生得到什麼。</p>
+<p><small>Now you need to acquire the skills and knowledge that bridge the gap between both.</small><br>
+現在你需要學到能填平兩者之間落差的技能和知識。</p>
+<p><small>How do you slowly start moving into the unknown by having a way to order any potential chaos along the way?</small><br>
+要怎麼一邊慢慢走進未知，一邊有辦法整理路上可能出現的混亂？</p>
+<p><small>Personal projects.</small><br>
+個人專案。</p>
+<p><small>The best way to learn is to build a real-world project and only search for information when you need it. How much you learn is directly correlated with how much progress you make on the project.</small><br>
+最好的學習方式，是做一個真實世界的專案，只在需要的時候才去找資料。你學到的量，跟你在專案上的進度直接相關。</p>
+<p><small>When you watch endless tutorials, you fill your mind with noise. Most of that information goes to waste. It leads to overwhelm, anxiety, and slows down how fast you learn. When it comes time to actually build the project, you feel as if you learned nothing, because you still don't know what to do. Endless consumption creates endless options. We don't want that.</small><br>
+當你看沒完沒了的教學影片，你是在拿雜訊塞滿腦袋。大部分的資訊都浪費掉了。它讓你招架不住、焦慮，還會拖慢你學習的速度。等到真的要動手做專案，你會覺得自己什麼都沒學到，因為你還是不知道該做什麼。無止盡的消費，會製造無止盡的選項。我們不要那樣。</p>
+<p><small>As an example, it is rare that people just learn Photoshop from watching tutorials. They have an image they want to create. They try and fail, and from that failure, they have something specific to learn that can be directly applied. No knowledge goes to waste. You try, fail, and search for the information you need right when you need it.</small><br>
+舉例來說，很少有人是光看教學就學會 Photoshop 的。他們心裡有一張想做的圖。他們嘗試、失敗，從失敗裡得到一個具體、可以直接用上的東西去學。沒有知識被浪費。你嘗試、失敗，在需要的當下去找你需要的資料。</p>
+<p><small>For those wondering, a "project" can be anything. Your health can be a project. Your business can be a project. A project is simply a structured way of achieving a goal, or making progress toward a goal.</small><br>
+給好奇的人：「專案」可以是任何東西。你的健康可以是一個專案，你的生意也可以。專案就只是一種有結構的方式，用來達成一個目標，或朝一個目標前進。</p>
+<p><small>The bridge between where you are and where you want to be is a series of projects that reflect the value you've developed in yourself. If you'd like, you can turn that project into a product, because you've solved a problem in your own life and can now help others do the same. A quality project is the only qualification you need to start a business nowadays, or even get hired by posting about it online, which is an incredible thing considering it is one of the last options to take once everything is automated out of existence.</small><br>
+連接你現在的位置和你想去的地方的那座橋，是一系列專案，反映出你在自己身上培養出來的價值。如果你想，可以把專案變成產品，因為你已經解決了自己人生裡的一個問題，現在可以幫別人解決一樣的問題。如今，一個有品質的專案，就是你創業唯一需要的資格，甚至只要把它放上網就能被錄用。考慮到等一切都被自動化到消失之後，這會是最後剩下的選項之一，這件事挺了不起的。</p>
+<p><small>Here's how you start:</small><br>
+這樣開始：</p>
+<p><small>Choose something to build that moves the needle toward what you want in life. Think of it as a traditional goal, but a project turns that goal into a system. Create a note and brain dump everything that comes to mind. Save 3-5 sources of inspiration you want to emulate. Study those sources and break down their structure. Outline the project into sections, milestones, and what you need to learn.</small><br>
+選一個能把你往人生想要的方向推進的東西來做。把它想成傳統的目標，只是專案會把目標變成一個系統。開一則筆記，把腦中浮現的一切都倒出來。存 3 到 5 個你想效法的靈感來源。研究這些來源，拆解它們的結構。替專案列出大綱：各個部分、里程碑，以及你需要學的東西。</p>
+<p><small>Now that you're ready to start, don't start learning. Start with what you know.</small><br>
+現在你準備好開始了，但不要先開始學。從你已經會的東西開始。</p>
+<p><small>Learning comes from struggle, not memorization. Start the project. Let it expose the gaps in your knowledge. Try to figure it out. Search for the answer when your mind is most likely to remember it.</small><br>
+學習來自掙扎，不是來自背誦。開始做專案，讓它暴露出你知識裡的缺口。試著自己搞懂。在你的腦袋最可能記住答案的時候，再去找答案。</p>
+<h3>4) 能推動槓桿的任務</h3>
+<p><small>Every single day, complete at least 1-3 priority tasks that move the needle toward completing the project.</small><br>
+每一天，至少完成 1 到 3 個能推動專案完成的優先任務。</p>
+<p><small>That is the only piece of productivity advice you need.</small><br>
+這是你唯一需要的生產力建議。</p>
+<p><small>A good rule of thumb is this:</small><br>
+一個好用的經驗法則是：</p>
+<p><small>After 2 weeks, if you haven't made any noticeable progress toward your goals, you are not moving the right levers. You are doing something wrong. Most people won't admit that, or they will intentionally do busy work to avoid making progress, because secretly they want to fail.</small><br>
+2 週後，如果你在目標上沒有任何明顯的進展，就代表你推的不是對的槓桿。你某個地方做錯了。多數人不會承認這一點，或者會刻意做些瞎忙的工作來避免進展，因為他們暗地裡想失敗。</p>
+<p><small>That's an even bigger problem.</small><br>
+那是更大的問題。</p>
+<p><small>Your mind notices opportunities to achieve your goals, and many people have an unconscious or deeply programmed goal of staying the same. They want to fail.</small><br>
+你的心智會注意到能達成目標的機會，而有不少人的無意識裡，或是被深深寫進腦袋裡的目標，就是維持原樣。他們想失敗。</p>
+<p><small>So far, our anti-distraction frame is composed of a vision → anti-vision → hierarchy of goals → projects → lever-moving tasks.</small><br>
+到目前為止，我們的反干擾框架是這樣組成的：願景 → 反願景 → 目標階層 → 專案 → 推動槓桿的任務。</p>
+<p><small>This creates a tight feedback loop that encourages more flow states, enjoyment, and progress.</small><br>
+這會形成一個緊密的回饋迴圈，帶來更多心流、樂趣和進展。</p>
+<p><small>That's the foundation. That's what pushes you deeper into the unknown.</small><br>
+這是地基，是把你往未知更深處推的東西。</p>
+<p><small>Lastly, how do you actually navigate the highs, lows, emotions, and uncertainty along the way?</small><br>
+最後，路上的高潮、低谷、情緒和不確定，你實際上要怎麼應對？</p>
+<h2>VI：你的潛力，由你願意擁抱的不確定來決定</h2>
+<p><small>Uncertainty is signal, not noise.</small><br>
+不確定是訊號，不是雜訊。</p>
+<p><small>You're supposed to feel lost.</small><br>
+你本來就該覺得迷失。</p>
+<p><small>You're supposed to feel overwhelmed.</small><br>
+你本來就該覺得招架不住。</p>
+<p><small>You're supposed to feel like you have no idea what you're doing.</small><br>
+你本來就該覺得自己完全不知道自己在幹嘛。</p>
+<p><small>What in the world did you expect to happen when you decided to change your life? Did you just think that all possible knowledge and skill would be deposited into your head the moment you tried to do something?</small><br>
+你決定改變人生的時候，到底期待會發生什麼？你以為在你嘗試做某件事的那一刻，所有可能的知識和技能就會直接存進你腦袋裡嗎？</p>
+<p><small>When you commit to building your own thing, you commit to a life of uncertainty, because you commit to a life of learning.</small><br>
+當你決定打造自己的東西，你就是決定過一種充滿不確定的人生，因為你決定過一種不斷學習的人生。</p>
+<p><small>The thing is, the most successful people don't flinch at this. They don't perceive uncertainty as something dangerous, so their fight or flight response doesn't go off. They can trek into the unknown with a clear head, allowing them to make proper decisions.</small><br>
+最成功的人面對這件事不會退縮。他們不把不確定看成危險，所以他們的戰或逃反應不會被觸發。他們能頭腦清楚地走進未知，做出適當的決定。</p>
+<p><small>How?</small><br>
+怎麼做到的？</p>
+<p><small>Because they realized that all outsized gains lie in their ability to embrace, manage, and extend uncertainty. They realized that the "certain" life is the least rewarding.</small><br>
+因為他們明白，所有超額的收穫，都來自他們擁抱、管理和延伸不確定的能力。他們明白，「確定」的人生回報最少。</p>
+<p><small>A job is certain. Your paycheck reflects that. A business is uncertain, depending on what level you are operating at. Starting out with a local business, agency work, freelancing, or even information products is level one. It's uncertain, but it's simple, and you have a cap of about $1 to $5 million a year before you need to increase the stakes even further by hiring a team or expanding the business model into something like software or physical products.</small><br>
+上班是確定的，你的薪水就反映了這一點。做生意是不確定的，不確定的程度跟著你運作的層級走。從在地小生意、代理商、接案，甚至知識型產品起步，是第一級。它不確定，但簡單，一年大約有 100 萬到 500 萬美元的天花板，再往上就得加大賭注：組團隊，或把商業模式擴展到軟體或實體產品這類東西。</p>
+<p><small>The same goes for investing. You can invest your savings in a "certain" 401k. That's level 1. You can invest in the stock market. That's level 2. You can invest in businesses, Bitcoin, or even more uncertain assets. Naturally, those have the highest returns on investment, but also the highest risk.</small><br>
+投資也一樣。你可以把積蓄放進「確定」的 401k 退休帳戶，那是第 1 級。你可以投資股市，那是第 2 級。你可以投資公司、比特幣，或更不確定的資產。這些自然有最高的投資報酬，也有最高的風險。</p>
+<p><small>People are so afraid of making mistakes that they make the biggest mistake of them all, not making mistakes.</small><br>
+大家太怕犯錯，結果犯了最大的錯：不犯錯。</p>
+<p><small>Imagine a self-driving car.</small><br>
+想像一台自駕車。</p>
+<p><small>For years, it has received negative feedback that refines the system that shapes the mind of the car.</small><br>
+好幾年來，它不斷收到負面回饋，這些回饋一點一點修正塑造這台車「心智」的系統。</p>
+<p><small>It can navigate roads with ease and may be arguably safer than a human driving the car.</small><br>
+它能輕鬆在路上行駛，甚至可以說可能比人類開車更安全。</p>
+<p><small>Even though we often don't think of it like this, the self-driving car made millions if not billions of mistakes before it could actually reach a meaningful destination.</small><br>
+雖然我們通常不會這樣想，但自駕車在真正能抵達一個有意義的目的地之前，犯過幾百萬、甚至幾十億個錯。</p>
+<p><small>I wish I could tell you that everyone reading this can just see success the first time they start working toward a goal. But if that were the case, the goal would lose all meaning.</small><br>
+我很希望能告訴你，每個讀到這裡的人，第一次朝目標努力就能成功。但如果真是那樣，目標就失去所有意義了。</p>
+<p><small>Everything we just did is useful, but I cannot hold your hand throughout the process, nor can anyone else.</small><br>
+我們剛剛做的一切都有用，但我沒辦法在整個過程裡牽著你的手，其他人也不行。</p>
+<p><small>You must go through the exact same process as every other successful person.</small><br>
+你必須走過跟每個成功的人一模一樣的過程。</p>
+<p><small>You must invest in your portfolio of failures until you can afford to succeed.</small><br>
+你必須持續投資你的失敗組合，直到你負擔得起成功。</p>
+<p><small>– Dan</small><br>
+——Dan</p>
+<hr>
+<section data-footnotes="" class="footnotes"><h2 class="sr-only" id="footnote-label">Footnotes</h2>
+<ol>
+<li id="user-content-fn-1">
+<p>原文 "that's been ran through"，ran 應為過去分詞 run。只是文法，中文翻法不受影響。 <a href="#user-content-fnref-1" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-2">
+<p>原文 "that's aside the point"，慣用語是 "beside the point"（離題、不是重點）。中文照慣用語的意思翻。 <a href="#user-content-fnref-2" data-footnote-backref="" aria-label="Back to reference 2" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-3">
+<p>原文 "You should feel this deep sense of discomfort start to do it"，句子少了連接詞，從上下文看應是 "as you start to do it"（開始寫的時候）。中文照原文翻，沒有補字，所以這句中文也是斷的。 <a href="#user-content-fnref-3" data-footnote-backref="" aria-label="Back to reference 3" class="data-footnote-backref">↩</a></p>
+</li>
+<li id="user-content-fn-4">
+<p>原文 "get petty. Like really petty"。petty 是「小心眼、斤斤計較」，跟後面要你寫下理想人生、想大目標的內容接不起來，可能是 pretty 或別的字打錯，也可能是作者想說「寫得瑣碎具體」。無法確定，中文照字面翻。 <a href="#user-content-fnref-4" data-footnote-backref="" aria-label="Back to reference 4" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section>15:Tf754,
+- 原題：Full guide: how to unlock extreme focus on command
+- 作者：Dan Koe（@thedankoe），X 長文，發文日 2026 年 1 月 18 日
+- 原文連結：https://x.com/thedankoe/status/2012956603297964167
+- 依據：api.fxtwitter.com 回傳的文章全文
+- 小字是英文原文，下一行是中文。原文的錯照原樣保留，用螢光筆標出來，說明放在文末註腳；中文照原文翻，不修正
+
+---
+
+![原文封面圖](https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-cover.webp)<br>
+<small>credit to Dan Koe（@thedankoe）</small>
+
+<small>You haven't experienced anything near what you're capable of.</small><br>
+你經歷過的，還遠遠不到你能力所及的程度。
+
+<small>And if you learn how to unlock that power, you can do what most people consider impossible.</small><br>
+如果你學會怎麼解鎖那股力量，你就能做到多數人認為不可能的事。
+
+<small>Unfortunately, most people have the idea of success completely backward.</small><br>
+可惜的是，多數人對成功的想像完全是反過來的。
+
+<small>They think they need to grind for 12 hours a day like their favorite entrepreneur to see any form of result.</small><br>
+他們以為要像自己崇拜的創業家那樣，每天拚 12 個小時，才會看到一點成果。
+
+<small>The reality is, you have responsibilities. I get it. Some of you can't just magically scrape back time. You may have a job, kids, spouse. Those things are important. Meaning, you probably have one hour a day you can put toward a better future.</small><br>
+現實是，你有責任要扛。我懂。有些人沒辦法變魔術似地把時間擠回來。你可能有工作、有小孩、有另一半，這些都很重要。也就是說，你每天大概只有一個小時，可以投資在更好的未來上。
+
+<small>And that's a great thing, because you can drastically change your life in 365 hours.</small><br>
+這其實挺好的，因為 365 個小時就足以大幅改變你的人生。
+
+<small>One hour a day.</small><br>
+每天一小時。
+
+<small>One meaningful project.</small><br>
+一個有意義的專案。
+
+<small>One vision for your future.</small><br>
+一個對未來的願景。
+
+<small>If you can spend 8 hours building someone else's dreams, you can spend 1 hour building your own.</small><br>
+你能花 8 個小時替別人實現夢想，就能花 1 個小時打造自己的。
+
+<small>And if you have more time to spare, even better, but do not think that you "need more time." You need a deep sense of clarity that allows you to make the most of the time you currently have. And you need to feel like your efforts are making a difference in your life.</small><br>
+如果你有更多時間可以用，那更好，但不要以為你「需要更多時間」。你需要的是一種深刻的清晰感，讓你把現有的時間用到最好。你也需要感覺到，自己的努力正在讓人生有所不同。
+
+<small>A pattern I've noticed in successful creatives and CEOs - that didn't sacrifice their life for success - is that they physically worked very little, yet people see them as hard workers. Mentally, they were always thinking, plotting, and scheming. They worked in their mind. And once they were clear on their idea, they executed with speed that others couldn't compete with.</small><br>
+我在一些成功的創作者和 CEO 身上（沒有為了成功犧牲人生的那種）注意到一個模式：他們實際動手的時間很少，可是大家都覺得他們很拚。在腦袋裡，他們一直在想、在盤算、在謀劃。他們的工作是在腦中完成的。一旦想法清楚了，他們執行的速度快到別人跟不上。
+
+<small>Productivity is like fitness, and you wouldn't train 8 hours a day with no food or sleep and expect to make progress. The same applies to the mind.</small><br>
+生產力就像健身。你不會一天練 8 小時、不吃不睡，還期待自己有進步。心智也是一樣。
+
+<small>With that, there are 3 types of work:</small><br>
+基於這一點，工作分成 3 種：
+
+1. <small>Building – Intense bursts of deep work to bring a project to life, like a product, service, or brand.</small><br>**建造**：一陣一陣高強度的深度工作，把一個專案做出來，像是一個產品、一項服務或一個品牌。
+2. <small>Maintenance – Consistent and often repetitive work that you've systemized to keep what you built alive, like marketing or customer service.</small><br>**維護**：你已經系統化、穩定而且常常重複的工作，用來讓你建好的東西持續運作，像是行銷或客服。
+3. <small>Recovery – Subconscious work that almost everyone ignores. The rest, leisure, and lack of narrow focused stress that allows breakthrough ideas to form the future of your work.</small><br>**恢復**：幾乎所有人都忽略的潛意識工作。休息、閒暇，還有不被狹窄的專注壓力綁住的狀態，讓突破性的想法得以成形，塑造你未來的工作。
+
+<small>Your goal, then, is to build for one hour a day until you are able to pursue what you want full time. Then you start to think about transitioning into maintenance work.</small><br>
+所以你的目標，是每天花一小時建造，直到你能全職追求你想要的東西。到那時，再開始考慮轉向維護型的工作。
+
+<small>But what do you build?</small><br>
+可是要建造什麼？
+
+<small>How do you pierce through the distractions and inner voice that seems to be your enemy?</small><br>
+你要怎麼穿過那些干擾，還有那個好像處處跟你作對的內心聲音？
+
+<small>Where do you find a never-ending source of motivation to show up every day?</small><br>
+你要去哪裡找一個永遠用不完的動力來源，讓自己每天都出現？
+
+<small>The answers to those questions determine much of your life.</small><br>
+這些問題的答案，決定了你人生的一大部分。
+
+<small>I have 6 ideas to share with you on deep productivity. Not just "sit down and do the work" because that's <mark>been ran through</mark> enough and obviously hasn't fixed everyone's problems. You need understanding. We need to dissect the psychology of focus, how distractions work, and finally a protocol you can use to make your one hour a day count.</small>[^1]<br>
+關於深度生產力，我有 6 個想法要跟你分享。不只是「坐下來做事」，因為這句話已經<mark>被講到爛了</mark>，而且顯然沒解決大家的問題。你需要的是理解。我們要拆解專注的心理學、干擾怎麼運作，最後給你一套流程，讓你每天那一小時算數。
+
+<small>This will be comprehensive. A complete focus masterclass so you can get 10 books worth of knowledge from one article.</small><br>
+這篇會很完整。一堂完整的專注大師課，讓你從一篇文章拿到 10 本書份量的知識。
+
+<small>My hope is that I leave you with no option but to feel clear on what you want out of life and how to get it.</small><br>
+我希望讀完之後，你別無選擇，只能清楚知道自己想從人生得到什麼，又要怎麼得到。
+
+<small>Because of that, this will be long. All I ask is that you dedicate your full attention. If you don't have the time, bookmark it and come back to it.</small><br>
+也因為這樣，這篇會挺長的。我只要求你全神貫注。如果現在沒時間，先收藏起來，之後再回來讀。
+
+<small>Let's begin.</small><br>
+我們開始吧。
+
+## I：為什麼坐下來做事這麼難
+
+> <small>The optimal state of inner experience is one in which there is order in consciousness. This happens when psychic energy—or attention—is invested in realistic goals, and when skills match the opportunities for action. The pursuit of a goal brings order in awareness because a person must concentrate attention on the task at hand and momentarily forget everything else.</small><br>
+> 內在經驗的最佳狀態，是意識裡有秩序的狀態。當心理能量，也就是注意力，投注在實際可行的目標上，而且技能跟行動的機會相稱時，這種狀態就會出現。追求一個目標會讓覺知有秩序，因為人必須把注意力集中在眼前的任務上，暫時忘掉其他一切。
+>
+> <small>– Mihaly Csikszentmihalyi</small><br>
+> ——米哈里・契克森米哈伊
+
+<small>Your mind is a supercomputer running the game of life.</small><br>
+你的心智是一台跑著人生這場遊戲的超級電腦。
+
+<small>Your attention (an incredibly scarce resource), is the RAM.</small><br>
+你的注意力（一種極度稀缺的資源）就是 RAM。
+
+<small>RAM, for the non-technical, means "random access memory." It determines the performance of the computer.</small><br>
+給不懂技術的人：RAM 是「隨機存取記憶體」，它決定電腦的效能。
+
+<small>The more programs and browser tabs you have open, the slower your computer will be. The mind works the same way, but there's one major caveat... you have a threshold for how much your mind can process.</small><br>
+你開的程式和瀏覽器分頁越多，電腦就越慢。心智也是這樣運作，但有一個重要的但書……你的心智能處理的量有上限。
+
+<small>Humans can process around 50 bits of conscious information per second. The unconscious mind can manage about 11 million bits per second (this is for things like walking, sensing, accessing stored habits or patterns), but that's <mark>aside the point</mark>.</small>[^2]<br>
+人類每秒大約能處理 50 bits 的意識資訊。潛意識每秒大約能處理 1,100 萬 bits（用在走路、感知、調用存好的習慣或模式這類事情上），不過這<mark>不是重點</mark>。
+
+<small>In other words, when you add it up, you have about 125 billion bits of information to "use up" in your lifetime. That's it. That's your potential. Every single thing you give your attention lowers that number by a small amount. That should terrify you.</small><br>
+換句話說，全部加起來，你這輩子大約有 1,250 億 bits 的資訊可以「用掉」。就這樣。這就是你的潛能。你把注意力給出去的每一件事，都會讓這個數字少一點點。這應該讓你害怕。
+
+<small>Sadly, most people live with multiple high-demand programs running at the same time. It's no wonder they can't focus. Their attention is split between thoughts about regretful past mistakes, thoughts about stressful future tasks, desires for pleasure and entertainment to escape those, and open loops of tasks they were supposed to complete but forgot about (I'm looking at you dudes who forgot to take out the trash).</small><br>
+可悲的是，多數人活著的時候，同時跑著好幾個吃資源的程式。難怪他們沒辦法專注。他們的注意力被拆成好幾塊：對過去錯誤的後悔、對未來任務的壓力、想靠享樂和娛樂逃開這些的渴望，還有本來該做完卻忘了的未完成事項（說的就是你們這些忘記倒垃圾的傢伙）。
+
+<small>The list of distractions goes on, and that's the danger.</small><br>
+干擾的清單還長得很，這就是危險所在。
+
+<small>If you understand entropy, you understand that by doing nothing with your life, it only becomes more chaotic and overwhelming.</small><br>
+如果你懂熵，你就會懂：什麼都不做，你的人生只會變得更混亂、更讓人喘不過氣。
+
+<small>You don't stay the same.</small><br>
+你不會維持原樣。
+
+<small>You dig yourself deeper into a rut without trying.</small><br>
+你不用費力，就會把自己挖進更深的車轍裡。
+
+<small>The good life demands consistent effort toward your own goals. You know the feeling. When everything aligns and you enter a blur of fulfilling work. I want to show you how to replicate it.</small><br>
+好的人生需要持續朝自己的目標努力。你知道那種感覺：一切都對上了，你進入一段充實到時間都模糊掉的工作狀態。我想讓你知道怎麼重現它。
+
+<small>Entropy, for those wondering, is one of the most fundamental principles in physics. The simple version is that there are vastly more ways for things to be disorganized than organized, so systems naturally tend toward messier and often more chaotic states. Energy needs to be put into keeping things ordered.</small><br>
+給好奇的人：熵是物理學最基本的原理之一。簡單版是，事物變亂的方式遠比保持整齊的方式多，所以系統自然會往更亂、常常也更混沌的狀態走。要維持秩序，就得投入能量。
+
+<small>As an everyday example, if you don't put energy into maintaining your bookshelf, books will end up all over your house, at your friend's house, and in places you didn't think they could end up. The longer you go without organizing your shelf, the more effort it will take when you finally decide to.</small><br>
+舉個日常的例子：如果你不花力氣整理書架，書會散落在家裡各處、朋友家，還有你想都想不到的地方。你越久不整理書架，等你終於決定要整理時，要花的力氣就越大。
+
+<small>Further, if you don't put effort into cleaning your room, it will slowly get messier and messier until you're late for work because your good socks are under a pizza box from last week.</small><br>
+再來，如果你不花力氣打掃房間，它會慢慢越來越亂，亂到你上班遲到，因為你那雙好襪子壓在上週的披薩盒底下。
+
+<small>Psychic entropy (or the mind tending toward disorder) can then be a useful metaphor to view focus and distractions through. This can be useful for creativity, as we will learn when we talk about a better type of routine, but when it comes to focused work, it's obvious why you can't laser in on one thing.</small><br>
+所以，心理熵（也就是心智往失序走的傾向）是一個挺好用的比喻，可以拿來看專注和干擾。等我們談到一種更好的作息時會講到，這對創意其實有幫助；但說到專注工作，你為什麼沒辦法盯死一件事，原因就很明顯了。
+
+<small>You aren't productive because you don't have clarity.</small><br>
+你沒有生產力，是因為你不夠清楚。
+
+<small>You don't have clarity because you allow your attention to drift toward one distraction, and before you know it, your mind is like the end of a frat party. People passed out everywhere and you don't even know where to start cleaning.</small><br>
+你不夠清楚，是因為你放任注意力飄向一個干擾，回過神來，你的腦袋已經像兄弟會派對散場後的現場：到處都是醉倒的人，你連要從哪裡開始收拾都不知道。
+
+<small>The good thing is that the solution is simple, but powerful.</small><br>
+好消息是，解法很簡單，而且有力。
+
+## II：怎麼隨時解鎖瘋狂的專注力
+
+![挑戰與技能的心流象限圖](https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-i1.webp)<br>
+<small>credit to Dan Koe（@thedankoe）</small>
+
+<small>Clarity, importance, and urgency.</small><br>
+清晰、重要、急迫。
+
+<small>Those are the critical ingredients that prevent distractions from penetrating your mind. Those are the requirements needed for deep focused work.</small><br>
+這三樣是讓干擾鑽不進你腦袋的關鍵成分，也是深度專注工作的必要條件。
+
+- <small>To gain clarity, you need to choose a task that is challenging enough to be novel.</small><br>要得到清晰，你得選一個有挑戰性、挑戰到讓你覺得新鮮的任務。
+- <small>If that task overwhelms you, you need to break the task down into sub-goals that you do have clarity on. Then, you execute and acquire the skill that allows you to continue moving to the main task.</small><br>如果那個任務讓你招架不住，就把它拆成你確實清楚的子目標。然後去執行，學到讓你能繼續往主任務前進的技能。
+- <small>For you to find something important, you need to fully understand (1) where your life will end up without achieving the goal and (2) what your potential could be if you achieved the goal.</small><br>要讓一件事對你來說重要，你得完全理解兩件事：(1) 沒達成這個目標，你的人生會走到哪裡；(2) 達成這個目標，你的潛力可以到哪裡。
+
+<small>Urgency is what gets you to sit down and work right now rather than later, but we'll discuss the exact protocol for all of this in a few paragraphs.</small><br>
+急迫感讓你現在就坐下來工作，而不是等一下。不過這一切的具體流程，我們再過幾段會講。
+
+<small>The simplest formula for reaching the flow state, or the most optimal state of experience, is to ensure that the challenge you are taking on is just barely above your skill level.</small><br>
+進入心流（也就是最佳的經驗狀態）最簡單的公式，是確保你接下的挑戰，只比你的技能水準高一點點。
+
+<small>Because think about it.</small><br>
+因為你想想看。
+
+<small>If the challenge of a goal is too high for your skill level, you get anxious. If the challenge is too low, you get bored. In a video game, you wouldn't fight a level 100 character when you are a level 1. It wouldn't be fun, obviously.</small><br>
+目標的挑戰太高、超出你的技能，你會焦慮；挑戰太低，你會無聊。玩電玩的時候，你不會在 1 級時去打 100 級的角色。那顯然不好玩。
+
+<small>Imagine you're at a job. The work is repetitive and doesn't challenge you in the slightest. You get bored, and that boredom leads to self-centeredness. Your focus breaks and you start to think of better things you could be doing.</small><br>
+想像你在上班。工作重複，一點挑戰性都沒有。你覺得無聊，而無聊會讓你變得以自我為中心。你的專注斷掉，開始想著自己本來可以去做的更好的事。
+
+<small>Now imagine you're forced to speak in front of a thousand people. You haven't practiced before. It's overwhelming, so you become anxious. That anxiety leads to self-consciousness. Your focus turns inward and negative thoughts flood your mind about how you aren't good enough.</small><br>
+再想像你被迫在一千個人面前演講。你從沒練習過。這讓你招架不住，所以你焦慮。焦慮讓你變得在意自己的樣子。你的注意力轉向內在，腦中湧進一堆「我不夠好」的負面念頭。
+
+<small>But these aren't always a bad thing.</small><br>
+但這些不一定是壞事。
+
+<small>They are only the enemies when you are trying to focus. And that's just it... People aren't focused on the tasks that will actually create the life they want. They get stuck in "doing mode" (a narrow state of stress that prevents you from registering ideas or opportunities that could change your life) and feel like they are worthless if they aren't being productive, because society has convinced them that productivity is the highest value.</small><br>
+只有在你想專注的時候，它們才是敵人。重點就在這裡……大家專注的，並不是真正能創造他們想要的人生的那些任務。他們卡在「做事模式」裡（一種狹窄的壓力狀態，會讓你察覺不到可能改變人生的想法或機會），而且一沒有生產力就覺得自己沒價值，因為社會說服了他們：生產力是最高的價值。
+
+<small>Boredom, in fact, can be a gateway to novelty.</small><br>
+事實上，無聊可以是通往新鮮事物的入口。
+
+<small>Anxiety can very well be the chaos you need for ultimate creativity.</small><br>
+焦慮也很可能正是你發揮極致創意所需要的混亂。
+
+<small>Your inability to sit in a room alone is likely the source of most of your problems.</small><br>
+你沒辦法獨自待在一個房間裡，這大概就是你大部分問題的根源。
+
+<small>So what's missing?</small><br>
+那到底少了什麼？
+
+<small>The answer lies in the fact that everyone works too much.</small><br>
+答案在於：每個人都工作得太多了。
+
+## III：極度成功的創作者怎麼安排一天
+
+> <small>Fill your brain in the afternoons with books, learning, and socialization</small><br>
+> 下午，用書、學習和社交把腦袋填滿
+>
+> <small>Empty your brain before bed with journaling, planning, and meditation</small><br>
+> 睡前，用寫日記、做計畫和冥想把腦袋清空
+>
+> <small>Use your brain in the morning with creation, output, and focus</small><br>
+> 早上，用創作、產出和專注把腦袋用起來
+
+<small>I've always had some form of aversion toward Western work culture.</small><br>
+我對西方的工作文化，一直有某種反感。
+
+- <small>80-hour work weeks</small><br>一週工作 80 小時
+- <small>High-pressure environments</small><br>高壓環境
+- <small>Little time for rest and recovery</small><br>幾乎沒時間休息和恢復
+
+<small>It never seemed "right" to me. It was mechanical. Robotic. Soulless. Why would I work on something I dislike, for people I dislike, knowing that my actions don't contribute to my future? Because if they did, I wouldn't have a problem working, because it wouldn't feel like work.</small><br>
+我從來不覺得那是「對的」。它很機械、像機器人、沒有靈魂。我為什麼要替我不喜歡的人，做我不喜歡的事，還明知道我做的事對我的未來沒有貢獻？因為如果有貢獻，我工作起來就不會有問題，因為那感覺不像工作。
+
+<small>Most people wear overwork as a badge of honor.</small><br>
+多數人把過勞當成榮譽勳章戴在身上。
+
+<small>But the artists, creatives, and visionaries we actually remember aren't participating in that imaginary race.</small><br>
+可是我們真正記得的那些藝術家、創作者和遠見者，都沒有參加那場想像出來的賽跑。
+
+<small>The ancient Greeks, as an example, saw rest as a gift. It was the pinnacle of civilized life. Almost every ancient society recognized that both work and rest were necessary for a good life. One provided the means to live, the other gave meaning to life. It wasn't until industrialization that 9-5 jobs even became a thing, and now we can't imagine our lives any other way. Before that, most people were self-employed farmers and artisans. They directed their own work, which is going to be a critical decision one must make as AI continues to accelerate the automation of jobs.</small><br>
+舉例來說，古希臘人把休息看成一種恩賜，那是文明生活的頂點。幾乎每個古代社會都承認，工作和休息都是好生活不可少的：一個提供活下去的手段，一個賦予生活意義。直到工業化，朝九晚五的工作才出現，而現在我們已經想像不出別種過日子的方式。在那之前，多數人是自雇的農夫和工匠，自己決定自己的工作。隨著 AI 持續加速讓工作自動化，這會是每個人都得做的關鍵決定。
+
+<small>When we reverse engineer the lifestyles of highly successful creatives, we see the same pattern.</small><br>
+當我們回頭拆解極度成功的創作者怎麼過生活，會看到同樣的模式。
+
+![著名創作者的每日作息表](https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-i2.webp)<br>
+<small>credit to Dan Koe（@thedankoe）</small>
+
+<small>They didn't grind 16 hours a day (well, sometimes they did, but it was because they chose to, not because they were forced to, massive difference).</small><br>
+他們沒有每天拚 16 個小時（好啦，有時候會，但那是因為他們自己選擇，不是被逼的，這兩者天差地遠）。
+
+<small>In fact, most of their time was spent in leisure, yet they contributed some of the most important ideas to society that have impacted our lives today. They lounged by the pool, played tennis, or paced the grounds of the Apple campus because they were one of the few people who realized what happens in the brain while at rest. That's when their best "work" was done.</small><br>
+事實上，他們大部分的時間都花在閒暇上，卻為社會貢獻了一些最重要、影響到我們今天生活的想法。他們在泳池邊躺著、打網球，或是在 Apple 園區裡來回踱步，因為他們是少數明白大腦在休息時會發生什麼事的人。他們最好的「工作」，就是在那時候完成的。
+
+<small>(By the way, when I say "rest," I don't mean bubblebaths and wine. Most people use cheap pleasures as an escape from the life they hate and call it rest.)</small><br>
+（順帶一提，我說的「休息」不是泡泡浴配紅酒。多數人用廉價的享樂逃離自己討厭的生活，然後把這叫做休息。）
+
+<small>Rest occurs when focus shifts inward.</small><br>
+當注意力轉向內在，休息才會發生。
+
+<small>When you stop focusing on external tasks, your brain automatically shifts into the Default Mode Network, which connects regions of the brain associated with visual thinking and creativity.</small><br>
+當你不再專注於外在任務，大腦會自動切換到預設模式網路（Default Mode Network），它連接了大腦裡跟視覺思考和創意有關的區域。
+
+<small>The interesting thing is, our brains don't use much less energy in this mode. Meaning, while you are at rest, your brain is still at work, and it is working quite hard. This is the secret of successful creatives. They take their rest, because society isn't going to give it to them, and their brain lights up with ideas that they can quickly jot down. Then, when it's time for a deep focus session, they bring those ideas to life by applying them to a meaningful project that leads to the future they desire.</small><br>
+有趣的是，大腦在這個模式下用的能量並沒有少很多。也就是說，你在休息的時候，大腦還在工作，而且工作得挺賣力的。這就是成功創作者的秘密。他們主動拿回自己的休息時間，因為社會不會給他們；而他們的大腦會冒出一堆想法，讓他們快速記下來。然後，到了深度專注的時段，他們把這些想法用在一個有意義的專案上，把它們變成真的，通往他們想要的未來。
+
+<small>With that, the best daily routine does not come from the latest podcast you listened to. It comes from 3 activities.</small><br>
+所以，最好的每日作息不是來自你最近聽的那集 podcast，而是來自 3 種活動。
+
+- <small>One that fills your mind – you need education, ideas, and novel resources you can apply toward your goals. This leads to intrinsic motivation.</small><br>**填滿心智的活動**：你需要學習、想法，以及能用在目標上的新資源。這會帶來內在動機。
+- <small>One that empties your mind – you don't want to be trapped in a chaotic bubble of thoughts and useful ideas. That's exactly how you make zero progress. Write things down.</small><br>**清空心智的活動**：你不會想困在一團混亂的念頭和有用想法裡。那正是你毫無進展的原因。把東西寫下來。
+- <small>One that uses your mind – you need a vessel to focus your efforts. A project. A business. Something of your own that you can apply your education and ideas to.</small><br>**使用心智的活動**：你需要一個容器來集中你的努力。一個專案、一門生意，某個屬於你自己、能把所學和想法用上去的東西。
+
+<small>We will discuss the last one so you can get into a state of deep focused work, but for now, you have my permission to rest, because that is what makes your work impactful.</small><br>
+我們會再談最後一種，讓你能進入深度專注的工作狀態。但現在，我准許你休息，因為休息才會讓你的工作有影響力。
+
+<small>Go on a walk.</small><br>
+去散個步。
+
+<small>Drive up to the woods for a day.</small><br>
+開車去樹林裡待一天。
+
+<small>Pull out a notebook and imagine a better future.</small><br>
+拿出一本筆記本，想像一個更好的未來。
+
+<small>Of course, this all sounds cute, but it still doesn't help the people who don't know what to do. And it especially doesn't help the people who don't have the motivation to step into a new life.</small><br>
+當然，這些聽起來都挺可愛的，但對不知道該做什麼的人還是沒幫助，對沒有動力踏進新生活的人更沒幫助。
+
+## IV：想讓人生改變，你就得極端
+
+<small>There are a few moments in my life that I remember vividly.</small><br>
+我人生裡有幾個時刻，我記得特別清楚。
+
+<small>They always followed the same pattern.</small><br>
+它們總是照著同一個模式走。
+
+<small>First, I felt a sense of tension with the lack of progress I was making. I knew something had to change.</small><br>
+第一，我對自己沒有進展感到一種緊繃。我知道有些事非改變不可。
+
+<small>Second, that tension became unbearable. I knew that I was letting my future self down.</small><br>
+第二，那股緊繃變得讓人受不了。我知道我正在辜負未來的自己。
+
+<small>Third, I disappeared. I started over from scratch. My life seemingly flipped in an instant and I entered a season of deep obsession towards a goal.</small><br>
+第三，我消失了。我從零開始。我的人生好像轉眼間翻了過來，我進入一段對某個目標深深著迷的時期。
+
+<small>I wanted to understand this process, so I went looking. Here's what I found.</small><br>
+我想搞懂這個過程，所以去找了答案。以下是我找到的。
+
+### 1) 極端會改變你的大腦
+
+<small>"Neurons that fire together, wire together."</small><br>
+「一起放電的神經元會連在一起。」
+
+<small>That's Hebb's Law, a famous saying that summarizes a neuropsychological theory related to neuroplasticity.</small><br>
+這是赫布定律（Hebb's Law），一句有名的話，總結了一個跟神經可塑性有關的神經心理學理論。
+
+<small>Neuroplasticity, as you may know, is your brain's ability to rewire itself by forming new neural connections throughout life. Your brain isn't fixed and rigid. It can adapt, learn, and change based on your experiences, thoughts, and actions.</small><br>
+你可能知道，神經可塑性是大腦一輩子都能形成新的神經連結、重新接線的能力。你的大腦不是固定死板的，它會根據你的經驗、想法和行動去適應、學習和改變。
+
+<small>Being extreme about changing your life helps quicken this process.</small><br>
+用極端的方式改變人生，會加快這個過程。
+
+<small>People scream about how "consistency is key," which is true due to repetition reinforcing neural pathways through consistent effort, but we can take it a step further.</small><br>
+大家拚命喊「持之以恆是關鍵」。這沒錯，因為持續的努力帶來重複，重複會強化神經通路。但我們可以再往前走一步。
+
+<small>Novelty and challenge stimulate neuroplasticity even more.</small><br>
+新鮮感和挑戰，對神經可塑性的刺激更大。
+
+<small>So, when you flip the switch and pursue a goal with all your might, you put your brain in an environment that quickly adapts and helps that become your new standard.</small><br>
+所以，當你切換開關、用盡全力追求一個目標，你就把大腦放進一個會快速適應的環境，幫你把這變成新的標準。
+
+### 2) 強度和著迷會調出一杯神經化學雞尾酒
+
+<small>Most people fall into a rut because they seek extrinsic motivators.</small><br>
+多數人陷進車轍，是因為他們追求外在的動機。
+
+<small>But when you're obsessed in the context of this discussion, you are fueled by intrinsic motivators.</small><br>
+但在我們討論的這個脈絡下，當你著迷的時候，推動你的是內在的動機。
+
+<small>Each of which stacks onto and strengthens each other in a way that sustains some degree of flow (optimal experience, or one of the most enjoyable states of mind):</small><br>
+這些動機會一層層疊上去、互相強化，讓你維持某種程度的心流（最佳經驗，也就是最享受的心智狀態之一）：
+
+1. <small>Curiosity – The desire to explore the unknown, learn how to change, and fill knowledge gaps. Results in good dopamine from novelty and norepinephrine which heightens attention preparing you to learn.</small><br>**好奇心**：想探索未知、學會怎麼改變、補上知識缺口的渴望。新鮮感帶來好的多巴胺，還有正腎上腺素，它會提高注意力，讓你準備好學習。
+2. <small>Passion – An intense enthusiasm is built for the path that allows you to change your life. Results in more good dopamine and norepinephrine.</small><br>**熱情**：對那條能改變你人生的路，建立起強烈的熱忱。帶來更多好的多巴胺和正腎上腺素。
+3. <small>Purpose – The feeling that your actions contribute to something larger than yourself. Achieving goals results in more dopamine which reinforces behavior. Serotonin stems from significance and belonging. Oxytocin stems from connection.</small><br>**使命感**：覺得自己的行動是在為比自己更大的東西做貢獻。達成目標會帶來更多多巴胺，強化這個行為。血清素來自意義感和歸屬感，催產素來自連結。
+4. <small>Autonomy – The desire to direct your own life and work. To control your choices, actions, and environment. Results in yet again more dopamine and a reduction in cortisol (the stress from feeling put in a box), allowing for creative decision making.</small><br>**自主**：想主導自己的人生和工作，掌控自己的選擇、行動和環境的渴望。又帶來更多多巴胺，皮質醇也會降低（那是被關進框框裡的壓力），讓你能做出有創意的決定。
+5. <small>Mastery – The process of learning and growing is its own reward. Results in sustainable good dopamine that keeps you in the game.</small><br>**精通**：學習和成長的過程本身就是獎勵。帶來可以持續的好多巴胺，讓你一直留在場上。
+
+<small>You start with curiosity and experimentation until you find one thing that pulls you deeper.</small><br>
+你從好奇和實驗開始，直到找到一件把你越拉越深的事。
+
+<small>You become passionate in the goal once enough effort is invested. You don't just choose your passion.</small><br>
+投入夠多的努力之後，你就會對那個目標產生熱情。熱情不是你直接挑出來的。
+
+<small>You attach that passion to something greater than yourself – a purpose.</small><br>
+你把那份熱情連到比你自己更大的東西上，也就是使命。
+
+<small>You break off the default path and acquire the skill to be autonomous and direct your own work, often through entrepreneurship.</small><br>
+你脫離預設的道路，學會自主、主導自己工作的技能，通常是透過創業。
+
+<small>You shift from shallow reasoning (making money, etc) to a philosophical sense of mastery, allowing you to stay in the game.</small><br>
+你從膚淺的理由（賺錢之類的）轉向一種哲學層次的精通感，讓你能一直留在場上。
+
+<small>You will understand how all of these come into play when we incorporate them into a daily focused work block.</small><br>
+等我們把這些放進每天的專注工作時段，你就會懂它們怎麼一起發揮作用。
+
+### 3) 你的心智會根據你著迷的東西過濾現實
+
+> <small>The man who conceives himself to be a "failure-type person" will find some way to fail, in spite of all his good intentions, or his willpower, even if opportunity is literally dumped in his lap. The person who conceives himself to be a victim of injustice, one "who was meant to suffer," will invariably find circumstances to verify his opinions.</small><br>
+> 認為自己是「失敗型的人」的人，不管他的本意多好、意志力多強，就算機會真的直接掉到他腿上，他也會想辦法失敗。認為自己是不公義的受害者、「注定要受苦」的人，總是會找到能證實自己看法的處境。
+>
+> <small>– Maxwell Maltz</small><br>
+> ——麥斯威爾・馬爾茲
+
+<small>Your brain operates on a salience network.</small><br>
+你的大腦靠一個顯著性網路（salience network）運作。
+
+<small>Meaning, whatever provides the most dopamine becomes the most important.</small><br>
+意思是，哪樣東西給的多巴胺最多，哪樣東西就變得最重要。
+
+<small>For our ancestors, their sole goal was sex and survival. That was what was important to them. Their minds were biased toward noticing scarce resources, such as fat, sugar, or salt.</small><br>
+對我們的祖先來說，唯一的目標是性和生存，那才是重要的。他們的心智偏向注意稀缺的資源，像是脂肪、糖或鹽。
+
+<small>In today's world, corporations and social media companies have hijacked this part of our brain. Digital fat, sugar, and salt. They've studied how this mechanism works endlessly and have weaponized it to keep you on their platform.</small><br>
+在今天的世界，企業和社群媒體公司劫持了大腦的這個部分：數位的脂肪、糖和鹽。他們沒完沒了地研究這個機制怎麼運作，把它變成武器，讓你一直留在他們的平台上。
+
+<small>This has led to the cheap dopamine epidemic we find ourselves in.</small><br>
+這造成了我們現在身處的廉價多巴胺流行病。
+
+<small>Our brain used to point out resources that would allow us to survive and thrive, but now there are so many distractions that we get trapped in this overwhelming bubble of nothingness. Our lives only become substantially worse unless we rip the band-aid off and laser in on a goal we choose for ourselves.</small><br>
+我們的大腦以前會指出能讓我們生存、茁壯的資源，但現在干擾多到讓我們困在一個讓人窒息、什麼都沒有的泡泡裡。除非我們一口氣撕掉 OK 繃，死盯著一個自己選的目標，否則人生只會明顯變得更糟。
+
+<small>Then, when you are obsessed with that goal, your mind starts to heal, and your newfound curiosity will guide you toward the knowledge, skills, and actions required for your unique form of success.</small><br>
+接著，當你對那個目標著迷，你的心智就開始復原，而你新找到的好奇心，會帶你走向你獨有的那種成功所需要的知識、技能和行動。
+
+<small>That leads us into how to structure your life to maximize this effect.</small><br>
+這就帶到下一個問題：要怎麼安排你的生活，把這個效果放到最大。
+
+## V：改變我人生的深度工作作息
+
+<small>You need a routine.</small><br>
+你需要一套作息。
+
+<small>And if you think you don't, you may not realize that you already have a routine that you didn't create. Your parents, teachers, employers, and society did.</small><br>
+如果你覺得自己不需要，你可能沒發現，你早就有一套不是你自己訂的作息。那是你的父母、老師、雇主和社會替你訂的。
+
+<small>Or your "routine" is not having a routine, which is still a routine.</small><br>
+或者你的「作息」就是沒有作息，而這也還是一種作息。
+
+<small>But we don't just want any old routine.</small><br>
+但我們要的不是隨便一套作息。
+
+<small>We want to ensure that what you are working on moves the needle toward the life you want.</small><br>
+我們要確保你在做的事，確實把你往想要的人生推進。
+
+<small>Especially if you only have one hour to spare.</small><br>
+特別是當你只有一個小時可以用的時候。
+
+<small>The protocol below will help you determine what is worth that one hour of your time.</small><br>
+下面這套流程會幫你判斷，什麼東西值得你花那一小時。
+
+<small>Other than that, I would highly encourage you to take intentional rest throughout your days.</small><br>
+除此之外，我挺鼓勵你在一天當中，刻意安排休息。
+
+<small>Personally, I structure my days as a priority ladder.</small><br>
+我自己是把每天排成一道優先順序的梯子。
+
+<small>I write first thing in the morning, as that is my highest leverage task. In my businesses, I'm the distribution guy. The success of the company is dependent on how well my writing does. 1 post can reach millions, which is an absurd amount of leverage (of course, that doesn't happen every time).</small><br>
+我早上第一件事就是寫作，因為那是我槓桿最大的任務。在我的公司裡，我是負責通路的人，公司的成敗跟著我寫的東西的表現走。一篇貼文可以觸及幾百萬人，這是誇張的槓桿（當然，不是每次都會這樣）。
+
+<small>For other people, especially if they haven't started on their own path, building the product could be the most important task to spend their one hour on. Then, once it's built (remember that there are 3 types of work - building, maintenance, recovery), they can start to shift their priorities around.</small><br>
+對其他人來說，特別是還沒踏上自己的路的人，打造產品可能就是那一小時最該做的事。等產品做好了（記得工作有 3 種：建造、維護、恢復），再開始調整優先順序。
+
+<small>I tend to structure my work blocks in two ways - productivity blocks and creativity blocks. Two completely different modes of focus. One narrow one open.</small><br>
+我的工作時段通常分兩種：生產力時段和創意時段。兩種完全不同的專注模式，一種窄，一種開。
+
+<small>I work on the highest priority task for block one, first thing in the morning, then I go on a walk as a creativity block (remember the Default Mode Network in the brain). On that walk, sometimes I read, sometimes I think, other times I try to solve a problem. Then I repeat the process for a few more rounds until that day's work is done. That acts as a hard stop for thinking about work, allowing my mind to do what it does best.</small><br>
+早上一起來，第一個時段我做優先順序最高的任務，然後去散步，當作創意時段（記得大腦的預設模式網路嗎）。散步的時候，有時候我讀東西，有時候想事情，有時候試著解決一個問題。接著我重複這個流程幾輪，直到那天的工作做完。這就是我停止想工作的硬性終點，讓我的心智去做它最擅長的事。
+
+<small>With that out of the way, here's the protocol to launch into a season of intense progress toward your goals.</small><br>
+講完這些，下面是讓你進入一段朝目標高速前進時期的流程。
+
+![願景金字塔：vision、anti-vision、mission、goals、projects、education、levers](https://s3.us-east-1.amazonaws.com/jialin-backrooms/blog-v2/dan-koe-extreme-focus-on-command-i3.webp)<br>
+<small>credit to Dan Koe（@thedankoe）</small>
+
+### 1) 願景與反願景
+
+<small>Become brutally aware of 2 things:</small><br>
+毫不留情地認清 2 件事：
+
+- <small>What you don't want</small><br>你不想要什麼
+- <small>Where you will end up if you keep taking the same actions</small><br>如果你繼續做一樣的事，你會落到哪裡
+
+<small>Observe the masses and see where mindless action leads. It's not pretty. Sit with your thoughts here. It's easier to know what you don't want (from experience) than what you want (from imagination).</small><br>
+觀察大眾，看看不經思考的行動會把人帶到哪裡。那不好看。在這裡跟自己的念頭待一會兒。知道自己不想要什麼（來自經驗），比知道自己想要什麼（來自想像）容易。
+
+<small>So, create an anti-vision for your future.</small><br>
+所以，替你的未來建立一個反願景。
+
+<small>Sit with a notebook and get specific.</small><br>
+拿一本筆記本坐下來，寫得具體一點。
+
+<small>Write out every single thing that you don't want and why. You should feel this deep sense of discomfort <mark>start to do it</mark>. Do not stop writing until you feel this.</small>[^3]<br>
+把每一件你不想要的事和原因都寫出來。你應該會感覺到一種深深的不舒服<mark>開始去做</mark>。在感覺到它之前，不要停筆。
+
+<small>With that discomfort, get <mark>petty</mark>. Like really <mark>petty</mark>. Write down exactly what your life would look like if you were able to create it from scratch. Think of the big goals you've always thought of achieving but set on the bookshelf because they aren't "rational."</small>[^4]<br>
+帶著那股不舒服，變得<mark>小心眼</mark>一點。真的很<mark>小心眼</mark>的那種。把你的人生如果能從零打造，會長什麼樣子，精確地寫下來。想想那些你一直想達成、卻因為「不理性」而擱在書架上的大目標。
+
+<small>If your friends and family think you wouldn't achieve these goals, even better.</small><br>
+如果你的朋友和家人覺得你達不到這些目標，那更好。
+
+<small>In that same notebook from above, write out exactly what you are going to do to achieve those things. Write down every little thing you will need to learn. From the top down - your ideal future to the exact step you must take - map out what needs to be done.</small><br>
+在同一本筆記本裡，精確寫出你要做些什麼來達成這些事。把你需要學的每一件小事都寫下來。從上往下，從理想的未來一路寫到你必須踏出的那一步，把該做的事畫成一張地圖。
+
+<small>The last thing you are going to write down is all of the potential distractions standing in the way of the life you want.</small><br>
+最後要寫的，是所有可能擋在你和你想要的人生之間的干擾。
+
+<small>Success is less about being disciplined and more about removing the distractions that make discipline difficult.</small><br>
+成功跟自律的關係比較小，跟移除那些讓自律變困難的干擾關係比較大。
+
+<small>Next, disappear.</small><br>
+接著，消失。
+
+<small>Not from life, but from what is binding you to your old ways.</small><br>
+不是從人生裡消失，是從那些把你綁在舊習慣上的東西裡消失。
+
+<small>These can be people, games, apps. It's easier to remove everything at once and deal with the pain than it is to tell everyone your plans (and listen to their crab-in-a-bucket opinions).</small><br>
+這些可能是人、遊戲、app。一次全部移除，然後承受那份痛，比跟每個人說你的計畫（再聽他們那些桶中螃蟹式的意見）容易。
+
+<small>In other words, break your addiction with feeling horrible.</small><br>
+換句話說，戒掉你對「感覺很糟」的上癮。
+
+<small>Usually due to giving time and energy to people, activities, and things that don't care for your well-being.</small><br>
+這通常是因為你把時間和精力給了不在乎你好不好的人、活動和事物。
+
+<small>You don't need to explain yourself.</small><br>
+你不需要解釋。
+
+### 2) 建立目標的階層
+
+<small>The mind craves order.</small><br>
+心智渴望秩序。
+
+<small>You need to create a new mental frame that you can tap into at anytime. And remember, you need to put energy into the system that will create the life you want, or else your mind will slowly become more disordered and chaotic, whether you like it or not.</small><br>
+你需要建立一個隨時都能取用的新心智框架。記得，你得把能量投入那個會創造你想要的人生的系統，不然不管你喜不喜歡，你的心智都會慢慢變得更失序、更混亂。
+
+<small>That's what we're doing here.</small><br>
+這就是我們現在在做的事。
+
+<small>We're creating an impenetrable frame.</small><br>
+我們在建立一個打不穿的框架。
+
+<small>We aren't setting goals in hopes that we achieve them.</small><br>
+我們設目標，不是為了期望達成它們。
+
+<small>Big goals are for direction. Small goals are for clarity. You are simply making an educated guess at the path you need to take. When it comes to actually moving along that path, you will need to adapt in real time, which is what we will learn last.</small><br>
+大目標給方向，小目標給清晰。你只是對自己該走的路做一個有根據的猜測。真的沿著那條路走的時候，你得即時調整，這是我們最後要學的。
+
+<small>You don't need endless motivation when the task in front of you is so stupidly simple that you can't help but complete it.</small><br>
+當眼前的任務簡單到蠢，蠢到你忍不住就把它做完，你就不需要無窮的動力。
+
+<small>Break down your vision into small pieces.</small><br>
+把你的願景拆成小塊。
+
+<small>Create a 10-year goal.</small><br>
+訂一個 10 年目標。
+
+<small>Then a 1-year goal.</small><br>
+再訂一個 1 年目標。
+
+<small>Then a 1-month goal.</small><br>
+再訂一個 1 個月目標。
+
+<small>Then a 1-week goal.</small><br>
+再訂一個 1 週目標。
+
+<small>But now we need something worth working on. That is arguably the missing piece from most people's lives.</small><br>
+但現在我們需要一個值得投入的東西。這大概就是多數人生活裡缺的那塊拼圖。
+
+### 3) 用專案來學習
+
+<small>You know what you don't want out of life.</small><br>
+你知道自己不想從人生得到什麼。
+
+<small>You have an idea of what you want out of life.</small><br>
+你大概知道自己想從人生得到什麼。
+
+<small>Now you need to acquire the skills and knowledge that bridge the gap between both.</small><br>
+現在你需要學到能填平兩者之間落差的技能和知識。
+
+<small>How do you slowly start moving into the unknown by having a way to order any potential chaos along the way?</small><br>
+要怎麼一邊慢慢走進未知，一邊有辦法整理路上可能出現的混亂？
+
+<small>Personal projects.</small><br>
+個人專案。
+
+<small>The best way to learn is to build a real-world project and only search for information when you need it. How much you learn is directly correlated with how much progress you make on the project.</small><br>
+最好的學習方式，是做一個真實世界的專案，只在需要的時候才去找資料。你學到的量，跟你在專案上的進度直接相關。
+
+<small>When you watch endless tutorials, you fill your mind with noise. Most of that information goes to waste. It leads to overwhelm, anxiety, and slows down how fast you learn. When it comes time to actually build the project, you feel as if you learned nothing, because you still don't know what to do. Endless consumption creates endless options. We don't want that.</small><br>
+當你看沒完沒了的教學影片，你是在拿雜訊塞滿腦袋。大部分的資訊都浪費掉了。它讓你招架不住、焦慮，還會拖慢你學習的速度。等到真的要動手做專案，你會覺得自己什麼都沒學到，因為你還是不知道該做什麼。無止盡的消費，會製造無止盡的選項。我們不要那樣。
+
+<small>As an example, it is rare that people just learn Photoshop from watching tutorials. They have an image they want to create. They try and fail, and from that failure, they have something specific to learn that can be directly applied. No knowledge goes to waste. You try, fail, and search for the information you need right when you need it.</small><br>
+舉例來說，很少有人是光看教學就學會 Photoshop 的。他們心裡有一張想做的圖。他們嘗試、失敗，從失敗裡得到一個具體、可以直接用上的東西去學。沒有知識被浪費。你嘗試、失敗，在需要的當下去找你需要的資料。
+
+<small>For those wondering, a "project" can be anything. Your health can be a project. Your business can be a project. A project is simply a structured way of achieving a goal, or making progress toward a goal.</small><br>
+給好奇的人：「專案」可以是任何東西。你的健康可以是一個專案，你的生意也可以。專案就只是一種有結構的方式，用來達成一個目標，或朝一個目標前進。
+
+<small>The bridge between where you are and where you want to be is a series of projects that reflect the value you've developed in yourself. If you'd like, you can turn that project into a product, because you've solved a problem in your own life and can now help others do the same. A quality project is the only qualification you need to start a business nowadays, or even get hired by posting about it online, which is an incredible thing considering it is one of the last options to take once everything is automated out of existence.</small><br>
+連接你現在的位置和你想去的地方的那座橋，是一系列專案，反映出你在自己身上培養出來的價值。如果你想，可以把專案變成產品，因為你已經解決了自己人生裡的一個問題，現在可以幫別人解決一樣的問題。如今，一個有品質的專案，就是你創業唯一需要的資格，甚至只要把它放上網就能被錄用。考慮到等一切都被自動化到消失之後，這會是最後剩下的選項之一，這件事挺了不起的。
+
+<small>Here's how you start:</small><br>
+這樣開始：
+
+<small>Choose something to build that moves the needle toward what you want in life. Think of it as a traditional goal, but a project turns that goal into a system. Create a note and brain dump everything that comes to mind. Save 3-5 sources of inspiration you want to emulate. Study those sources and break down their structure. Outline the project into sections, milestones, and what you need to learn.</small><br>
+選一個能把你往人生想要的方向推進的東西來做。把它想成傳統的目標，只是專案會把目標變成一個系統。開一則筆記，把腦中浮現的一切都倒出來。存 3 到 5 個你想效法的靈感來源。研究這些來源，拆解它們的結構。替專案列出大綱：各個部分、里程碑，以及你需要學的東西。
+
+<small>Now that you're ready to start, don't start learning. Start with what you know.</small><br>
+現在你準備好開始了，但不要先開始學。從你已經會的東西開始。
+
+<small>Learning comes from struggle, not memorization. Start the project. Let it expose the gaps in your knowledge. Try to figure it out. Search for the answer when your mind is most likely to remember it.</small><br>
+學習來自掙扎，不是來自背誦。開始做專案，讓它暴露出你知識裡的缺口。試著自己搞懂。在你的腦袋最可能記住答案的時候，再去找答案。
+
+### 4) 能推動槓桿的任務
+
+<small>Every single day, complete at least 1-3 priority tasks that move the needle toward completing the project.</small><br>
+每一天，至少完成 1 到 3 個能推動專案完成的優先任務。
+
+<small>That is the only piece of productivity advice you need.</small><br>
+這是你唯一需要的生產力建議。
+
+<small>A good rule of thumb is this:</small><br>
+一個好用的經驗法則是：
+
+<small>After 2 weeks, if you haven't made any noticeable progress toward your goals, you are not moving the right levers. You are doing something wrong. Most people won't admit that, or they will intentionally do busy work to avoid making progress, because secretly they want to fail.</small><br>
+2 週後，如果你在目標上沒有任何明顯的進展，就代表你推的不是對的槓桿。你某個地方做錯了。多數人不會承認這一點，或者會刻意做些瞎忙的工作來避免進展，因為他們暗地裡想失敗。
+
+<small>That's an even bigger problem.</small><br>
+那是更大的問題。
+
+<small>Your mind notices opportunities to achieve your goals, and many people have an unconscious or deeply programmed goal of staying the same. They want to fail.</small><br>
+你的心智會注意到能達成目標的機會，而有不少人的無意識裡，或是被深深寫進腦袋裡的目標，就是維持原樣。他們想失敗。
+
+<small>So far, our anti-distraction frame is composed of a vision → anti-vision → hierarchy of goals → projects → lever-moving tasks.</small><br>
+到目前為止，我們的反干擾框架是這樣組成的：願景 → 反願景 → 目標階層 → 專案 → 推動槓桿的任務。
+
+<small>This creates a tight feedback loop that encourages more flow states, enjoyment, and progress.</small><br>
+這會形成一個緊密的回饋迴圈，帶來更多心流、樂趣和進展。
+
+<small>That's the foundation. That's what pushes you deeper into the unknown.</small><br>
+這是地基，是把你往未知更深處推的東西。
+
+<small>Lastly, how do you actually navigate the highs, lows, emotions, and uncertainty along the way?</small><br>
+最後，路上的高潮、低谷、情緒和不確定，你實際上要怎麼應對？
+
+## VI：你的潛力，由你願意擁抱的不確定來決定
+
+<small>Uncertainty is signal, not noise.</small><br>
+不確定是訊號，不是雜訊。
+
+<small>You're supposed to feel lost.</small><br>
+你本來就該覺得迷失。
+
+<small>You're supposed to feel overwhelmed.</small><br>
+你本來就該覺得招架不住。
+
+<small>You're supposed to feel like you have no idea what you're doing.</small><br>
+你本來就該覺得自己完全不知道自己在幹嘛。
+
+<small>What in the world did you expect to happen when you decided to change your life? Did you just think that all possible knowledge and skill would be deposited into your head the moment you tried to do something?</small><br>
+你決定改變人生的時候，到底期待會發生什麼？你以為在你嘗試做某件事的那一刻，所有可能的知識和技能就會直接存進你腦袋裡嗎？
+
+<small>When you commit to building your own thing, you commit to a life of uncertainty, because you commit to a life of learning.</small><br>
+當你決定打造自己的東西，你就是決定過一種充滿不確定的人生，因為你決定過一種不斷學習的人生。
+
+<small>The thing is, the most successful people don't flinch at this. They don't perceive uncertainty as something dangerous, so their fight or flight response doesn't go off. They can trek into the unknown with a clear head, allowing them to make proper decisions.</small><br>
+最成功的人面對這件事不會退縮。他們不把不確定看成危險，所以他們的戰或逃反應不會被觸發。他們能頭腦清楚地走進未知，做出適當的決定。
+
+<small>How?</small><br>
+怎麼做到的？
+
+<small>Because they realized that all outsized gains lie in their ability to embrace, manage, and extend uncertainty. They realized that the "certain" life is the least rewarding.</small><br>
+因為他們明白，所有超額的收穫，都來自他們擁抱、管理和延伸不確定的能力。他們明白，「確定」的人生回報最少。
+
+<small>A job is certain. Your paycheck reflects that. A business is uncertain, depending on what level you are operating at. Starting out with a local business, agency work, freelancing, or even information products is level one. It's uncertain, but it's simple, and you have a cap of about \$1 to \$5 million a year before you need to increase the stakes even further by hiring a team or expanding the business model into something like software or physical products.</small><br>
+上班是確定的，你的薪水就反映了這一點。做生意是不確定的，不確定的程度跟著你運作的層級走。從在地小生意、代理商、接案，甚至知識型產品起步，是第一級。它不確定，但簡單，一年大約有 100 萬到 500 萬美元的天花板，再往上就得加大賭注：組團隊，或把商業模式擴展到軟體或實體產品這類東西。
+
+<small>The same goes for investing. You can invest your savings in a "certain" 401k. That's level 1. You can invest in the stock market. That's level 2. You can invest in businesses, Bitcoin, or even more uncertain assets. Naturally, those have the highest returns on investment, but also the highest risk.</small><br>
+投資也一樣。你可以把積蓄放進「確定」的 401k 退休帳戶，那是第 1 級。你可以投資股市，那是第 2 級。你可以投資公司、比特幣，或更不確定的資產。這些自然有最高的投資報酬，也有最高的風險。
+
+<small>People are so afraid of making mistakes that they make the biggest mistake of them all, not making mistakes.</small><br>
+大家太怕犯錯，結果犯了最大的錯：不犯錯。
+
+<small>Imagine a self-driving car.</small><br>
+想像一台自駕車。
+
+<small>For years, it has received negative feedback that refines the system that shapes the mind of the car.</small><br>
+好幾年來，它不斷收到負面回饋，這些回饋一點一點修正塑造這台車「心智」的系統。
+
+<small>It can navigate roads with ease and may be arguably safer than a human driving the car.</small><br>
+它能輕鬆在路上行駛，甚至可以說可能比人類開車更安全。
+
+<small>Even though we often don't think of it like this, the self-driving car made millions if not billions of mistakes before it could actually reach a meaningful destination.</small><br>
+雖然我們通常不會這樣想，但自駕車在真正能抵達一個有意義的目的地之前，犯過幾百萬、甚至幾十億個錯。
+
+<small>I wish I could tell you that everyone reading this can just see success the first time they start working toward a goal. But if that were the case, the goal would lose all meaning.</small><br>
+我很希望能告訴你，每個讀到這裡的人，第一次朝目標努力就能成功。但如果真是那樣，目標就失去所有意義了。
+
+<small>Everything we just did is useful, but I cannot hold your hand throughout the process, nor can anyone else.</small><br>
+我們剛剛做的一切都有用，但我沒辦法在整個過程裡牽著你的手，其他人也不行。
+
+<small>You must go through the exact same process as every other successful person.</small><br>
+你必須走過跟每個成功的人一模一樣的過程。
+
+<small>You must invest in your portfolio of failures until you can afford to succeed.</small><br>
+你必須持續投資你的失敗組合，直到你負擔得起成功。
+
+<small>– Dan</small><br>
+——Dan
+
+---
+
+[^1]: 原文 "that's been ran through"，ran 應為過去分詞 run。只是文法，中文翻法不受影響。
+[^2]: 原文 "that's aside the point"，慣用語是 "beside the point"（離題、不是重點）。中文照慣用語的意思翻。
+[^3]: 原文 "You should feel this deep sense of discomfort start to do it"，句子少了連接詞，從上下文看應是 "as you start to do it"（開始寫的時候）。中文照原文翻，沒有補字，所以這句中文也是斷的。
+[^4]: 原文 "get petty. Like really petty"。petty 是「小心眼、斤斤計較」，跟後面要你寫下理想人生、想大目標的內容接不起來，可能是 pretty 或別的字打錯，也可能是作者想說「寫得瑣碎具體」。無法確定，中文照字面翻。
+16:T14b24,LS0tCnRpdGxlOiAiRnVsbCBndWlkZTogaG93IHRvIHVubG9jayBleHRyZW1lIGZvY3VzIG9uIGNvbW1hbmQiCmNyZWF0ZWRBdDogMjAyNi0xMi0xMlQyMTo1MDowMAp0YWdzOiBbdHJhbnNsYXRpb24sIHNlbGYtaGVscF0KZGVzY3JpcHRpb246ICJEYW4gS29lIOeahCBYIOmVt+aWhyBGdWxsIGd1aWRlOiBob3cgdG8gdW5sb2NrIGV4dHJlbWUgZm9jdXMgb24gY29tbWFuZO+8jOiLseaWh+WOn+aWh+iIh+S4reaWh+e/u+itr+mAkOauteWwjeeFp+OAgiIKLS0tCgotIOWOn+mhjO+8mkZ1bGwgZ3VpZGU6IGhvdyB0byB1bmxvY2sgZXh0cmVtZSBmb2N1cyBvbiBjb21tYW5kCi0g5L2c6ICF77yaRGFuIEtvZe+8iEB0aGVkYW5rb2XvvInvvIxYIOmVt+aWh++8jOeZvOaWh+aXpSAyMDI2IOW5tCAxIOaciCAxOCDml6UKLSDljp/mlofpgKPntZDvvJpodHRwczovL3guY29tL3RoZWRhbmtvZS9zdGF0dXMvMjAxMjk1NjYwMzI5Nzk2NDE2NwotIOS+neaTmu+8mmFwaS5meHR3aXR0ZXIuY29tIOWbnuWCs+eahOaWh+eroOWFqOaWhwotIOWwj+Wtl+aYr+iLseaWh+WOn+aWh++8jOS4i+S4gOihjOaYr+S4reaWh+OAguWOn+aWh+eahOmMr+eFp+WOn+aoo+S/neeVme+8jOeUqOieouWFieethuaomeWHuuS+hu+8jOiqquaYjuaUvuWcqOaWh+acq+iou+iFs++8m+S4reaWh+eFp+WOn+aWh+e/u++8jOS4jeS/ruatowoKLS0tCgohW+WOn+aWh+WwgemdouWcll0oaHR0cHM6Ly9zMy51cy1lYXN0LTEuYW1hem9uYXdzLmNvbS9qaWFsaW4tYmFja3Jvb21zL2Jsb2ctdjIvZGFuLWtvZS1leHRyZW1lLWZvY3VzLW9uLWNvbW1hbmQtY292ZXIud2VicCk8YnI+CjxzbWFsbD5jcmVkaXQgdG8gRGFuIEtvZe+8iEB0aGVkYW5rb2XvvIk8L3NtYWxsPgoKPHNtYWxsPllvdSBoYXZlbid0IGV4cGVyaWVuY2VkIGFueXRoaW5nIG5lYXIgd2hhdCB5b3UncmUgY2FwYWJsZSBvZi48L3NtYWxsPjxicj4K5L2g57aT5q236YGO55qE77yM6YKE6YGg6YGg5LiN5Yiw5L2g6IO95Yqb5omA5Y+K55qE56iL5bqm44CCCgo8c21hbGw+QW5kIGlmIHlvdSBsZWFybiBob3cgdG8gdW5sb2NrIHRoYXQgcG93ZXIsIHlvdSBjYW4gZG8gd2hhdCBtb3N0IHBlb3BsZSBjb25zaWRlciBpbXBvc3NpYmxlLjwvc21hbGw+PGJyPgrlpoLmnpzkvaDlrbjmnIPmgI7purzop6PpjpbpgqPogqHlipvph4/vvIzkvaDlsLHog73lgZrliLDlpJrmlbjkurroqo3ngrrkuI3lj6/og73nmoTkuovjgIIKCjxzbWFsbD5VbmZvcnR1bmF0ZWx5LCBtb3N0IHBlb3BsZSBoYXZlIHRoZSBpZGVhIG9mIHN1Y2Nlc3MgY29tcGxldGVseSBiYWNrd2FyZC48L3NtYWxsPjxicj4K5Y+v5oOc55qE5piv77yM5aSa5pW45Lq65bCN5oiQ5Yqf55qE5oOz5YOP5a6M5YWo5piv5Y+N6YGO5L6G55qE44CCCgo8c21hbGw+VGhleSB0aGluayB0aGV5IG5lZWQgdG8gZ3JpbmQgZm9yIDEyIGhvdXJzIGEgZGF5IGxpa2UgdGhlaXIgZmF2b3JpdGUgZW50cmVwcmVuZXVyIHRvIHNlZSBhbnkgZm9ybSBvZiByZXN1bHQuPC9zbWFsbD48YnI+CuS7luWAkeS7peeCuuimgeWDj+iHquW3seW0h+aLnOeahOWJtealreWutumCo+aoo++8jOavj+WkqeaLmiAxMiDlgIvlsI/mmYLvvIzmiY3mnIPnnIvliLDkuIDpu57miJDmnpzjgIIKCjxzbWFsbD5UaGUgcmVhbGl0eSBpcywgeW91IGhhdmUgcmVzcG9uc2liaWxpdGllcy4gSSBnZXQgaXQuIFNvbWUgb2YgeW91IGNhbid0IGp1c3QgbWFnaWNhbGx5IHNjcmFwZSBiYWNrIHRpbWUuIFlvdSBtYXkgaGF2ZSBhIGpvYiwga2lkcywgc3BvdXNlLiBUaG9zZSB0aGluZ3MgYXJlIGltcG9ydGFudC4gTWVhbmluZywgeW91IHByb2JhYmx5IGhhdmUgb25lIGhvdXIgYSBkYXkgeW91IGNhbiBwdXQgdG93YXJkIGEgYmV0dGVyIGZ1dHVyZS48L3NtYWxsPjxicj4K54++5a+m5piv77yM5L2g5pyJ6LKs5Lu76KaB5omb44CC5oiR5oeC44CC5pyJ5Lqb5Lq65rKS6L6m5rOV6K6K6a2U6KGT5Ly85Zyw5oqK5pmC6ZaT5pOg5Zue5L6G44CC5L2g5Y+v6IO95pyJ5bel5L2c44CB5pyJ5bCP5a2p44CB5pyJ5Y+m5LiA5Y2K77yM6YCZ5Lqb6YO95b6I6YeN6KaB44CC5Lmf5bCx5piv6Kqq77yM5L2g5q+P5aSp5aSn5qaC5Y+q5pyJ5LiA5YCL5bCP5pmC77yM5Y+v5Lul5oqV6LOH5Zyo5pu05aW955qE5pyq5L6G5LiK44CCCgo8c21hbGw+QW5kIHRoYXQncyBhIGdyZWF0IHRoaW5nLCBiZWNhdXNlIHlvdSBjYW4gZHJhc3RpY2FsbHkgY2hhbmdlIHlvdXIgbGlmZSBpbiAzNjUgaG91cnMuPC9zbWFsbD48YnI+CumAmeWFtuWvpuaMuuWlveeahO+8jOWboOeCuiAzNjUg5YCL5bCP5pmC5bCx6Laz5Lul5aSn5bmF5pS56K6K5L2g55qE5Lq655Sf44CCCgo8c21hbGw+T25lIGhvdXIgYSBkYXkuPC9zbWFsbD48YnI+Cuavj+WkqeS4gOWwj+aZguOAggoKPHNtYWxsPk9uZSBtZWFuaW5nZnVsIHByb2plY3QuPC9zbWFsbD48YnI+CuS4gOWAi+acieaEj+e+qeeahOWwiOahiOOAggoKPHNtYWxsPk9uZSB2aXNpb24gZm9yIHlvdXIgZnV0dXJlLjwvc21hbGw+PGJyPgrkuIDlgIvlsI3mnKrkvobnmoTpoZjmma/jgIIKCjxzbWFsbD5JZiB5b3UgY2FuIHNwZW5kIDggaG91cnMgYnVpbGRpbmcgc29tZW9uZSBlbHNlJ3MgZHJlYW1zLCB5b3UgY2FuIHNwZW5kIDEgaG91ciBidWlsZGluZyB5b3VyIG93bi48L3NtYWxsPjxicj4K5L2g6IO96IqxIDgg5YCL5bCP5pmC5pu/5Yil5Lq65a+m54++5aSi5oOz77yM5bCx6IO96IqxIDEg5YCL5bCP5pmC5omT6YCg6Ieq5bex55qE44CCCgo8c21hbGw+QW5kIGlmIHlvdSBoYXZlIG1vcmUgdGltZSB0byBzcGFyZSwgZXZlbiBiZXR0ZXIsIGJ1dCBkbyBub3QgdGhpbmsgdGhhdCB5b3UgIm5lZWQgbW9yZSB0aW1lLiIgWW91IG5lZWQgYSBkZWVwIHNlbnNlIG9mIGNsYXJpdHkgdGhhdCBhbGxvd3MgeW91IHRvIG1ha2UgdGhlIG1vc3Qgb2YgdGhlIHRpbWUgeW91IGN1cnJlbnRseSBoYXZlLiBBbmQgeW91IG5lZWQgdG8gZmVlbCBsaWtlIHlvdXIgZWZmb3J0cyBhcmUgbWFraW5nIGEgZGlmZmVyZW5jZSBpbiB5b3VyIGxpZmUuPC9zbWFsbD48YnI+CuWmguaenOS9oOacieabtOWkmuaZgumWk+WPr+S7peeUqO+8jOmCo+abtOWlve+8jOS9huS4jeimgeS7peeCuuS9oOOAjOmcgOimgeabtOWkmuaZgumWk+OAjeOAguS9oOmcgOimgeeahOaYr+S4gOeorua3seWIu+eahOa4heaZsOaEn++8jOiuk+S9oOaKiuePvuacieeahOaZgumWk+eUqOWIsOacgOWlveOAguS9oOS5n+mcgOimgeaEn+imuuWIsO+8jOiHquW3seeahOWKquWKm+ato+WcqOiuk+S6uueUn+acieaJgOS4jeWQjOOAggoKPHNtYWxsPkEgcGF0dGVybiBJJ3ZlIG5vdGljZWQgaW4gc3VjY2Vzc2Z1bCBjcmVhdGl2ZXMgYW5kIENFT3MgLSB0aGF0IGRpZG4ndCBzYWNyaWZpY2UgdGhlaXIgbGlmZSBmb3Igc3VjY2VzcyAtIGlzIHRoYXQgdGhleSBwaHlzaWNhbGx5IHdvcmtlZCB2ZXJ5IGxpdHRsZSwgeWV0IHBlb3BsZSBzZWUgdGhlbSBhcyBoYXJkIHdvcmtlcnMuIE1lbnRhbGx5LCB0aGV5IHdlcmUgYWx3YXlzIHRoaW5raW5nLCBwbG90dGluZywgYW5kIHNjaGVtaW5nLiBUaGV5IHdvcmtlZCBpbiB0aGVpciBtaW5kLiBBbmQgb25jZSB0aGV5IHdlcmUgY2xlYXIgb24gdGhlaXIgaWRlYSwgdGhleSBleGVjdXRlZCB3aXRoIHNwZWVkIHRoYXQgb3RoZXJzIGNvdWxkbid0IGNvbXBldGUgd2l0aC48L3NtYWxsPjxicj4K5oiR5Zyo5LiA5Lqb5oiQ5Yqf55qE5Ym15L2c6ICF5ZKMIENFTyDouqvkuIrvvIjmspLmnInngrrkuobmiJDlip/niqfnibLkurrnlJ/nmoTpgqPnqK7vvInms6jmhI/liLDkuIDlgIvmqKHlvI/vvJrku5blgJHlr6bpmpvli5XmiYvnmoTmmYLplpPlvojlsJHvvIzlj6/mmK/lpKflrrbpg73oprrlvpfku5blgJHlvojmi5rjgILlnKjohabooovoo6HvvIzku5blgJHkuIDnm7TlnKjmg7PjgIHlnKjnm6TnrpfjgIHlnKjorIDlioPjgILku5blgJHnmoTlt6XkvZzmmK/lnKjohabkuK3lrozmiJDnmoTjgILkuIDml6bmg7Pms5XmuIXmpZrkuobvvIzku5blgJHln7fooYznmoTpgJ/luqblv6vliLDliKXkurrot5/kuI3kuIrjgIIKCjxzbWFsbD5Qcm9kdWN0aXZpdHkgaXMgbGlrZSBmaXRuZXNzLCBhbmQgeW91IHdvdWxkbid0IHRyYWluIDggaG91cnMgYSBkYXkgd2l0aCBubyBmb29kIG9yIHNsZWVwIGFuZCBleHBlY3QgdG8gbWFrZSBwcm9ncmVzcy4gVGhlIHNhbWUgYXBwbGllcyB0byB0aGUgbWluZC48L3NtYWxsPjxicj4K55Sf55Si5Yqb5bCx5YOP5YGl6Lqr44CC5L2g5LiN5pyD5LiA5aSp57e0IDgg5bCP5pmC44CB5LiN5ZCD5LiN552h77yM6YKE5pyf5b6F6Ieq5bex5pyJ6YCy5q2l44CC5b+D5pm65Lmf5piv5LiA5qij44CCCgo8c21hbGw+V2l0aCB0aGF0LCB0aGVyZSBhcmUgMyB0eXBlcyBvZiB3b3JrOjwvc21hbGw+PGJyPgrln7rmlrzpgJnkuIDpu57vvIzlt6XkvZzliIbmiJAgMyDnqK7vvJoKCjEuIDxzbWFsbD5CdWlsZGluZyDigJMgSW50ZW5zZSBidXJzdHMgb2YgZGVlcCB3b3JrIHRvIGJyaW5nIGEgcHJvamVjdCB0byBsaWZlLCBsaWtlIGEgcHJvZHVjdCwgc2VydmljZSwgb3IgYnJhbmQuPC9zbWFsbD48YnI+Kirlu7rpgKAqKu+8muS4gOmZo+S4gOmZo+mrmOW8t+W6pueahOa3seW6puW3peS9nO+8jOaKiuS4gOWAi+WwiOahiOWBmuWHuuS+hu+8jOWDj+aYr+S4gOWAi+eUouWTgeOAgeS4gOmgheacjeWLmeaIluS4gOWAi+WTgeeJjOOAggoyLiA8c21hbGw+TWFpbnRlbmFuY2Ug4oCTIENvbnNpc3RlbnQgYW5kIG9mdGVuIHJlcGV0aXRpdmUgd29yayB0aGF0IHlvdSd2ZSBzeXN0ZW1pemVkIHRvIGtlZXAgd2hhdCB5b3UgYnVpbHQgYWxpdmUsIGxpa2UgbWFya2V0aW5nIG9yIGN1c3RvbWVyIHNlcnZpY2UuPC9zbWFsbD48YnI+Kirntq3orbcqKu+8muS9oOW3sue2k+ezu+e1seWMluOAgeepqeWumuiAjOS4lOW4uOW4uOmHjeikh+eahOW3peS9nO+8jOeUqOS+huiuk+S9oOW7uuWlveeahOadseilv+aMgee6jOmBi+S9nO+8jOWDj+aYr+ihjOmKt+aIluWuouacjeOAggozLiA8c21hbGw+UmVjb3Zlcnkg4oCTIFN1YmNvbnNjaW91cyB3b3JrIHRoYXQgYWxtb3N0IGV2ZXJ5b25lIGlnbm9yZXMuIFRoZSByZXN0LCBsZWlzdXJlLCBhbmQgbGFjayBvZiBuYXJyb3cgZm9jdXNlZCBzdHJlc3MgdGhhdCBhbGxvd3MgYnJlYWt0aHJvdWdoIGlkZWFzIHRvIGZvcm0gdGhlIGZ1dHVyZSBvZiB5b3VyIHdvcmsuPC9zbWFsbD48YnI+KirmgaLlvqkqKu+8muW5vuS5juaJgOacieS6uumDveW/veeVpeeahOa9m+aEj+itmOW3peS9nOOAguS8keaBr+OAgemWkuaah++8jOmChOacieS4jeiiq+eLueeqhOeahOWwiOazqOWjk+WKm+e2geS9j+eahOeLgOaFi++8jOiuk+eqgeegtOaAp+eahOaDs+azleW+l+S7peaIkOW9ou+8jOWhkemAoOS9oOacquS+hueahOW3peS9nOOAggoKPHNtYWxsPllvdXIgZ29hbCwgdGhlbiwgaXMgdG8gYnVpbGQgZm9yIG9uZSBob3VyIGEgZGF5IHVudGlsIHlvdSBhcmUgYWJsZSB0byBwdXJzdWUgd2hhdCB5b3Ugd2FudCBmdWxsIHRpbWUuIFRoZW4geW91IHN0YXJ0IHRvIHRoaW5rIGFib3V0IHRyYW5zaXRpb25pbmcgaW50byBtYWludGVuYW5jZSB3b3JrLjwvc21hbGw+PGJyPgrmiYDku6XkvaDnmoTnm67mqJnvvIzmmK/mr4/lpKnoirHkuIDlsI/mmYLlu7rpgKDvvIznm7TliLDkvaDog73lhajogbfov73msYLkvaDmg7PopoHnmoTmnbHopb/jgILliLDpgqPmmYLvvIzlho3plovlp4vogIPmha7ovYnlkJHntq3orbflnovnmoTlt6XkvZzjgIIKCjxzbWFsbD5CdXQgd2hhdCBkbyB5b3UgYnVpbGQ/PC9zbWFsbD48YnI+CuWPr+aYr+imgeW7uumAoOS7gOm6vO+8nwoKPHNtYWxsPkhvdyBkbyB5b3UgcGllcmNlIHRocm91Z2ggdGhlIGRpc3RyYWN0aW9ucyBhbmQgaW5uZXIgdm9pY2UgdGhhdCBzZWVtcyB0byBiZSB5b3VyIGVuZW15Pzwvc21hbGw+PGJyPgrkvaDopoHmgI7purznqb/pgY7pgqPkupvlubLmk77vvIzpgoTmnInpgqPlgIvlpb3lg4/omZXomZXot5/kvaDkvZzlsI3nmoTlhaflv4PogbLpn7PvvJ8KCjxzbWFsbD5XaGVyZSBkbyB5b3UgZmluZCBhIG5ldmVyLWVuZGluZyBzb3VyY2Ugb2YgbW90aXZhdGlvbiB0byBzaG93IHVwIGV2ZXJ5IGRheT88L3NtYWxsPjxicj4K5L2g6KaB5Y675ZOq6KOh5om+5LiA5YCL5rC46YGg55So5LiN5a6M55qE5YuV5Yqb5L6G5rqQ77yM6K6T6Ieq5bex5q+P5aSp6YO95Ye654++77yfCgo8c21hbGw+VGhlIGFuc3dlcnMgdG8gdGhvc2UgcXVlc3Rpb25zIGRldGVybWluZSBtdWNoIG9mIHlvdXIgbGlmZS48L3NtYWxsPjxicj4K6YCZ5Lqb5ZWP6aGM55qE562U5qGI77yM5rG65a6a5LqG5L2g5Lq655Sf55qE5LiA5aSn6YOo5YiG44CCCgo8c21hbGw+SSBoYXZlIDYgaWRlYXMgdG8gc2hhcmUgd2l0aCB5b3Ugb24gZGVlcCBwcm9kdWN0aXZpdHkuIE5vdCBqdXN0ICJzaXQgZG93biBhbmQgZG8gdGhlIHdvcmsiIGJlY2F1c2UgdGhhdCdzIDxtYXJrPmJlZW4gcmFuIHRocm91Z2g8L21hcms+IGVub3VnaCBhbmQgb2J2aW91c2x5IGhhc24ndCBmaXhlZCBldmVyeW9uZSdzIHByb2JsZW1zLiBZb3UgbmVlZCB1bmRlcnN0YW5kaW5nLiBXZSBuZWVkIHRvIGRpc3NlY3QgdGhlIHBzeWNob2xvZ3kgb2YgZm9jdXMsIGhvdyBkaXN0cmFjdGlvbnMgd29yaywgYW5kIGZpbmFsbHkgYSBwcm90b2NvbCB5b3UgY2FuIHVzZSB0byBtYWtlIHlvdXIgb25lIGhvdXIgYSBkYXkgY291bnQuPC9zbWFsbD5bXjFdPGJyPgrpl5zmlrzmt7HluqbnlJ/nlKLlipvvvIzmiJHmnIkgNiDlgIvmg7Pms5XopoHot5/kvaDliIbkuqvjgILkuI3lj6rmmK/jgIzlnZDkuIvkvoblgZrkuovjgI3vvIzlm6DngrrpgJnlj6XoqbHlt7LntpM8bWFyaz7ooqvorJvliLDniJvkuoY8L21hcms+77yM6ICM5LiU6aGv54S25rKS6Kej5rG65aSn5a6255qE5ZWP6aGM44CC5L2g6ZyA6KaB55qE5piv55CG6Kej44CC5oiR5YCR6KaB5ouG6Kej5bCI5rOo55qE5b+D55CG5a2444CB5bmy5pO+5oCO6bq86YGL5L2c77yM5pyA5b6M57Wm5L2g5LiA5aWX5rWB56iL77yM6K6T5L2g5q+P5aSp6YKj5LiA5bCP5pmC566X5pW444CCCgo8c21hbGw+VGhpcyB3aWxsIGJlIGNvbXByZWhlbnNpdmUuIEEgY29tcGxldGUgZm9jdXMgbWFzdGVyY2xhc3Mgc28geW91IGNhbiBnZXQgMTAgYm9va3Mgd29ydGggb2Yga25vd2xlZGdlIGZyb20gb25lIGFydGljbGUuPC9zbWFsbD48YnI+CumAmeevh+acg+W+iOWujOaVtOOAguS4gOWgguWujOaVtOeahOWwiOazqOWkp+W4q+iqsu+8jOiuk+S9oOW+nuS4gOevh+aWh+eroOaLv+WIsCAxMCDmnKzmm7jku73ph4/nmoTnn6XorZjjgIIKCjxzbWFsbD5NeSBob3BlIGlzIHRoYXQgSSBsZWF2ZSB5b3Ugd2l0aCBubyBvcHRpb24gYnV0IHRvIGZlZWwgY2xlYXIgb24gd2hhdCB5b3Ugd2FudCBvdXQgb2YgbGlmZSBhbmQgaG93IHRvIGdldCBpdC48L3NtYWxsPjxicj4K5oiR5biM5pyb6K6A5a6M5LmL5b6M77yM5L2g5Yil54Sh6YG45pOH77yM5Y+q6IO95riF5qWa55+l6YGT6Ieq5bex5oOz5b6e5Lq655Sf5b6X5Yiw5LuA6bq877yM5Y+I6KaB5oCO6bq85b6X5Yiw44CCCgo8c21hbGw+QmVjYXVzZSBvZiB0aGF0LCB0aGlzIHdpbGwgYmUgbG9uZy4gQWxsIEkgYXNrIGlzIHRoYXQgeW91IGRlZGljYXRlIHlvdXIgZnVsbCBhdHRlbnRpb24uIElmIHlvdSBkb24ndCBoYXZlIHRoZSB0aW1lLCBib29rbWFyayBpdCBhbmQgY29tZSBiYWNrIHRvIGl0Ljwvc21hbGw+PGJyPgrkuZ/lm6DngrrpgJnmqKPvvIzpgJnnr4fmnIPmjLrplbfnmoTjgILmiJHlj6ropoHmsYLkvaDlhajnpZ7osqvms6jjgILlpoLmnpznj77lnKjmspLmmYLplpPvvIzlhYjmlLbol4/otbfkvobvvIzkuYvlvozlho3lm57kvoboroDjgIIKCjxzbWFsbD5MZXQncyBiZWdpbi48L3NtYWxsPjxicj4K5oiR5YCR6ZaL5aeL5ZCn44CCCgojIyBJ77ya54K65LuA6bq85Z2Q5LiL5L6G5YGa5LqL6YCZ6bq86ZujCgo+IDxzbWFsbD5UaGUgb3B0aW1hbCBzdGF0ZSBvZiBpbm5lciBleHBlcmllbmNlIGlzIG9uZSBpbiB3aGljaCB0aGVyZSBpcyBvcmRlciBpbiBjb25zY2lvdXNuZXNzLiBUaGlzIGhhcHBlbnMgd2hlbiBwc3ljaGljIGVuZXJneeKAlG9yIGF0dGVudGlvbuKAlGlzIGludmVzdGVkIGluIHJlYWxpc3RpYyBnb2FscywgYW5kIHdoZW4gc2tpbGxzIG1hdGNoIHRoZSBvcHBvcnR1bml0aWVzIGZvciBhY3Rpb24uIFRoZSBwdXJzdWl0IG9mIGEgZ29hbCBicmluZ3Mgb3JkZXIgaW4gYXdhcmVuZXNzIGJlY2F1c2UgYSBwZXJzb24gbXVzdCBjb25jZW50cmF0ZSBhdHRlbnRpb24gb24gdGhlIHRhc2sgYXQgaGFuZCBhbmQgbW9tZW50YXJpbHkgZm9yZ2V0IGV2ZXJ5dGhpbmcgZWxzZS48L3NtYWxsPjxicj4KPiDlhaflnKjntpPpqZfnmoTmnIDkvbPni4DmhYvvvIzmmK/mhI/orZjoo6HmnInnp6nluo/nmoTni4DmhYvjgILnlbblv4PnkIbog73ph4/vvIzkuZ/lsLHmmK/ms6jmhI/lipvvvIzmipXms6jlnKjlr6bpmpvlj6/ooYznmoTnm67mqJnkuIrvvIzogIzkuJTmioDog73ot5/ooYzli5XnmoTmqZ/mnIPnm7jnqLHmmYLvvIzpgJnnqK7ni4DmhYvlsLHmnIPlh7rnj77jgILov73msYLkuIDlgIvnm67mqJnmnIPorpPoprrnn6XmnInnp6nluo/vvIzlm6Dngrrkurrlv4XpoIjmiorms6jmhI/lipvpm4bkuK3lnKjnnLzliY3nmoTku7vli5nkuIrvvIzmmqvmmYLlv5jmjonlhbbku5bkuIDliIfjgIIKPgo+IDxzbWFsbD7igJMgTWloYWx5IENzaWtzemVudG1paGFseWk8L3NtYWxsPjxicj4KPiDigJTigJTnsbPlk4jph4zjg7vlpZHlhYvmo67nsbPlk4jkvIoKCjxzbWFsbD5Zb3VyIG1pbmQgaXMgYSBzdXBlcmNvbXB1dGVyIHJ1bm5pbmcgdGhlIGdhbWUgb2YgbGlmZS48L3NtYWxsPjxicj4K5L2g55qE5b+D5pm65piv5LiA5Y+w6LeR6JGX5Lq655Sf6YCZ5aC06YGK5oiy55qE6LaF57Sa6Zu76IWm44CCCgo8c21hbGw+WW91ciBhdHRlbnRpb24gKGFuIGluY3JlZGlibHkgc2NhcmNlIHJlc291cmNlKSwgaXMgdGhlIFJBTS48L3NtYWxsPjxicj4K5L2g55qE5rOo5oSP5Yqb77yI5LiA56iu5qW15bqm56iA57y655qE6LOH5rqQ77yJ5bCx5pivIFJBTeOAggoKPHNtYWxsPlJBTSwgZm9yIHRoZSBub24tdGVjaG5pY2FsLCBtZWFucyAicmFuZG9tIGFjY2VzcyBtZW1vcnkuIiBJdCBkZXRlcm1pbmVzIHRoZSBwZXJmb3JtYW5jZSBvZiB0aGUgY29tcHV0ZXIuPC9zbWFsbD48YnI+Cue1puS4jeaHguaKgOihk+eahOS6uu+8mlJBTSDmmK/jgIzpmqjmqZ/lrZjlj5boqJjmhrbpq5TjgI3vvIzlroPmsbrlrprpm7vohabnmoTmlYjog73jgIIKCjxzbWFsbD5UaGUgbW9yZSBwcm9ncmFtcyBhbmQgYnJvd3NlciB0YWJzIHlvdSBoYXZlIG9wZW4sIHRoZSBzbG93ZXIgeW91ciBjb21wdXRlciB3aWxsIGJlLiBUaGUgbWluZCB3b3JrcyB0aGUgc2FtZSB3YXksIGJ1dCB0aGVyZSdzIG9uZSBtYWpvciBjYXZlYXQuLi4geW91IGhhdmUgYSB0aHJlc2hvbGQgZm9yIGhvdyBtdWNoIHlvdXIgbWluZCBjYW4gcHJvY2Vzcy48L3NtYWxsPjxicj4K5L2g6ZaL55qE56iL5byP5ZKM54CP6Ka95Zmo5YiG6aCB6LaK5aSa77yM6Zu76IWm5bCx6LaK5oWi44CC5b+D5pm65Lmf5piv6YCZ5qij6YGL5L2c77yM5L2G5pyJ5LiA5YCL6YeN6KaB55qE5L2G5pu44oCm4oCm5L2g55qE5b+D5pm66IO96JmV55CG55qE6YeP5pyJ5LiK6ZmQ44CCCgo8c21hbGw+SHVtYW5zIGNhbiBwcm9jZXNzIGFyb3VuZCA1MCBiaXRzIG9mIGNvbnNjaW91cyBpbmZvcm1hdGlvbiBwZXIgc2Vjb25kLiBUaGUgdW5jb25zY2lvdXMgbWluZCBjYW4gbWFuYWdlIGFib3V0IDExIG1pbGxpb24gYml0cyBwZXIgc2Vjb25kICh0aGlzIGlzIGZvciB0aGluZ3MgbGlrZSB3YWxraW5nLCBzZW5zaW5nLCBhY2Nlc3Npbmcgc3RvcmVkIGhhYml0cyBvciBwYXR0ZXJucyksIGJ1dCB0aGF0J3MgPG1hcms+YXNpZGUgdGhlIHBvaW50PC9tYXJrPi48L3NtYWxsPlteMl08YnI+CuS6uumhnuavj+enkuWkp+e0hOiDveiZleeQhiA1MCBiaXRzIOeahOaEj+itmOizh+ioiuOAgua9m+aEj+itmOavj+enkuWkp+e0hOiDveiZleeQhiAxLDEwMCDokKwgYml0c++8iOeUqOWcqOi1sOi3r+OAgeaEn+efpeOAgeiqv+eUqOWtmOWlveeahOe/kuaFo+aIluaooeW8j+mAmemhnuS6i+aDheS4iu+8ie+8jOS4jemBjumAmTxtYXJrPuS4jeaYr+mHjem7njwvbWFyaz7jgIIKCjxzbWFsbD5JbiBvdGhlciB3b3Jkcywgd2hlbiB5b3UgYWRkIGl0IHVwLCB5b3UgaGF2ZSBhYm91dCAxMjUgYmlsbGlvbiBiaXRzIG9mIGluZm9ybWF0aW9uIHRvICJ1c2UgdXAiIGluIHlvdXIgbGlmZXRpbWUuIFRoYXQncyBpdC4gVGhhdCdzIHlvdXIgcG90ZW50aWFsLiBFdmVyeSBzaW5nbGUgdGhpbmcgeW91IGdpdmUgeW91ciBhdHRlbnRpb24gbG93ZXJzIHRoYXQgbnVtYmVyIGJ5IGEgc21hbGwgYW1vdW50LiBUaGF0IHNob3VsZCB0ZXJyaWZ5IHlvdS48L3NtYWxsPjxicj4K5o+b5Y+l6Kmx6Kqq77yM5YWo6YOo5Yqg6LW35L6G77yM5L2g6YCZ6Lyp5a2Q5aSn57SE5pyJIDEsMjUwIOWEhCBiaXRzIOeahOizh+ioiuWPr+S7peOAjOeUqOaOieOAjeOAguWwsemAmeaoo+OAgumAmeWwseaYr+S9oOeahOa9m+iDveOAguS9oOaKiuazqOaEj+WKm+e1puWHuuWOu+eahOavj+S4gOS7tuS6i++8jOmDveacg+iuk+mAmeWAi+aVuOWtl+WwkeS4gOm7num7nuOAgumAmeaHieipsuiuk+S9oOWus+aAleOAggoKPHNtYWxsPlNhZGx5LCBtb3N0IHBlb3BsZSBsaXZlIHdpdGggbXVsdGlwbGUgaGlnaC1kZW1hbmQgcHJvZ3JhbXMgcnVubmluZyBhdCB0aGUgc2FtZSB0aW1lLiBJdCdzIG5vIHdvbmRlciB0aGV5IGNhbid0IGZvY3VzLiBUaGVpciBhdHRlbnRpb24gaXMgc3BsaXQgYmV0d2VlbiB0aG91Z2h0cyBhYm91dCByZWdyZXRmdWwgcGFzdCBtaXN0YWtlcywgdGhvdWdodHMgYWJvdXQgc3RyZXNzZnVsIGZ1dHVyZSB0YXNrcywgZGVzaXJlcyBmb3IgcGxlYXN1cmUgYW5kIGVudGVydGFpbm1lbnQgdG8gZXNjYXBlIHRob3NlLCBhbmQgb3BlbiBsb29wcyBvZiB0YXNrcyB0aGV5IHdlcmUgc3VwcG9zZWQgdG8gY29tcGxldGUgYnV0IGZvcmdvdCBhYm91dCAoSSdtIGxvb2tpbmcgYXQgeW91IGR1ZGVzIHdobyBmb3Jnb3QgdG8gdGFrZSBvdXQgdGhlIHRyYXNoKS48L3NtYWxsPjxicj4K5Y+v5oKy55qE5piv77yM5aSa5pW45Lq65rS76JGX55qE5pmC5YCZ77yM5ZCM5pmC6LeR6JGX5aW95bm+5YCL5ZCD6LOH5rqQ55qE56iL5byP44CC6Zuj5oCq5LuW5YCR5rKS6L6m5rOV5bCI5rOo44CC5LuW5YCR55qE5rOo5oSP5Yqb6KKr5ouG5oiQ5aW95bm+5aGK77ya5bCN6YGO5Y676Yyv6Kqk55qE5b6M5oKU44CB5bCN5pyq5L6G5Lu75YuZ55qE5aOT5Yqb44CB5oOz6Z2g5Lqr5qiC5ZKM5aib5qiC6YCD6ZaL6YCZ5Lqb55qE5ri05pyb77yM6YKE5pyJ5pys5L6G6Kmy5YGa5a6M5Y275b+Y5LqG55qE5pyq5a6M5oiQ5LqL6aCF77yI6Kqq55qE5bCx5piv5L2g5YCR6YCZ5Lqb5b+Y6KiY5YCS5Z6D5Zy+55qE5YKi5LyZ77yJ44CCCgo8c21hbGw+VGhlIGxpc3Qgb2YgZGlzdHJhY3Rpb25zIGdvZXMgb24sIGFuZCB0aGF0J3MgdGhlIGRhbmdlci48L3NtYWxsPjxicj4K5bmy5pO+55qE5riF5Zau6YKE6ZW35b6X5b6I77yM6YCZ5bCx5piv5Y2x6Zqq5omA5Zyo44CCCgo8c21hbGw+SWYgeW91IHVuZGVyc3RhbmQgZW50cm9weSwgeW91IHVuZGVyc3RhbmQgdGhhdCBieSBkb2luZyBub3RoaW5nIHdpdGggeW91ciBsaWZlLCBpdCBvbmx5IGJlY29tZXMgbW9yZSBjaGFvdGljIGFuZCBvdmVyd2hlbG1pbmcuPC9zbWFsbD48YnI+CuWmguaenOS9oOaHgueGte+8jOS9oOWwseacg+aHgu+8muS7gOm6vOmDveS4jeWBmu+8jOS9oOeahOS6uueUn+WPquacg+iuiuW+l+abtOa3t+S6guOAgeabtOiuk+S6uuWWmOS4jemBjuawo+OAggoKPHNtYWxsPllvdSBkb24ndCBzdGF5IHRoZSBzYW1lLjwvc21hbGw+PGJyPgrkvaDkuI3mnIPntq3mjIHljp/mqKPjgIIKCjxzbWFsbD5Zb3UgZGlnIHlvdXJzZWxmIGRlZXBlciBpbnRvIGEgcnV0IHdpdGhvdXQgdHJ5aW5nLjwvc21hbGw+PGJyPgrkvaDkuI3nlKjosrvlipvvvIzlsLHmnIPmioroh6rlt7HmjJbpgLLmm7Tmt7HnmoTou4rovY3oo6HjgIIKCjxzbWFsbD5UaGUgZ29vZCBsaWZlIGRlbWFuZHMgY29uc2lzdGVudCBlZmZvcnQgdG93YXJkIHlvdXIgb3duIGdvYWxzLiBZb3Uga25vdyB0aGUgZmVlbGluZy4gV2hlbiBldmVyeXRoaW5nIGFsaWducyBhbmQgeW91IGVudGVyIGEgYmx1ciBvZiBmdWxmaWxsaW5nIHdvcmsuIEkgd2FudCB0byBzaG93IHlvdSBob3cgdG8gcmVwbGljYXRlIGl0Ljwvc21hbGw+PGJyPgrlpb3nmoTkurrnlJ/pnIDopoHmjIHnuozmnJ3oh6rlt7HnmoTnm67mqJnliqrlipvjgILkvaDnn6XpgZPpgqPnqK7mhJ/oprrvvJrkuIDliIfpg73lsI3kuIrkuobvvIzkvaDpgLLlhaXkuIDmrrXlhYXlr6bliLDmmYLplpPpg73mqKHns4rmjonnmoTlt6XkvZzni4DmhYvjgILmiJHmg7PorpPkvaDnn6XpgZPmgI7purzph43nj77lroPjgIIKCjxzbWFsbD5FbnRyb3B5LCBmb3IgdGhvc2Ugd29uZGVyaW5nLCBpcyBvbmUgb2YgdGhlIG1vc3QgZnVuZGFtZW50YWwgcHJpbmNpcGxlcyBpbiBwaHlzaWNzLiBUaGUgc2ltcGxlIHZlcnNpb24gaXMgdGhhdCB0aGVyZSBhcmUgdmFzdGx5IG1vcmUgd2F5cyBmb3IgdGhpbmdzIHRvIGJlIGRpc29yZ2FuaXplZCB0aGFuIG9yZ2FuaXplZCwgc28gc3lzdGVtcyBuYXR1cmFsbHkgdGVuZCB0b3dhcmQgbWVzc2llciBhbmQgb2Z0ZW4gbW9yZSBjaGFvdGljIHN0YXRlcy4gRW5lcmd5IG5lZWRzIHRvIGJlIHB1dCBpbnRvIGtlZXBpbmcgdGhpbmdzIG9yZGVyZWQuPC9zbWFsbD48YnI+Cue1puWlveWlh+eahOS6uu+8mueGteaYr+eJqeeQhuWtuOacgOWfuuacrOeahOWOn+eQhuS5i+S4gOOAguewoeWWrueJiOaYr++8jOS6i+eJqeiuiuS6gueahOaWueW8j+mBoOavlOS/neaMgeaVtOm9iueahOaWueW8j+Wkmu+8jOaJgOS7peezu+e1seiHqueEtuacg+W+gOabtOS6guOAgeW4uOW4uOS5n+abtOa3t+ayjOeahOeLgOaFi+i1sOOAguimgee2reaMgeenqeW6j++8jOWwseW+l+aKleWFpeiDvemHj+OAggoKPHNtYWxsPkFzIGFuIGV2ZXJ5ZGF5IGV4YW1wbGUsIGlmIHlvdSBkb24ndCBwdXQgZW5lcmd5IGludG8gbWFpbnRhaW5pbmcgeW91ciBib29rc2hlbGYsIGJvb2tzIHdpbGwgZW5kIHVwIGFsbCBvdmVyIHlvdXIgaG91c2UsIGF0IHlvdXIgZnJpZW5kJ3MgaG91c2UsIGFuZCBpbiBwbGFjZXMgeW91IGRpZG4ndCB0aGluayB0aGV5IGNvdWxkIGVuZCB1cC4gVGhlIGxvbmdlciB5b3UgZ28gd2l0aG91dCBvcmdhbml6aW5nIHlvdXIgc2hlbGYsIHRoZSBtb3JlIGVmZm9ydCBpdCB3aWxsIHRha2Ugd2hlbiB5b3UgZmluYWxseSBkZWNpZGUgdG8uPC9zbWFsbD48YnI+CuiIieWAi+aXpeW4uOeahOS+i+WtkO+8muWmguaenOS9oOS4jeiKseWKm+awo+aVtOeQhuabuOaetu+8jOabuOacg+aVo+iQveWcqOWutuijoeWQhOiZleOAgeaci+WPi+Wutu+8jOmChOacieS9oOaDs+mDveaDs+S4jeWIsOeahOWcsOaWueOAguS9oOi2iuS5heS4jeaVtOeQhuabuOaetu+8jOetieS9oOe1guaWvOaxuuWumuimgeaVtOeQhuaZgu+8jOimgeiKseeahOWKm+awo+Wwsei2iuWkp+OAggoKPHNtYWxsPkZ1cnRoZXIsIGlmIHlvdSBkb24ndCBwdXQgZWZmb3J0IGludG8gY2xlYW5pbmcgeW91ciByb29tLCBpdCB3aWxsIHNsb3dseSBnZXQgbWVzc2llciBhbmQgbWVzc2llciB1bnRpbCB5b3UncmUgbGF0ZSBmb3Igd29yayBiZWNhdXNlIHlvdXIgZ29vZCBzb2NrcyBhcmUgdW5kZXIgYSBwaXp6YSBib3ggZnJvbSBsYXN0IHdlZWsuPC9zbWFsbD48YnI+CuWGjeS+hu+8jOWmguaenOS9oOS4jeiKseWKm+awo+aJk+aOg+aIv+mWk++8jOWug+acg+aFouaFoui2iuS+hui2iuS6gu+8jOS6guWIsOS9oOS4iuePremBsuWIsO+8jOWboOeCuuS9oOmCo+mbmeWlveilquWtkOWjk+WcqOS4iumAseeahOaKq+iWqeebkuW6leS4i+OAggoKPHNtYWxsPlBzeWNoaWMgZW50cm9weSAob3IgdGhlIG1pbmQgdGVuZGluZyB0b3dhcmQgZGlzb3JkZXIpIGNhbiB0aGVuIGJlIGEgdXNlZnVsIG1ldGFwaG9yIHRvIHZpZXcgZm9jdXMgYW5kIGRpc3RyYWN0aW9ucyB0aHJvdWdoLiBUaGlzIGNhbiBiZSB1c2VmdWwgZm9yIGNyZWF0aXZpdHksIGFzIHdlIHdpbGwgbGVhcm4gd2hlbiB3ZSB0YWxrIGFib3V0IGEgYmV0dGVyIHR5cGUgb2Ygcm91dGluZSwgYnV0IHdoZW4gaXQgY29tZXMgdG8gZm9jdXNlZCB3b3JrLCBpdCdzIG9idmlvdXMgd2h5IHlvdSBjYW4ndCBsYXNlciBpbiBvbiBvbmUgdGhpbmcuPC9zbWFsbD48YnI+CuaJgOS7pe+8jOW/g+eQhueGte+8iOS5n+WwseaYr+W/g+aZuuW+gOWkseW6j+i1sOeahOWCvuWQke+8ieaYr+S4gOWAi+aMuuWlveeUqOeahOavlOWWu++8jOWPr+S7peaLv+S+hueci+WwiOazqOWSjOW5suaTvuOAguetieaIkeWAkeirh+WIsOS4gOeoruabtOWlveeahOS9nOaBr+aZguacg+ism+WIsO+8jOmAmeWwjeWJteaEj+WFtuWvpuacieW5q+WKqe+8m+S9huiqquWIsOWwiOazqOW3peS9nO+8jOS9oOeCuuS7gOm6vOaykui+puazleebr+atu+S4gOS7tuS6i++8jOWOn+WboOWwseW+iOaYjumhr+S6huOAggoKPHNtYWxsPllvdSBhcmVuJ3QgcHJvZHVjdGl2ZSBiZWNhdXNlIHlvdSBkb24ndCBoYXZlIGNsYXJpdHkuPC9zbWFsbD48YnI+CuS9oOaykuacieeUn+eUouWKm++8jOaYr+WboOeCuuS9oOS4jeWkoOa4healmuOAggoKPHNtYWxsPllvdSBkb24ndCBoYXZlIGNsYXJpdHkgYmVjYXVzZSB5b3UgYWxsb3cgeW91ciBhdHRlbnRpb24gdG8gZHJpZnQgdG93YXJkIG9uZSBkaXN0cmFjdGlvbiwgYW5kIGJlZm9yZSB5b3Uga25vdyBpdCwgeW91ciBtaW5kIGlzIGxpa2UgdGhlIGVuZCBvZiBhIGZyYXQgcGFydHkuIFBlb3BsZSBwYXNzZWQgb3V0IGV2ZXJ5d2hlcmUgYW5kIHlvdSBkb24ndCBldmVuIGtub3cgd2hlcmUgdG8gc3RhcnQgY2xlYW5pbmcuPC9zbWFsbD48YnI+CuS9oOS4jeWkoOa4healmu+8jOaYr+WboOeCuuS9oOaUvuS7u+azqOaEj+WKm+mjhOWQkeS4gOWAi+W5suaTvu+8jOWbnumBjuelnuS+hu+8jOS9oOeahOiFpuiii+W3sue2k+WDj+WFhOW8n+acg+a0vuWwjeaVo+WgtOW+jOeahOePvuWgtO+8muWIsOiZlemDveaYr+mGieWAkueahOS6uu+8jOS9oOmAo+imgeW+nuWTquijoemWi+Wni+aUtuaLvumDveS4jeefpemBk+OAggoKPHNtYWxsPlRoZSBnb29kIHRoaW5nIGlzIHRoYXQgdGhlIHNvbHV0aW9uIGlzIHNpbXBsZSwgYnV0IHBvd2VyZnVsLjwvc21hbGw+PGJyPgrlpb3mtojmga/mmK/vvIzop6Pms5XlvojnsKHllq7vvIzogIzkuJTmnInlipvjgIIKCiMjIElJ77ya5oCO6bq86Zqo5pmC6Kej6Y6W55iL54uC55qE5bCI5rOo5YqbCgohW+aMkeaIsOiIh+aKgOiDveeahOW/g+a1geixoemZkOWcll0oaHR0cHM6Ly9zMy51cy1lYXN0LTEuYW1hem9uYXdzLmNvbS9qaWFsaW4tYmFja3Jvb21zL2Jsb2ctdjIvZGFuLWtvZS1leHRyZW1lLWZvY3VzLW9uLWNvbW1hbmQtaTEud2VicCk8YnI+CjxzbWFsbD5jcmVkaXQgdG8gRGFuIEtvZe+8iEB0aGVkYW5rb2XvvIk8L3NtYWxsPgoKPHNtYWxsPkNsYXJpdHksIGltcG9ydGFuY2UsIGFuZCB1cmdlbmN5Ljwvc21hbGw+PGJyPgrmuIXmmbDjgIHph43opoHjgIHmgKXov6vjgIIKCjxzbWFsbD5UaG9zZSBhcmUgdGhlIGNyaXRpY2FsIGluZ3JlZGllbnRzIHRoYXQgcHJldmVudCBkaXN0cmFjdGlvbnMgZnJvbSBwZW5ldHJhdGluZyB5b3VyIG1pbmQuIFRob3NlIGFyZSB0aGUgcmVxdWlyZW1lbnRzIG5lZWRlZCBmb3IgZGVlcCBmb2N1c2VkIHdvcmsuPC9zbWFsbD48YnI+CumAmeS4ieaoo+aYr+iuk+W5suaTvumRveS4jemAsuS9oOiFpuiii+eahOmXnOmNteaIkOWIhu+8jOS5n+aYr+a3seW6puWwiOazqOW3peS9nOeahOW/heimgeaineS7tuOAggoKLSA8c21hbGw+VG8gZ2FpbiBjbGFyaXR5LCB5b3UgbmVlZCB0byBjaG9vc2UgYSB0YXNrIHRoYXQgaXMgY2hhbGxlbmdpbmcgZW5vdWdoIHRvIGJlIG5vdmVsLjwvc21hbGw+PGJyPuimgeW+l+WIsOa4heaZsO+8jOS9oOW+l+mBuOS4gOWAi+acieaMkeaIsOaAp+OAgeaMkeaIsOWIsOiuk+S9oOimuuW+l+aWsOmurueahOS7u+WLmeOAggotIDxzbWFsbD5JZiB0aGF0IHRhc2sgb3ZlcndoZWxtcyB5b3UsIHlvdSBuZWVkIHRvIGJyZWFrIHRoZSB0YXNrIGRvd24gaW50byBzdWItZ29hbHMgdGhhdCB5b3UgZG8gaGF2ZSBjbGFyaXR5IG9uLiBUaGVuLCB5b3UgZXhlY3V0ZSBhbmQgYWNxdWlyZSB0aGUgc2tpbGwgdGhhdCBhbGxvd3MgeW91IHRvIGNvbnRpbnVlIG1vdmluZyB0byB0aGUgbWFpbiB0YXNrLjwvc21hbGw+PGJyPuWmguaenOmCo+WAi+S7u+WLmeiuk+S9oOaLm+aetuS4jeS9j++8jOWwseaKiuWug+aLhuaIkOS9oOeiuuWvpua4healmueahOWtkOebruaomeOAgueEtuW+jOWOu+Wft+ihjO+8jOWtuOWIsOiuk+S9oOiDvee5vOe6jOW+gOS4u+S7u+WLmeWJjemAsueahOaKgOiDveOAggotIDxzbWFsbD5Gb3IgeW91IHRvIGZpbmQgc29tZXRoaW5nIGltcG9ydGFudCwgeW91IG5lZWQgdG8gZnVsbHkgdW5kZXJzdGFuZCAoMSkgd2hlcmUgeW91ciBsaWZlIHdpbGwgZW5kIHVwIHdpdGhvdXQgYWNoaWV2aW5nIHRoZSBnb2FsIGFuZCAoMikgd2hhdCB5b3VyIHBvdGVudGlhbCBjb3VsZCBiZSBpZiB5b3UgYWNoaWV2ZWQgdGhlIGdvYWwuPC9zbWFsbD48YnI+6KaB6K6T5LiA5Lu25LqL5bCN5L2g5L6G6Kqq6YeN6KaB77yM5L2g5b6X5a6M5YWo55CG6Kej5YWp5Lu25LqL77yaKDEpIOaykumBlOaIkOmAmeWAi+ebruaome+8jOS9oOeahOS6uueUn+acg+i1sOWIsOWTquijoe+8mygyKSDpgZTmiJDpgJnlgIvnm67mqJnvvIzkvaDnmoTmvZvlipvlj6/ku6XliLDlk6roo6HjgIIKCjxzbWFsbD5VcmdlbmN5IGlzIHdoYXQgZ2V0cyB5b3UgdG8gc2l0IGRvd24gYW5kIHdvcmsgcmlnaHQgbm93IHJhdGhlciB0aGFuIGxhdGVyLCBidXQgd2UnbGwgZGlzY3VzcyB0aGUgZXhhY3QgcHJvdG9jb2wgZm9yIGFsbCBvZiB0aGlzIGluIGEgZmV3IHBhcmFncmFwaHMuPC9zbWFsbD48YnI+CuaApei/q+aEn+iuk+S9oOePvuWcqOWwseWdkOS4i+S+huW3peS9nO+8jOiAjOS4jeaYr+etieS4gOS4i+OAguS4jemBjumAmeS4gOWIh+eahOWFt+mrlOa1geeoi++8jOaIkeWAkeWGjemBjuW5vuauteacg+ism+OAggoKPHNtYWxsPlRoZSBzaW1wbGVzdCBmb3JtdWxhIGZvciByZWFjaGluZyB0aGUgZmxvdyBzdGF0ZSwgb3IgdGhlIG1vc3Qgb3B0aW1hbCBzdGF0ZSBvZiBleHBlcmllbmNlLCBpcyB0byBlbnN1cmUgdGhhdCB0aGUgY2hhbGxlbmdlIHlvdSBhcmUgdGFraW5nIG9uIGlzIGp1c3QgYmFyZWx5IGFib3ZlIHlvdXIgc2tpbGwgbGV2ZWwuPC9zbWFsbD48YnI+CumAsuWFpeW/g+a1ge+8iOS5n+WwseaYr+acgOS9s+eahOe2k+mpl+eLgOaFi++8ieacgOewoeWWrueahOWFrOW8j++8jOaYr+eiuuS/neS9oOaOpeS4i+eahOaMkeaIsO+8jOWPquavlOS9oOeahOaKgOiDveawtOa6lumrmOS4gOm7num7nuOAggoKPHNtYWxsPkJlY2F1c2UgdGhpbmsgYWJvdXQgaXQuPC9zbWFsbD48YnI+CuWboOeCuuS9oOaDs+aDs+eci+OAggoKPHNtYWxsPklmIHRoZSBjaGFsbGVuZ2Ugb2YgYSBnb2FsIGlzIHRvbyBoaWdoIGZvciB5b3VyIHNraWxsIGxldmVsLCB5b3UgZ2V0IGFueGlvdXMuIElmIHRoZSBjaGFsbGVuZ2UgaXMgdG9vIGxvdywgeW91IGdldCBib3JlZC4gSW4gYSB2aWRlbyBnYW1lLCB5b3Ugd291bGRuJ3QgZmlnaHQgYSBsZXZlbCAxMDAgY2hhcmFjdGVyIHdoZW4geW91IGFyZSBhIGxldmVsIDEuIEl0IHdvdWxkbid0IGJlIGZ1biwgb2J2aW91c2x5Ljwvc21hbGw+PGJyPgrnm67mqJnnmoTmjJHmiLDlpKrpq5jjgIHotoXlh7rkvaDnmoTmioDog73vvIzkvaDmnIPnhKbmha7vvJvmjJHmiLDlpKrkvY7vvIzkvaDmnIPnhKHogYrjgILnjqnpm7vnjqnnmoTmmYLlgJnvvIzkvaDkuI3mnIPlnKggMSDntJrmmYLljrvmiZMgMTAwIOe0mueahOinkuiJsuOAgumCo+mhr+eEtuS4jeWlveeOqeOAggoKPHNtYWxsPkltYWdpbmUgeW91J3JlIGF0IGEgam9iLiBUaGUgd29yayBpcyByZXBldGl0aXZlIGFuZCBkb2Vzbid0IGNoYWxsZW5nZSB5b3UgaW4gdGhlIHNsaWdodGVzdC4gWW91IGdldCBib3JlZCwgYW5kIHRoYXQgYm9yZWRvbSBsZWFkcyB0byBzZWxmLWNlbnRlcmVkbmVzcy4gWW91ciBmb2N1cyBicmVha3MgYW5kIHlvdSBzdGFydCB0byB0aGluayBvZiBiZXR0ZXIgdGhpbmdzIHlvdSBjb3VsZCBiZSBkb2luZy48L3NtYWxsPjxicj4K5oOz5YOP5L2g5Zyo5LiK54+t44CC5bel5L2c6YeN6KSH77yM5LiA6bue5oyR5oiw5oCn6YO95rKS5pyJ44CC5L2g6Ka65b6X54Sh6IGK77yM6ICM54Sh6IGK5pyD6K6T5L2g6K6K5b6X5Lul6Ieq5oiR54K65Lit5b+D44CC5L2g55qE5bCI5rOo5pa35o6J77yM6ZaL5aeL5oOz6JGX6Ieq5bex5pys5L6G5Y+v5Lul5Y675YGa55qE5pu05aW955qE5LqL44CCCgo8c21hbGw+Tm93IGltYWdpbmUgeW91J3JlIGZvcmNlZCB0byBzcGVhayBpbiBmcm9udCBvZiBhIHRob3VzYW5kIHBlb3BsZS4gWW91IGhhdmVuJ3QgcHJhY3RpY2VkIGJlZm9yZS4gSXQncyBvdmVyd2hlbG1pbmcsIHNvIHlvdSBiZWNvbWUgYW54aW91cy4gVGhhdCBhbnhpZXR5IGxlYWRzIHRvIHNlbGYtY29uc2Npb3VzbmVzcy4gWW91ciBmb2N1cyB0dXJucyBpbndhcmQgYW5kIG5lZ2F0aXZlIHRob3VnaHRzIGZsb29kIHlvdXIgbWluZCBhYm91dCBob3cgeW91IGFyZW4ndCBnb29kIGVub3VnaC48L3NtYWxsPjxicj4K5YaN5oOz5YOP5L2g6KKr6L+r5Zyo5LiA5Y2D5YCL5Lq66Z2i5YmN5ryU6Kyb44CC5L2g5b6e5rKS57e057+S6YGO44CC6YCZ6K6T5L2g5oub5p625LiN5L2P77yM5omA5Lul5L2g54Sm5oWu44CC54Sm5oWu6K6T5L2g6K6K5b6X5Zyo5oSP6Ieq5bex55qE5qij5a2Q44CC5L2g55qE5rOo5oSP5Yqb6L2J5ZCR5YWn5Zyo77yM6IWm5Lit5rmn6YCy5LiA5aCG44CM5oiR5LiN5aSg5aW944CN55qE6LKg6Z2i5b+16aCt44CCCgo8c21hbGw+QnV0IHRoZXNlIGFyZW4ndCBhbHdheXMgYSBiYWQgdGhpbmcuPC9zbWFsbD48YnI+CuS9humAmeS6m+S4jeS4gOWumuaYr+WjnuS6i+OAggoKPHNtYWxsPlRoZXkgYXJlIG9ubHkgdGhlIGVuZW1pZXMgd2hlbiB5b3UgYXJlIHRyeWluZyB0byBmb2N1cy4gQW5kIHRoYXQncyBqdXN0IGl0Li4uIFBlb3BsZSBhcmVuJ3QgZm9jdXNlZCBvbiB0aGUgdGFza3MgdGhhdCB3aWxsIGFjdHVhbGx5IGNyZWF0ZSB0aGUgbGlmZSB0aGV5IHdhbnQuIFRoZXkgZ2V0IHN0dWNrIGluICJkb2luZyBtb2RlIiAoYSBuYXJyb3cgc3RhdGUgb2Ygc3RyZXNzIHRoYXQgcHJldmVudHMgeW91IGZyb20gcmVnaXN0ZXJpbmcgaWRlYXMgb3Igb3Bwb3J0dW5pdGllcyB0aGF0IGNvdWxkIGNoYW5nZSB5b3VyIGxpZmUpIGFuZCBmZWVsIGxpa2UgdGhleSBhcmUgd29ydGhsZXNzIGlmIHRoZXkgYXJlbid0IGJlaW5nIHByb2R1Y3RpdmUsIGJlY2F1c2Ugc29jaWV0eSBoYXMgY29udmluY2VkIHRoZW0gdGhhdCBwcm9kdWN0aXZpdHkgaXMgdGhlIGhpZ2hlc3QgdmFsdWUuPC9zbWFsbD48YnI+CuWPquacieWcqOS9oOaDs+WwiOazqOeahOaZguWAme+8jOWug+WAkeaJjeaYr+aVteS6uuOAgumHjem7nuWwseWcqOmAmeijoeKApuKApuWkp+WutuWwiOazqOeahO+8jOS4puS4jeaYr+ecn+ato+iDveWJtemAoOS7luWAkeaDs+imgeeahOS6uueUn+eahOmCo+S6m+S7u+WLmeOAguS7luWAkeWNoeWcqOOAjOWBmuS6i+aooeW8j+OAjeijoe+8iOS4gOeorueLueeqhOeahOWjk+WKm+eLgOaFi++8jOacg+iuk+S9oOWvn+imuuS4jeWIsOWPr+iDveaUueiuiuS6uueUn+eahOaDs+azleaIluapn+acg++8ie+8jOiAjOS4lOS4gOaykuacieeUn+eUouWKm+WwseimuuW+l+iHquW3seaykuWDueWAvO+8jOWboOeCuuekvuacg+iqquacjeS6huS7luWAke+8mueUn+eUouWKm+aYr+acgOmrmOeahOWDueWAvOOAggoKPHNtYWxsPkJvcmVkb20sIGluIGZhY3QsIGNhbiBiZSBhIGdhdGV3YXkgdG8gbm92ZWx0eS48L3NtYWxsPjxicj4K5LqL5a+m5LiK77yM54Sh6IGK5Y+v5Lul5piv6YCa5b6A5paw6a6u5LqL54mp55qE5YWl5Y+j44CCCgo8c21hbGw+QW54aWV0eSBjYW4gdmVyeSB3ZWxsIGJlIHRoZSBjaGFvcyB5b3UgbmVlZCBmb3IgdWx0aW1hdGUgY3JlYXRpdml0eS48L3NtYWxsPjxicj4K54Sm5oWu5Lmf5b6I5Y+v6IO95q2j5piv5L2g55m85o+u5qW16Ie05Ym15oSP5omA6ZyA6KaB55qE5re35LqC44CCCgo8c21hbGw+WW91ciBpbmFiaWxpdHkgdG8gc2l0IGluIGEgcm9vbSBhbG9uZSBpcyBsaWtlbHkgdGhlIHNvdXJjZSBvZiBtb3N0IG9mIHlvdXIgcHJvYmxlbXMuPC9zbWFsbD48YnI+CuS9oOaykui+puazleeNqOiHquW+heWcqOS4gOWAi+aIv+mWk+ijoe+8jOmAmeWkp+amguWwseaYr+S9oOWkp+mDqOWIhuWVj+mhjOeahOaguea6kOOAggoKPHNtYWxsPlNvIHdoYXQncyBtaXNzaW5nPzwvc21hbGw+PGJyPgrpgqPliLDlupXlsJHkuobku4DpurzvvJ8KCjxzbWFsbD5UaGUgYW5zd2VyIGxpZXMgaW4gdGhlIGZhY3QgdGhhdCBldmVyeW9uZSB3b3JrcyB0b28gbXVjaC48L3NtYWxsPjxicj4K562U5qGI5Zyo5pa877ya5q+P5YCL5Lq66YO95bel5L2c5b6X5aSq5aSa5LqG44CCCgojIyBJSUnvvJrmpbXluqbmiJDlip/nmoTlibXkvZzogIXmgI7purzlronmjpLkuIDlpKkKCj4gPHNtYWxsPkZpbGwgeW91ciBicmFpbiBpbiB0aGUgYWZ0ZXJub29ucyB3aXRoIGJvb2tzLCBsZWFybmluZywgYW5kIHNvY2lhbGl6YXRpb248L3NtYWxsPjxicj4KPiDkuIvljYjvvIznlKjmm7jjgIHlrbjnv5LlkoznpL7kuqTmiorohabooovloavmu78KPgo+IDxzbWFsbD5FbXB0eSB5b3VyIGJyYWluIGJlZm9yZSBiZWQgd2l0aCBqb3VybmFsaW5nLCBwbGFubmluZywgYW5kIG1lZGl0YXRpb248L3NtYWxsPjxicj4KPiDnnaHliY3vvIznlKjlr6vml6XoqJjjgIHlgZroqIjnlavlkozlhqXmg7PmiorohabooovmuIXnqboKPgo+IDxzbWFsbD5Vc2UgeW91ciBicmFpbiBpbiB0aGUgbW9ybmluZyB3aXRoIGNyZWF0aW9uLCBvdXRwdXQsIGFuZCBmb2N1czwvc21hbGw+PGJyPgo+IOaXqeS4iu+8jOeUqOWJteS9nOOAgeeUouWHuuWSjOWwiOazqOaKiuiFpuiii+eUqOi1t+S+hgoKPHNtYWxsPkkndmUgYWx3YXlzIGhhZCBzb21lIGZvcm0gb2YgYXZlcnNpb24gdG93YXJkIFdlc3Rlcm4gd29yayBjdWx0dXJlLjwvc21hbGw+PGJyPgrmiJHlsI3opb/mlrnnmoTlt6XkvZzmlofljJbvvIzkuIDnm7TmnInmn5DnqK7lj43mhJ/jgIIKCi0gPHNtYWxsPjgwLWhvdXIgd29yayB3ZWVrczwvc21hbGw+PGJyPuS4gOmAseW3peS9nCA4MCDlsI/mmYIKLSA8c21hbGw+SGlnaC1wcmVzc3VyZSBlbnZpcm9ubWVudHM8L3NtYWxsPjxicj7pq5jlo5PnkrDlooMKLSA8c21hbGw+TGl0dGxlIHRpbWUgZm9yIHJlc3QgYW5kIHJlY292ZXJ5PC9zbWFsbD48YnI+5bm+5LmO5rKS5pmC6ZaT5LyR5oGv5ZKM5oGi5b6pCgo8c21hbGw+SXQgbmV2ZXIgc2VlbWVkICJyaWdodCIgdG8gbWUuIEl0IHdhcyBtZWNoYW5pY2FsLiBSb2JvdGljLiBTb3VsbGVzcy4gV2h5IHdvdWxkIEkgd29yayBvbiBzb21ldGhpbmcgSSBkaXNsaWtlLCBmb3IgcGVvcGxlIEkgZGlzbGlrZSwga25vd2luZyB0aGF0IG15IGFjdGlvbnMgZG9uJ3QgY29udHJpYnV0ZSB0byBteSBmdXR1cmU/IEJlY2F1c2UgaWYgdGhleSBkaWQsIEkgd291bGRuJ3QgaGF2ZSBhIHByb2JsZW0gd29ya2luZywgYmVjYXVzZSBpdCB3b3VsZG4ndCBmZWVsIGxpa2Ugd29yay48L3NtYWxsPjxicj4K5oiR5b6e5L6G5LiN6Ka65b6X6YKj5piv44CM5bCN55qE44CN44CC5a6D5b6I5qmf5qKw44CB5YOP5qmf5Zmo5Lq644CB5rKS5pyJ6Z2I6a2C44CC5oiR54K65LuA6bq86KaB5pu/5oiR5LiN5Zac5q2h55qE5Lq677yM5YGa5oiR5LiN5Zac5q2h55qE5LqL77yM6YKE5piO55+l6YGT5oiR5YGa55qE5LqL5bCN5oiR55qE5pyq5L6G5rKS5pyJ6LKi542777yf5Zug54K65aaC5p6c5pyJ6LKi542777yM5oiR5bel5L2c6LW35L6G5bCx5LiN5pyD5pyJ5ZWP6aGM77yM5Zug54K66YKj5oSf6Ka65LiN5YOP5bel5L2c44CCCgo8c21hbGw+TW9zdCBwZW9wbGUgd2VhciBvdmVyd29yayBhcyBhIGJhZGdlIG9mIGhvbm9yLjwvc21hbGw+PGJyPgrlpJrmlbjkurrmiorpgY7li57nlbbmiJDmpq7orb3li7Pnq6DmiLTlnKjouqvkuIrjgIIKCjxzbWFsbD5CdXQgdGhlIGFydGlzdHMsIGNyZWF0aXZlcywgYW5kIHZpc2lvbmFyaWVzIHdlIGFjdHVhbGx5IHJlbWVtYmVyIGFyZW4ndCBwYXJ0aWNpcGF0aW5nIGluIHRoYXQgaW1hZ2luYXJ5IHJhY2UuPC9zbWFsbD48YnI+CuWPr+aYr+aIkeWAkeecn+ato+iomOW+l+eahOmCo+S6m+iXneihk+WutuOAgeWJteS9nOiAheWSjOmBoOimi+iAhe+8jOmDveaykuacieWPg+WKoOmCo+WgtOaDs+WDj+WHuuS+hueahOizvei3keOAggoKPHNtYWxsPlRoZSBhbmNpZW50IEdyZWVrcywgYXMgYW4gZXhhbXBsZSwgc2F3IHJlc3QgYXMgYSBnaWZ0LiBJdCB3YXMgdGhlIHBpbm5hY2xlIG9mIGNpdmlsaXplZCBsaWZlLiBBbG1vc3QgZXZlcnkgYW5jaWVudCBzb2NpZXR5IHJlY29nbml6ZWQgdGhhdCBib3RoIHdvcmsgYW5kIHJlc3Qgd2VyZSBuZWNlc3NhcnkgZm9yIGEgZ29vZCBsaWZlLiBPbmUgcHJvdmlkZWQgdGhlIG1lYW5zIHRvIGxpdmUsIHRoZSBvdGhlciBnYXZlIG1lYW5pbmcgdG8gbGlmZS4gSXQgd2Fzbid0IHVudGlsIGluZHVzdHJpYWxpemF0aW9uIHRoYXQgOS01IGpvYnMgZXZlbiBiZWNhbWUgYSB0aGluZywgYW5kIG5vdyB3ZSBjYW4ndCBpbWFnaW5lIG91ciBsaXZlcyBhbnkgb3RoZXIgd2F5LiBCZWZvcmUgdGhhdCwgbW9zdCBwZW9wbGUgd2VyZSBzZWxmLWVtcGxveWVkIGZhcm1lcnMgYW5kIGFydGlzYW5zLiBUaGV5IGRpcmVjdGVkIHRoZWlyIG93biB3b3JrLCB3aGljaCBpcyBnb2luZyB0byBiZSBhIGNyaXRpY2FsIGRlY2lzaW9uIG9uZSBtdXN0IG1ha2UgYXMgQUkgY29udGludWVzIHRvIGFjY2VsZXJhdGUgdGhlIGF1dG9tYXRpb24gb2Ygam9icy48L3NtYWxsPjxicj4K6IiJ5L6L5L6G6Kqq77yM5Y+k5biM6IeY5Lq65oqK5LyR5oGv55yL5oiQ5LiA56iu5oGp6LOc77yM6YKj5piv5paH5piO55Sf5rS755qE6aCC6bue44CC5bm+5LmO5q+P5YCL5Y+k5Luj56S+5pyD6YO95om/6KqN77yM5bel5L2c5ZKM5LyR5oGv6YO95piv5aW955Sf5rS75LiN5Y+v5bCR55qE77ya5LiA5YCL5o+Q5L6b5rS75LiL5Y6755qE5omL5q6177yM5LiA5YCL6LOm5LqI55Sf5rS75oSP576p44CC55u05Yiw5bel5qWt5YyW77yM5pyd5Lmd5pma5LqU55qE5bel5L2c5omN5Ye654++77yM6ICM54++5Zyo5oiR5YCR5bey57aT5oOz5YOP5LiN5Ye65Yil56iu6YGO5pel5a2Q55qE5pa55byP44CC5Zyo6YKj5LmL5YmN77yM5aSa5pW45Lq65piv6Ieq6ZuH55qE6L6y5aSr5ZKM5bel5Yyg77yM6Ieq5bex5rG65a6a6Ieq5bex55qE5bel5L2c44CC6Zqo6JGXIEFJIOaMgee6jOWKoOmAn+iuk+W3peS9nOiHquWLleWMlu+8jOmAmeacg+aYr+avj+WAi+S6uumDveW+l+WBmueahOmXnOmNteaxuuWumuOAggoKPHNtYWxsPldoZW4gd2UgcmV2ZXJzZSBlbmdpbmVlciB0aGUgbGlmZXN0eWxlcyBvZiBoaWdobHkgc3VjY2Vzc2Z1bCBjcmVhdGl2ZXMsIHdlIHNlZSB0aGUgc2FtZSBwYXR0ZXJuLjwvc21hbGw+PGJyPgrnlbbmiJHlgJHlm57poK3mi4bop6PmpbXluqbmiJDlip/nmoTlibXkvZzogIXmgI7purzpgY7nlJ/mtLvvvIzmnIPnnIvliLDlkIzmqKPnmoTmqKHlvI/jgIIKCiFb6JGX5ZCN5Ym15L2c6ICF55qE5q+P5pel5L2c5oGv6KGoXShodHRwczovL3MzLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL2ppYWxpbi1iYWNrcm9vbXMvYmxvZy12Mi9kYW4ta29lLWV4dHJlbWUtZm9jdXMtb24tY29tbWFuZC1pMi53ZWJwKTxicj4KPHNtYWxsPmNyZWRpdCB0byBEYW4gS29l77yIQHRoZWRhbmtvZe+8iTwvc21hbGw+Cgo8c21hbGw+VGhleSBkaWRuJ3QgZ3JpbmQgMTYgaG91cnMgYSBkYXkgKHdlbGwsIHNvbWV0aW1lcyB0aGV5IGRpZCwgYnV0IGl0IHdhcyBiZWNhdXNlIHRoZXkgY2hvc2UgdG8sIG5vdCBiZWNhdXNlIHRoZXkgd2VyZSBmb3JjZWQgdG8sIG1hc3NpdmUgZGlmZmVyZW5jZSkuPC9zbWFsbD48YnI+CuS7luWAkeaykuacieavj+WkqeaLmiAxNiDlgIvlsI/mmYLvvIjlpb3llabvvIzmnInmmYLlgJnmnIPvvIzkvYbpgqPmmK/lm6Dngrrku5blgJHoh6rlt7Hpgbjmk4fvvIzkuI3mmK/ooqvpgLznmoTvvIzpgJnlhanogIXlpKnlt67lnLDpgaDvvInjgIIKCjxzbWFsbD5JbiBmYWN0LCBtb3N0IG9mIHRoZWlyIHRpbWUgd2FzIHNwZW50IGluIGxlaXN1cmUsIHlldCB0aGV5IGNvbnRyaWJ1dGVkIHNvbWUgb2YgdGhlIG1vc3QgaW1wb3J0YW50IGlkZWFzIHRvIHNvY2lldHkgdGhhdCBoYXZlIGltcGFjdGVkIG91ciBsaXZlcyB0b2RheS4gVGhleSBsb3VuZ2VkIGJ5IHRoZSBwb29sLCBwbGF5ZWQgdGVubmlzLCBvciBwYWNlZCB0aGUgZ3JvdW5kcyBvZiB0aGUgQXBwbGUgY2FtcHVzIGJlY2F1c2UgdGhleSB3ZXJlIG9uZSBvZiB0aGUgZmV3IHBlb3BsZSB3aG8gcmVhbGl6ZWQgd2hhdCBoYXBwZW5zIGluIHRoZSBicmFpbiB3aGlsZSBhdCByZXN0LiBUaGF0J3Mgd2hlbiB0aGVpciBiZXN0ICJ3b3JrIiB3YXMgZG9uZS48L3NtYWxsPjxicj4K5LqL5a+m5LiK77yM5LuW5YCR5aSn6YOo5YiG55qE5pmC6ZaT6YO96Iqx5Zyo6ZaS5pqH5LiK77yM5Y2754K656S+5pyD6LKi54275LqG5LiA5Lqb5pyA6YeN6KaB44CB5b2x6Z+/5Yiw5oiR5YCR5LuK5aSp55Sf5rS755qE5oOz5rOV44CC5LuW5YCR5Zyo5rOz5rGg6YKK6Lq66JGX44CB5omT57ay55CD77yM5oiW5piv5ZyoIEFwcGxlIOWckuWNgOijoeS+huWbnui4seatpe+8jOWboOeCuuS7luWAkeaYr+WwkeaVuOaYjueZveWkp+iFpuWcqOS8keaBr+aZguacg+eZvOeUn+S7gOm6vOS6i+eahOS6uuOAguS7luWAkeacgOWlveeahOOAjOW3peS9nOOAje+8jOWwseaYr+WcqOmCo+aZguWAmeWujOaIkOeahOOAggoKPHNtYWxsPihCeSB0aGUgd2F5LCB3aGVuIEkgc2F5ICJyZXN0LCIgSSBkb24ndCBtZWFuIGJ1YmJsZWJhdGhzIGFuZCB3aW5lLiBNb3N0IHBlb3BsZSB1c2UgY2hlYXAgcGxlYXN1cmVzIGFzIGFuIGVzY2FwZSBmcm9tIHRoZSBsaWZlIHRoZXkgaGF0ZSBhbmQgY2FsbCBpdCByZXN0Lik8L3NtYWxsPjxicj4K77yI6aCG5bi25LiA5o+Q77yM5oiR6Kqq55qE44CM5LyR5oGv44CN5LiN5piv5rOh5rOh5rW06YWN57SF6YWS44CC5aSa5pW45Lq655So5buJ5YO555qE5Lqr5qiC6YCD6Zui6Ieq5bex6KiO5Y6t55qE55Sf5rS777yM54S25b6M5oqK6YCZ5Y+r5YGa5LyR5oGv44CC77yJCgo8c21hbGw+UmVzdCBvY2N1cnMgd2hlbiBmb2N1cyBzaGlmdHMgaW53YXJkLjwvc21hbGw+PGJyPgrnlbbms6jmhI/lipvovYnlkJHlhaflnKjvvIzkvJHmga/miY3mnIPnmbznlJ/jgIIKCjxzbWFsbD5XaGVuIHlvdSBzdG9wIGZvY3VzaW5nIG9uIGV4dGVybmFsIHRhc2tzLCB5b3VyIGJyYWluIGF1dG9tYXRpY2FsbHkgc2hpZnRzIGludG8gdGhlIERlZmF1bHQgTW9kZSBOZXR3b3JrLCB3aGljaCBjb25uZWN0cyByZWdpb25zIG9mIHRoZSBicmFpbiBhc3NvY2lhdGVkIHdpdGggdmlzdWFsIHRoaW5raW5nIGFuZCBjcmVhdGl2aXR5Ljwvc21hbGw+PGJyPgrnlbbkvaDkuI3lho3lsIjms6jmlrzlpJblnKjku7vli5nvvIzlpKfohabmnIPoh6rli5XliIfmj5vliLDpoJDoqK3mqKHlvI/ntrLot6/vvIhEZWZhdWx0IE1vZGUgTmV0d29ya++8ie+8jOWug+mAo+aOpeS6huWkp+iFpuijoei3n+imluimuuaAneiAg+WSjOWJteaEj+aciemXnOeahOWNgOWfn+OAggoKPHNtYWxsPlRoZSBpbnRlcmVzdGluZyB0aGluZyBpcywgb3VyIGJyYWlucyBkb24ndCB1c2UgbXVjaCBsZXNzIGVuZXJneSBpbiB0aGlzIG1vZGUuIE1lYW5pbmcsIHdoaWxlIHlvdSBhcmUgYXQgcmVzdCwgeW91ciBicmFpbiBpcyBzdGlsbCBhdCB3b3JrLCBhbmQgaXQgaXMgd29ya2luZyBxdWl0ZSBoYXJkLiBUaGlzIGlzIHRoZSBzZWNyZXQgb2Ygc3VjY2Vzc2Z1bCBjcmVhdGl2ZXMuIFRoZXkgdGFrZSB0aGVpciByZXN0LCBiZWNhdXNlIHNvY2lldHkgaXNuJ3QgZ29pbmcgdG8gZ2l2ZSBpdCB0byB0aGVtLCBhbmQgdGhlaXIgYnJhaW4gbGlnaHRzIHVwIHdpdGggaWRlYXMgdGhhdCB0aGV5IGNhbiBxdWlja2x5IGpvdCBkb3duLiBUaGVuLCB3aGVuIGl0J3MgdGltZSBmb3IgYSBkZWVwIGZvY3VzIHNlc3Npb24sIHRoZXkgYnJpbmcgdGhvc2UgaWRlYXMgdG8gbGlmZSBieSBhcHBseWluZyB0aGVtIHRvIGEgbWVhbmluZ2Z1bCBwcm9qZWN0IHRoYXQgbGVhZHMgdG8gdGhlIGZ1dHVyZSB0aGV5IGRlc2lyZS48L3NtYWxsPjxicj4K5pyJ6Laj55qE5piv77yM5aSn6IWm5Zyo6YCZ5YCL5qih5byP5LiL55So55qE6IO96YeP5Lim5rKS5pyJ5bCR5b6I5aSa44CC5Lmf5bCx5piv6Kqq77yM5L2g5Zyo5LyR5oGv55qE5pmC5YCZ77yM5aSn6IWm6YKE5Zyo5bel5L2c77yM6ICM5LiU5bel5L2c5b6X5oy66LOj5Yqb55qE44CC6YCZ5bCx5piv5oiQ5Yqf5Ym15L2c6ICF55qE56eY5a+G44CC5LuW5YCR5Li75YuV5ou/5Zue6Ieq5bex55qE5LyR5oGv5pmC6ZaT77yM5Zug54K656S+5pyD5LiN5pyD57Wm5LuW5YCR77yb6ICM5LuW5YCR55qE5aSn6IWm5pyD5YaS5Ye65LiA5aCG5oOz5rOV77yM6K6T5LuW5YCR5b+r6YCf6KiY5LiL5L6G44CC54S25b6M77yM5Yiw5LqG5rex5bqm5bCI5rOo55qE5pmC5q6177yM5LuW5YCR5oqK6YCZ5Lqb5oOz5rOV55So5Zyo5LiA5YCL5pyJ5oSP576p55qE5bCI5qGI5LiK77yM5oqK5a6D5YCR6K6K5oiQ55yf55qE77yM6YCa5b6A5LuW5YCR5oOz6KaB55qE5pyq5L6G44CCCgo8c21hbGw+V2l0aCB0aGF0LCB0aGUgYmVzdCBkYWlseSByb3V0aW5lIGRvZXMgbm90IGNvbWUgZnJvbSB0aGUgbGF0ZXN0IHBvZGNhc3QgeW91IGxpc3RlbmVkIHRvLiBJdCBjb21lcyBmcm9tIDMgYWN0aXZpdGllcy48L3NtYWxsPjxicj4K5omA5Lul77yM5pyA5aW955qE5q+P5pel5L2c5oGv5LiN5piv5L6G6Ieq5L2g5pyA6L+R6IG955qE6YKj6ZuGIHBvZGNhc3TvvIzogIzmmK/kvoboh6ogMyDnqK7mtLvli5XjgIIKCi0gPHNtYWxsPk9uZSB0aGF0IGZpbGxzIHlvdXIgbWluZCDigJMgeW91IG5lZWQgZWR1Y2F0aW9uLCBpZGVhcywgYW5kIG5vdmVsIHJlc291cmNlcyB5b3UgY2FuIGFwcGx5IHRvd2FyZCB5b3VyIGdvYWxzLiBUaGlzIGxlYWRzIHRvIGludHJpbnNpYyBtb3RpdmF0aW9uLjwvc21hbGw+PGJyPioq5aGr5ru/5b+D5pm655qE5rS75YuVKirvvJrkvaDpnIDopoHlrbjnv5LjgIHmg7Pms5XvvIzku6Xlj4rog73nlKjlnKjnm67mqJnkuIrnmoTmlrDos4fmupDjgILpgJnmnIPluLbkvoblhaflnKjli5XmqZ/jgIIKLSA8c21hbGw+T25lIHRoYXQgZW1wdGllcyB5b3VyIG1pbmQg4oCTIHlvdSBkb24ndCB3YW50IHRvIGJlIHRyYXBwZWQgaW4gYSBjaGFvdGljIGJ1YmJsZSBvZiB0aG91Z2h0cyBhbmQgdXNlZnVsIGlkZWFzLiBUaGF0J3MgZXhhY3RseSBob3cgeW91IG1ha2UgemVybyBwcm9ncmVzcy4gV3JpdGUgdGhpbmdzIGRvd24uPC9zbWFsbD48YnI+KirmuIXnqbrlv4PmmbrnmoTmtLvli5UqKu+8muS9oOS4jeacg+aDs+WbsOWcqOS4gOWcmOa3t+S6gueahOW/temgreWSjOacieeUqOaDs+azleijoeOAgumCo+ato+aYr+S9oOavq+eEoemAsuWxleeahOWOn+WboOOAguaKiuadseilv+Wvq+S4i+S+huOAggotIDxzbWFsbD5PbmUgdGhhdCB1c2VzIHlvdXIgbWluZCDigJMgeW91IG5lZWQgYSB2ZXNzZWwgdG8gZm9jdXMgeW91ciBlZmZvcnRzLiBBIHByb2plY3QuIEEgYnVzaW5lc3MuIFNvbWV0aGluZyBvZiB5b3VyIG93biB0aGF0IHlvdSBjYW4gYXBwbHkgeW91ciBlZHVjYXRpb24gYW5kIGlkZWFzIHRvLjwvc21hbGw+PGJyPioq5L2/55So5b+D5pm655qE5rS75YuVKirvvJrkvaDpnIDopoHkuIDlgIvlrrnlmajkvobpm4bkuK3kvaDnmoTliqrlipvjgILkuIDlgIvlsIjmoYjjgIHkuIDploDnlJ/mhI/vvIzmn5DlgIvlsazmlrzkvaDoh6rlt7HjgIHog73miormiYDlrbjlkozmg7Pms5XnlKjkuIrljrvnmoTmnbHopb/jgIIKCjxzbWFsbD5XZSB3aWxsIGRpc2N1c3MgdGhlIGxhc3Qgb25lIHNvIHlvdSBjYW4gZ2V0IGludG8gYSBzdGF0ZSBvZiBkZWVwIGZvY3VzZWQgd29yaywgYnV0IGZvciBub3csIHlvdSBoYXZlIG15IHBlcm1pc3Npb24gdG8gcmVzdCwgYmVjYXVzZSB0aGF0IGlzIHdoYXQgbWFrZXMgeW91ciB3b3JrIGltcGFjdGZ1bC48L3NtYWxsPjxicj4K5oiR5YCR5pyD5YaN6KuH5pyA5b6M5LiA56iu77yM6K6T5L2g6IO96YCy5YWl5rex5bqm5bCI5rOo55qE5bel5L2c54uA5oWL44CC5L2G54++5Zyo77yM5oiR5YeG6Kix5L2g5LyR5oGv77yM5Zug54K65LyR5oGv5omN5pyD6K6T5L2g55qE5bel5L2c5pyJ5b2x6Z+/5Yqb44CCCgo8c21hbGw+R28gb24gYSB3YWxrLjwvc21hbGw+PGJyPgrljrvmlaPlgIvmraXjgIIKCjxzbWFsbD5Ecml2ZSB1cCB0byB0aGUgd29vZHMgZm9yIGEgZGF5Ljwvc21hbGw+PGJyPgrplovou4rljrvmqLnmnpfoo6HlvoXkuIDlpKnjgIIKCjxzbWFsbD5QdWxsIG91dCBhIG5vdGVib29rIGFuZCBpbWFnaW5lIGEgYmV0dGVyIGZ1dHVyZS48L3NtYWxsPjxicj4K5ou/5Ye65LiA5pys562G6KiY5pys77yM5oOz5YOP5LiA5YCL5pu05aW955qE5pyq5L6G44CCCgo8c21hbGw+T2YgY291cnNlLCB0aGlzIGFsbCBzb3VuZHMgY3V0ZSwgYnV0IGl0IHN0aWxsIGRvZXNuJ3QgaGVscCB0aGUgcGVvcGxlIHdobyBkb24ndCBrbm93IHdoYXQgdG8gZG8uIEFuZCBpdCBlc3BlY2lhbGx5IGRvZXNuJ3QgaGVscCB0aGUgcGVvcGxlIHdobyBkb24ndCBoYXZlIHRoZSBtb3RpdmF0aW9uIHRvIHN0ZXAgaW50byBhIG5ldyBsaWZlLjwvc21hbGw+PGJyPgrnlbbnhLbvvIzpgJnkupvogb3otbfkvobpg73mjLrlj6/mhJvnmoTvvIzkvYblsI3kuI3nn6XpgZPoqbLlgZrku4DpurznmoTkurrpgoTmmK/mspLluavliqnvvIzlsI3mspLmnInli5XlipvouI/pgLLmlrDnlJ/mtLvnmoTkurrmm7TmspLluavliqnjgIIKCiMjIElW77ya5oOz6K6T5Lq655Sf5pS56K6K77yM5L2g5bCx5b6X5qW156uvCgo8c21hbGw+VGhlcmUgYXJlIGEgZmV3IG1vbWVudHMgaW4gbXkgbGlmZSB0aGF0IEkgcmVtZW1iZXIgdml2aWRseS48L3NtYWxsPjxicj4K5oiR5Lq655Sf6KOh5pyJ5bm+5YCL5pmC5Yi777yM5oiR6KiY5b6X54m55Yil5riF5qWa44CCCgo8c21hbGw+VGhleSBhbHdheXMgZm9sbG93ZWQgdGhlIHNhbWUgcGF0dGVybi48L3NtYWxsPjxicj4K5a6D5YCR57i95piv54Wn6JGX5ZCM5LiA5YCL5qih5byP6LWw44CCCgo8c21hbGw+Rmlyc3QsIEkgZmVsdCBhIHNlbnNlIG9mIHRlbnNpb24gd2l0aCB0aGUgbGFjayBvZiBwcm9ncmVzcyBJIHdhcyBtYWtpbmcuIEkga25ldyBzb21ldGhpbmcgaGFkIHRvIGNoYW5nZS48L3NtYWxsPjxicj4K56ys5LiA77yM5oiR5bCN6Ieq5bex5rKS5pyJ6YCy5bGV5oSf5Yiw5LiA56iu57eK57mD44CC5oiR55+l6YGT5pyJ5Lqb5LqL6Z2e5pS56K6K5LiN5Y+v44CCCgo8c21hbGw+U2Vjb25kLCB0aGF0IHRlbnNpb24gYmVjYW1lIHVuYmVhcmFibGUuIEkga25ldyB0aGF0IEkgd2FzIGxldHRpbmcgbXkgZnV0dXJlIHNlbGYgZG93bi48L3NtYWxsPjxicj4K56ys5LqM77yM6YKj6IKh57eK57mD6K6K5b6X6K6T5Lq65Y+X5LiN5LqG44CC5oiR55+l6YGT5oiR5q2j5Zyo6L6c6LKg5pyq5L6G55qE6Ieq5bex44CCCgo8c21hbGw+VGhpcmQsIEkgZGlzYXBwZWFyZWQuIEkgc3RhcnRlZCBvdmVyIGZyb20gc2NyYXRjaC4gTXkgbGlmZSBzZWVtaW5nbHkgZmxpcHBlZCBpbiBhbiBpbnN0YW50IGFuZCBJIGVudGVyZWQgYSBzZWFzb24gb2YgZGVlcCBvYnNlc3Npb24gdG93YXJkcyBhIGdvYWwuPC9zbWFsbD48YnI+CuesrOS4ie+8jOaIkea2iOWkseS6huOAguaIkeW+numbtumWi+Wni+OAguaIkeeahOS6uueUn+WlveWDj+i9ieecvOmWk+e/u+S6humBjuS+hu+8jOaIkemAsuWFpeS4gOauteWwjeafkOWAi+ebruaomea3sea3seiRl+i/t+eahOaZguacn+OAggoKPHNtYWxsPkkgd2FudGVkIHRvIHVuZGVyc3RhbmQgdGhpcyBwcm9jZXNzLCBzbyBJIHdlbnQgbG9va2luZy4gSGVyZSdzIHdoYXQgSSBmb3VuZC48L3NtYWxsPjxicj4K5oiR5oOz5pCe5oeC6YCZ5YCL6YGO56iL77yM5omA5Lul5Y675om+5LqG562U5qGI44CC5Lul5LiL5piv5oiR5om+5Yiw55qE44CCCgojIyMgMSkg5qW156uv5pyD5pS56K6K5L2g55qE5aSn6IWmCgo8c21hbGw+Ik5ldXJvbnMgdGhhdCBmaXJlIHRvZ2V0aGVyLCB3aXJlIHRvZ2V0aGVyLiI8L3NtYWxsPjxicj4K44CM5LiA6LW35pS+6Zu755qE56We57aT5YWD5pyD6YCj5Zyo5LiA6LW344CC44CNCgo8c21hbGw+VGhhdCdzIEhlYmIncyBMYXcsIGEgZmFtb3VzIHNheWluZyB0aGF0IHN1bW1hcml6ZXMgYSBuZXVyb3BzeWNob2xvZ2ljYWwgdGhlb3J5IHJlbGF0ZWQgdG8gbmV1cm9wbGFzdGljaXR5Ljwvc21hbGw+PGJyPgrpgJnmmK/otavluIPlrprlvovvvIhIZWJiJ3MgTGF377yJ77yM5LiA5Y+l5pyJ5ZCN55qE6Kmx77yM57i957WQ5LqG5LiA5YCL6Lef56We57aT5Y+v5aGR5oCn5pyJ6Zec55qE56We57aT5b+D55CG5a2455CG6KuW44CCCgo8c21hbGw+TmV1cm9wbGFzdGljaXR5LCBhcyB5b3UgbWF5IGtub3csIGlzIHlvdXIgYnJhaW4ncyBhYmlsaXR5IHRvIHJld2lyZSBpdHNlbGYgYnkgZm9ybWluZyBuZXcgbmV1cmFsIGNvbm5lY3Rpb25zIHRocm91Z2hvdXQgbGlmZS4gWW91ciBicmFpbiBpc24ndCBmaXhlZCBhbmQgcmlnaWQuIEl0IGNhbiBhZGFwdCwgbGVhcm4sIGFuZCBjaGFuZ2UgYmFzZWQgb24geW91ciBleHBlcmllbmNlcywgdGhvdWdodHMsIGFuZCBhY3Rpb25zLjwvc21hbGw+PGJyPgrkvaDlj6/og73nn6XpgZPvvIznpZ7ntpPlj6/loZHmgKfmmK/lpKfohabkuIDovKnlrZDpg73og73lvaLmiJDmlrDnmoTnpZ7ntpPpgKPntZDjgIHph43mlrDmjqXnt5rnmoTog73lipvjgILkvaDnmoTlpKfohabkuI3mmK/lm7rlrprmrbvmnb/nmoTvvIzlroPmnIPmoLnmk5rkvaDnmoTntpPpqZfjgIHmg7Pms5XlkozooYzli5Xljrvpganmh4njgIHlrbjnv5LlkozmlLnororjgIIKCjxzbWFsbD5CZWluZyBleHRyZW1lIGFib3V0IGNoYW5naW5nIHlvdXIgbGlmZSBoZWxwcyBxdWlja2VuIHRoaXMgcHJvY2Vzcy48L3NtYWxsPjxicj4K55So5qW156uv55qE5pa55byP5pS56K6K5Lq655Sf77yM5pyD5Yqg5b+r6YCZ5YCL6YGO56iL44CCCgo8c21hbGw+UGVvcGxlIHNjcmVhbSBhYm91dCBob3cgImNvbnNpc3RlbmN5IGlzIGtleSwiIHdoaWNoIGlzIHRydWUgZHVlIHRvIHJlcGV0aXRpb24gcmVpbmZvcmNpbmcgbmV1cmFsIHBhdGh3YXlzIHRocm91Z2ggY29uc2lzdGVudCBlZmZvcnQsIGJ1dCB3ZSBjYW4gdGFrZSBpdCBhIHN0ZXAgZnVydGhlci48L3NtYWxsPjxicj4K5aSn5a625oua5ZG95ZaK44CM5oyB5LmL5Lul5oGG5piv6Zec6Y2144CN44CC6YCZ5rKS6Yyv77yM5Zug54K65oyB57qM55qE5Yqq5Yqb5bi25L6G6YeN6KSH77yM6YeN6KSH5pyD5by35YyW56We57aT6YCa6Lev44CC5L2G5oiR5YCR5Y+v5Lul5YaN5b6A5YmN6LWw5LiA5q2l44CCCgo8c21hbGw+Tm92ZWx0eSBhbmQgY2hhbGxlbmdlIHN0aW11bGF0ZSBuZXVyb3BsYXN0aWNpdHkgZXZlbiBtb3JlLjwvc21hbGw+PGJyPgrmlrDprq7mhJ/lkozmjJHmiLDvvIzlsI3npZ7ntpPlj6/loZHmgKfnmoTliLrmv4Dmm7TlpKfjgIIKCjxzbWFsbD5Tbywgd2hlbiB5b3UgZmxpcCB0aGUgc3dpdGNoIGFuZCBwdXJzdWUgYSBnb2FsIHdpdGggYWxsIHlvdXIgbWlnaHQsIHlvdSBwdXQgeW91ciBicmFpbiBpbiBhbiBlbnZpcm9ubWVudCB0aGF0IHF1aWNrbHkgYWRhcHRzIGFuZCBoZWxwcyB0aGF0IGJlY29tZSB5b3VyIG5ldyBzdGFuZGFyZC48L3NtYWxsPjxicj4K5omA5Lul77yM55W25L2g5YiH5o+b6ZaL6Zec44CB55So55uh5YWo5Yqb6L+95rGC5LiA5YCL55uu5qiZ77yM5L2g5bCx5oqK5aSn6IWm5pS+6YCy5LiA5YCL5pyD5b+r6YCf6YGp5oeJ55qE55Kw5aKD77yM5bmr5L2g5oqK6YCZ6K6K5oiQ5paw55qE5qiZ5rqW44CCCgojIyMgMikg5by35bqm5ZKM6JGX6L+35pyD6Kq/5Ye65LiA5p2v56We57aT5YyW5a246Zue5bC+6YWSCgo8c21hbGw+TW9zdCBwZW9wbGUgZmFsbCBpbnRvIGEgcnV0IGJlY2F1c2UgdGhleSBzZWVrIGV4dHJpbnNpYyBtb3RpdmF0b3JzLjwvc21hbGw+PGJyPgrlpJrmlbjkurrpmbfpgLLou4rovY3vvIzmmK/lm6Dngrrku5blgJHov73msYLlpJblnKjnmoTli5XmqZ/jgIIKCjxzbWFsbD5CdXQgd2hlbiB5b3UncmUgb2JzZXNzZWQgaW4gdGhlIGNvbnRleHQgb2YgdGhpcyBkaXNjdXNzaW9uLCB5b3UgYXJlIGZ1ZWxlZCBieSBpbnRyaW5zaWMgbW90aXZhdG9ycy48L3NtYWxsPjxicj4K5L2G5Zyo5oiR5YCR6KiO6KuW55qE6YCZ5YCL6ISI57Wh5LiL77yM55W25L2g6JGX6L+355qE5pmC5YCZ77yM5o6o5YuV5L2g55qE5piv5YWn5Zyo55qE5YuV5qmf44CCCgo8c21hbGw+RWFjaCBvZiB3aGljaCBzdGFja3Mgb250byBhbmQgc3RyZW5ndGhlbnMgZWFjaCBvdGhlciBpbiBhIHdheSB0aGF0IHN1c3RhaW5zIHNvbWUgZGVncmVlIG9mIGZsb3cgKG9wdGltYWwgZXhwZXJpZW5jZSwgb3Igb25lIG9mIHRoZSBtb3N0IGVuam95YWJsZSBzdGF0ZXMgb2YgbWluZCk6PC9zbWFsbD48YnI+CumAmeS6m+WLleapn+acg+S4gOWxpOWxpOeWiuS4iuWOu+OAgeS6kuebuOW8t+WMlu+8jOiuk+S9oOe2reaMgeafkOeorueoi+W6pueahOW/g+a1ge+8iOacgOS9s+e2k+mpl++8jOS5n+WwseaYr+acgOS6q+WPl+eahOW/g+aZuueLgOaFi+S5i+S4gO+8ie+8mgoKMS4gPHNtYWxsPkN1cmlvc2l0eSDigJMgVGhlIGRlc2lyZSB0byBleHBsb3JlIHRoZSB1bmtub3duLCBsZWFybiBob3cgdG8gY2hhbmdlLCBhbmQgZmlsbCBrbm93bGVkZ2UgZ2Fwcy4gUmVzdWx0cyBpbiBnb29kIGRvcGFtaW5lIGZyb20gbm92ZWx0eSBhbmQgbm9yZXBpbmVwaHJpbmUgd2hpY2ggaGVpZ2h0ZW5zIGF0dGVudGlvbiBwcmVwYXJpbmcgeW91IHRvIGxlYXJuLjwvc21hbGw+PGJyPioq5aW95aWH5b+DKirvvJrmg7PmjqLntKLmnKrnn6XjgIHlrbjmnIPmgI7purzmlLnororjgIHoo5zkuIrnn6XorZjnvLrlj6PnmoTmuLTmnJvjgILmlrDprq7mhJ/luLbkvoblpb3nmoTlpJrlt7Tog7rvvIzpgoTmnInmraPohY7kuIrohbrntKDvvIzlroPmnIPmj5Dpq5jms6jmhI/lipvvvIzorpPkvaDmupblgpnlpb3lrbjnv5LjgIIKMi4gPHNtYWxsPlBhc3Npb24g4oCTIEFuIGludGVuc2UgZW50aHVzaWFzbSBpcyBidWlsdCBmb3IgdGhlIHBhdGggdGhhdCBhbGxvd3MgeW91IHRvIGNoYW5nZSB5b3VyIGxpZmUuIFJlc3VsdHMgaW4gbW9yZSBnb29kIGRvcGFtaW5lIGFuZCBub3JlcGluZXBocmluZS48L3NtYWxsPjxicj4qKueGseaDhSoq77ya5bCN6YKj5qKd6IO95pS56K6K5L2g5Lq655Sf55qE6Lev77yM5bu656uL6LW35by354OI55qE54ax5b+x44CC5bi25L6G5pu05aSa5aW955qE5aSa5be06IO65ZKM5q2j6IWO5LiK6IW657Sg44CCCjMuIDxzbWFsbD5QdXJwb3NlIOKAkyBUaGUgZmVlbGluZyB0aGF0IHlvdXIgYWN0aW9ucyBjb250cmlidXRlIHRvIHNvbWV0aGluZyBsYXJnZXIgdGhhbiB5b3Vyc2VsZi4gQWNoaWV2aW5nIGdvYWxzIHJlc3VsdHMgaW4gbW9yZSBkb3BhbWluZSB3aGljaCByZWluZm9yY2VzIGJlaGF2aW9yLiBTZXJvdG9uaW4gc3RlbXMgZnJvbSBzaWduaWZpY2FuY2UgYW5kIGJlbG9uZ2luZy4gT3h5dG9jaW4gc3RlbXMgZnJvbSBjb25uZWN0aW9uLjwvc21hbGw+PGJyPioq5L2/5ZG95oSfKirvvJroprrlvpfoh6rlt7HnmoTooYzli5XmmK/lnKjngrrmr5Toh6rlt7Hmm7TlpKfnmoTmnbHopb/lgZrosqLnjbvjgILpgZTmiJDnm67mqJnmnIPluLbkvobmm7TlpJrlpJrlt7Tog7rvvIzlvLfljJbpgJnlgIvooYzngrrjgILooYDmuIXntKDkvoboh6rmhI/nvqnmhJ/lkozmrbjlsazmhJ/vvIzlgqznlKLntKDkvoboh6rpgKPntZDjgIIKNC4gPHNtYWxsPkF1dG9ub215IOKAkyBUaGUgZGVzaXJlIHRvIGRpcmVjdCB5b3VyIG93biBsaWZlIGFuZCB3b3JrLiBUbyBjb250cm9sIHlvdXIgY2hvaWNlcywgYWN0aW9ucywgYW5kIGVudmlyb25tZW50LiBSZXN1bHRzIGluIHlldCBhZ2FpbiBtb3JlIGRvcGFtaW5lIGFuZCBhIHJlZHVjdGlvbiBpbiBjb3J0aXNvbCAodGhlIHN0cmVzcyBmcm9tIGZlZWxpbmcgcHV0IGluIGEgYm94KSwgYWxsb3dpbmcgZm9yIGNyZWF0aXZlIGRlY2lzaW9uIG1ha2luZy48L3NtYWxsPjxicj4qKuiHquS4uyoq77ya5oOz5Li75bCO6Ieq5bex55qE5Lq655Sf5ZKM5bel5L2c77yM5o6M5o6n6Ieq5bex55qE6YG45pOH44CB6KGM5YuV5ZKM55Kw5aKD55qE5ri05pyb44CC5Y+I5bi25L6G5pu05aSa5aSa5be06IO677yM55qu6LOq6YaH5Lmf5pyD6ZmN5L2O77yI6YKj5piv6KKr6Zec6YCy5qGG5qGG6KOh55qE5aOT5Yqb77yJ77yM6K6T5L2g6IO95YGa5Ye65pyJ5Ym15oSP55qE5rG65a6a44CCCjUuIDxzbWFsbD5NYXN0ZXJ5IOKAkyBUaGUgcHJvY2VzcyBvZiBsZWFybmluZyBhbmQgZ3Jvd2luZyBpcyBpdHMgb3duIHJld2FyZC4gUmVzdWx0cyBpbiBzdXN0YWluYWJsZSBnb29kIGRvcGFtaW5lIHRoYXQga2VlcHMgeW91IGluIHRoZSBnYW1lLjwvc21hbGw+PGJyPioq57K+6YCaKirvvJrlrbjnv5LlkozmiJDplbfnmoTpgY7nqIvmnKzouqvlsLHmmK/njY7li7XjgILluLbkvoblj6/ku6XmjIHnuoznmoTlpb3lpJrlt7Tog7rvvIzorpPkvaDkuIDnm7TnlZnlnKjloLTkuIrjgIIKCjxzbWFsbD5Zb3Ugc3RhcnQgd2l0aCBjdXJpb3NpdHkgYW5kIGV4cGVyaW1lbnRhdGlvbiB1bnRpbCB5b3UgZmluZCBvbmUgdGhpbmcgdGhhdCBwdWxscyB5b3UgZGVlcGVyLjwvc21hbGw+PGJyPgrkvaDlvp7lpb3lpYflkozlr6bpqZfplovlp4vvvIznm7TliLDmib7liLDkuIDku7bmiorkvaDotormi4notormt7HnmoTkuovjgIIKCjxzbWFsbD5Zb3UgYmVjb21lIHBhc3Npb25hdGUgaW4gdGhlIGdvYWwgb25jZSBlbm91Z2ggZWZmb3J0IGlzIGludmVzdGVkLiBZb3UgZG9uJ3QganVzdCBjaG9vc2UgeW91ciBwYXNzaW9uLjwvc21hbGw+PGJyPgrmipXlhaXlpKDlpJrnmoTliqrlipvkuYvlvozvvIzkvaDlsLHmnIPlsI3pgqPlgIvnm67mqJnnlKLnlJ/nhrHmg4XjgILnhrHmg4XkuI3mmK/kvaDnm7TmjqXmjJHlh7rkvobnmoTjgIIKCjxzbWFsbD5Zb3UgYXR0YWNoIHRoYXQgcGFzc2lvbiB0byBzb21ldGhpbmcgZ3JlYXRlciB0aGFuIHlvdXJzZWxmIOKAkyBhIHB1cnBvc2UuPC9zbWFsbD48YnI+CuS9oOaKiumCo+S7veeGseaDhemAo+WIsOavlOS9oOiHquW3seabtOWkp+eahOadseilv+S4iu+8jOS5n+WwseaYr+S9v+WRveOAggoKPHNtYWxsPllvdSBicmVhayBvZmYgdGhlIGRlZmF1bHQgcGF0aCBhbmQgYWNxdWlyZSB0aGUgc2tpbGwgdG8gYmUgYXV0b25vbW91cyBhbmQgZGlyZWN0IHlvdXIgb3duIHdvcmssIG9mdGVuIHRocm91Z2ggZW50cmVwcmVuZXVyc2hpcC48L3NtYWxsPjxicj4K5L2g6ISr6Zui6aCQ6Kit55qE6YGT6Lev77yM5a245pyD6Ieq5Li744CB5Li75bCO6Ieq5bex5bel5L2c55qE5oqA6IO977yM6YCa5bi45piv6YCP6YGO5Ym15qWt44CCCgo8c21hbGw+WW91IHNoaWZ0IGZyb20gc2hhbGxvdyByZWFzb25pbmcgKG1ha2luZyBtb25leSwgZXRjKSB0byBhIHBoaWxvc29waGljYWwgc2Vuc2Ugb2YgbWFzdGVyeSwgYWxsb3dpbmcgeW91IHRvIHN0YXkgaW4gdGhlIGdhbWUuPC9zbWFsbD48YnI+CuS9oOW+nuiGmua3uueahOeQhueUse+8iOizuumMouS5i+mhnueahO+8iei9ieWQkeS4gOeoruWTsuWtuOWxpOasoeeahOeyvumAmuaEn++8jOiuk+S9oOiDveS4gOebtOeVmeWcqOWgtOS4iuOAggoKPHNtYWxsPllvdSB3aWxsIHVuZGVyc3RhbmQgaG93IGFsbCBvZiB0aGVzZSBjb21lIGludG8gcGxheSB3aGVuIHdlIGluY29ycG9yYXRlIHRoZW0gaW50byBhIGRhaWx5IGZvY3VzZWQgd29yayBibG9jay48L3NtYWxsPjxicj4K562J5oiR5YCR5oqK6YCZ5Lqb5pS+6YCy5q+P5aSp55qE5bCI5rOo5bel5L2c5pmC5q6177yM5L2g5bCx5pyD5oeC5a6D5YCR5oCO6bq85LiA6LW355m85o+u5L2c55So44CCCgojIyMgMykg5L2g55qE5b+D5pm65pyD5qC55pOa5L2g6JGX6L+355qE5p2x6KW/6YGO5r++54++5a+mCgo+IDxzbWFsbD5UaGUgbWFuIHdobyBjb25jZWl2ZXMgaGltc2VsZiB0byBiZSBhICJmYWlsdXJlLXR5cGUgcGVyc29uIiB3aWxsIGZpbmQgc29tZSB3YXkgdG8gZmFpbCwgaW4gc3BpdGUgb2YgYWxsIGhpcyBnb29kIGludGVudGlvbnMsIG9yIGhpcyB3aWxscG93ZXIsIGV2ZW4gaWYgb3Bwb3J0dW5pdHkgaXMgbGl0ZXJhbGx5IGR1bXBlZCBpbiBoaXMgbGFwLiBUaGUgcGVyc29uIHdobyBjb25jZWl2ZXMgaGltc2VsZiB0byBiZSBhIHZpY3RpbSBvZiBpbmp1c3RpY2UsIG9uZSAid2hvIHdhcyBtZWFudCB0byBzdWZmZXIsIiB3aWxsIGludmFyaWFibHkgZmluZCBjaXJjdW1zdGFuY2VzIHRvIHZlcmlmeSBoaXMgb3BpbmlvbnMuPC9zbWFsbD48YnI+Cj4g6KqN54K66Ieq5bex5piv44CM5aSx5pWX5Z6L55qE5Lq644CN55qE5Lq677yM5LiN566h5LuW55qE5pys5oSP5aSa5aW944CB5oSP5b+X5Yqb5aSa5by377yM5bCx566X5qmf5pyD55yf55qE55u05o6l5o6J5Yiw5LuW6IW/5LiK77yM5LuW5Lmf5pyD5oOz6L6m5rOV5aSx5pWX44CC6KqN54K66Ieq5bex5piv5LiN5YWs576p55qE5Y+X5a6z6ICF44CB44CM5rOo5a6a6KaB5Y+X6Ium44CN55qE5Lq677yM57i95piv5pyD5om+5Yiw6IO96K2J5a+m6Ieq5bex55yL5rOV55qE6JmV5aKD44CCCj4KPiA8c21hbGw+4oCTIE1heHdlbGwgTWFsdHo8L3NtYWxsPjxicj4KPiDigJTigJTpuqXmlq/lqIHniL7jg7vppqzniL7ojLIKCjxzbWFsbD5Zb3VyIGJyYWluIG9wZXJhdGVzIG9uIGEgc2FsaWVuY2UgbmV0d29yay48L3NtYWxsPjxicj4K5L2g55qE5aSn6IWm6Z2g5LiA5YCL6aGv6JGX5oCn57ay6Lev77yIc2FsaWVuY2UgbmV0d29ya++8iemBi+S9nOOAggoKPHNtYWxsPk1lYW5pbmcsIHdoYXRldmVyIHByb3ZpZGVzIHRoZSBtb3N0IGRvcGFtaW5lIGJlY29tZXMgdGhlIG1vc3QgaW1wb3J0YW50Ljwvc21hbGw+PGJyPgrmhI/mgJ3mmK/vvIzlk6rmqKPmnbHopb/ntabnmoTlpJrlt7Tog7rmnIDlpJrvvIzlk6rmqKPmnbHopb/lsLHororlvpfmnIDph43opoHjgIIKCjxzbWFsbD5Gb3Igb3VyIGFuY2VzdG9ycywgdGhlaXIgc29sZSBnb2FsIHdhcyBzZXggYW5kIHN1cnZpdmFsLiBUaGF0IHdhcyB3aGF0IHdhcyBpbXBvcnRhbnQgdG8gdGhlbS4gVGhlaXIgbWluZHMgd2VyZSBiaWFzZWQgdG93YXJkIG5vdGljaW5nIHNjYXJjZSByZXNvdXJjZXMsIHN1Y2ggYXMgZmF0LCBzdWdhciwgb3Igc2FsdC48L3NtYWxsPjxicj4K5bCN5oiR5YCR55qE56WW5YWI5L6G6Kqq77yM5ZSv5LiA55qE55uu5qiZ5piv5oCn5ZKM55Sf5a2Y77yM6YKj5omN5piv6YeN6KaB55qE44CC5LuW5YCR55qE5b+D5pm65YGP5ZCR5rOo5oSP56iA57y655qE6LOH5rqQ77yM5YOP5piv6ISC6IKq44CB57OW5oiW6bm944CCCgo8c21hbGw+SW4gdG9kYXkncyB3b3JsZCwgY29ycG9yYXRpb25zIGFuZCBzb2NpYWwgbWVkaWEgY29tcGFuaWVzIGhhdmUgaGlqYWNrZWQgdGhpcyBwYXJ0IG9mIG91ciBicmFpbi4gRGlnaXRhbCBmYXQsIHN1Z2FyLCBhbmQgc2FsdC4gVGhleSd2ZSBzdHVkaWVkIGhvdyB0aGlzIG1lY2hhbmlzbSB3b3JrcyBlbmRsZXNzbHkgYW5kIGhhdmUgd2VhcG9uaXplZCBpdCB0byBrZWVwIHlvdSBvbiB0aGVpciBwbGF0Zm9ybS48L3NtYWxsPjxicj4K5Zyo5LuK5aSp55qE5LiW55WM77yM5LyB5qWt5ZKM56S+576k5aqS6auU5YWs5Y+45Yqr5oyB5LqG5aSn6IWm55qE6YCZ5YCL6YOo5YiG77ya5pW45L2N55qE6ISC6IKq44CB57OW5ZKM6bm944CC5LuW5YCR5rKS5a6M5rKS5LqG5Zyw56CU56m26YCZ5YCL5qmf5Yi25oCO6bq86YGL5L2c77yM5oqK5a6D6K6K5oiQ5q2m5Zmo77yM6K6T5L2g5LiA55u055WZ5Zyo5LuW5YCR55qE5bmz5Y+w5LiK44CCCgo8c21hbGw+VGhpcyBoYXMgbGVkIHRvIHRoZSBjaGVhcCBkb3BhbWluZSBlcGlkZW1pYyB3ZSBmaW5kIG91cnNlbHZlcyBpbi48L3NtYWxsPjxicj4K6YCZ6YCg5oiQ5LqG5oiR5YCR54++5Zyo6Lqr6JmV55qE5buJ5YO55aSa5be06IO65rWB6KGM55eF44CCCgo8c21hbGw+T3VyIGJyYWluIHVzZWQgdG8gcG9pbnQgb3V0IHJlc291cmNlcyB0aGF0IHdvdWxkIGFsbG93IHVzIHRvIHN1cnZpdmUgYW5kIHRocml2ZSwgYnV0IG5vdyB0aGVyZSBhcmUgc28gbWFueSBkaXN0cmFjdGlvbnMgdGhhdCB3ZSBnZXQgdHJhcHBlZCBpbiB0aGlzIG92ZXJ3aGVsbWluZyBidWJibGUgb2Ygbm90aGluZ25lc3MuIE91ciBsaXZlcyBvbmx5IGJlY29tZSBzdWJzdGFudGlhbGx5IHdvcnNlIHVubGVzcyB3ZSByaXAgdGhlIGJhbmQtYWlkIG9mZiBhbmQgbGFzZXIgaW4gb24gYSBnb2FsIHdlIGNob29zZSBmb3Igb3Vyc2VsdmVzLjwvc21hbGw+PGJyPgrmiJHlgJHnmoTlpKfohabku6XliY3mnIPmjIflh7rog73orpPmiJHlgJHnlJ/lrZjjgIHojIHlo6/nmoTos4fmupDvvIzkvYbnj77lnKjlubLmk77lpJrliLDorpPmiJHlgJHlm7DlnKjkuIDlgIvorpPkurrnqpLmga/jgIHku4Dpurzpg73mspLmnInnmoTms6Hms6Hoo6HjgILpmaTpnZ7miJHlgJHkuIDlj6PmsKPmkpXmjokgT0sg57mD77yM5q2755uv6JGX5LiA5YCL6Ieq5bex6YG455qE55uu5qiZ77yM5ZCm5YmH5Lq655Sf5Y+q5pyD5piO6aGv6K6K5b6X5pu057Of44CCCgo8c21hbGw+VGhlbiwgd2hlbiB5b3UgYXJlIG9ic2Vzc2VkIHdpdGggdGhhdCBnb2FsLCB5b3VyIG1pbmQgc3RhcnRzIHRvIGhlYWwsIGFuZCB5b3VyIG5ld2ZvdW5kIGN1cmlvc2l0eSB3aWxsIGd1aWRlIHlvdSB0b3dhcmQgdGhlIGtub3dsZWRnZSwgc2tpbGxzLCBhbmQgYWN0aW9ucyByZXF1aXJlZCBmb3IgeW91ciB1bmlxdWUgZm9ybSBvZiBzdWNjZXNzLjwvc21hbGw+PGJyPgrmjqXokZfvvIznlbbkvaDlsI3pgqPlgIvnm67mqJnokZfov7fvvIzkvaDnmoTlv4PmmbrlsLHplovlp4vlvqnljp/vvIzogIzkvaDmlrDmib7liLDnmoTlpb3lpYflv4PvvIzmnIPluLbkvaDotbDlkJHkvaDnjajmnInnmoTpgqPnqK7miJDlip/miYDpnIDopoHnmoTnn6XorZjjgIHmioDog73lkozooYzli5XjgIIKCjxzbWFsbD5UaGF0IGxlYWRzIHVzIGludG8gaG93IHRvIHN0cnVjdHVyZSB5b3VyIGxpZmUgdG8gbWF4aW1pemUgdGhpcyBlZmZlY3QuPC9zbWFsbD48YnI+CumAmeWwseW4tuWIsOS4i+S4gOWAi+WVj+mhjO+8muimgeaAjum6vOWuieaOkuS9oOeahOeUn+a0u++8jOaKiumAmeWAi+aViOaenOaUvuWIsOacgOWkp+OAggoKIyMgVu+8muaUueiuiuaIkeS6uueUn+eahOa3seW6puW3peS9nOS9nOaBrwoKPHNtYWxsPllvdSBuZWVkIGEgcm91dGluZS48L3NtYWxsPjxicj4K5L2g6ZyA6KaB5LiA5aWX5L2c5oGv44CCCgo8c21hbGw+QW5kIGlmIHlvdSB0aGluayB5b3UgZG9uJ3QsIHlvdSBtYXkgbm90IHJlYWxpemUgdGhhdCB5b3UgYWxyZWFkeSBoYXZlIGEgcm91dGluZSB0aGF0IHlvdSBkaWRuJ3QgY3JlYXRlLiBZb3VyIHBhcmVudHMsIHRlYWNoZXJzLCBlbXBsb3llcnMsIGFuZCBzb2NpZXR5IGRpZC48L3NtYWxsPjxicj4K5aaC5p6c5L2g6Ka65b6X6Ieq5bex5LiN6ZyA6KaB77yM5L2g5Y+v6IO95rKS55m854++77yM5L2g5pep5bCx5pyJ5LiA5aWX5LiN5piv5L2g6Ieq5bex6KiC55qE5L2c5oGv44CC6YKj5piv5L2g55qE54i25q+N44CB6ICB5bir44CB6ZuH5Li75ZKM56S+5pyD5pu/5L2g6KiC55qE44CCCgo8c21hbGw+T3IgeW91ciAicm91dGluZSIgaXMgbm90IGhhdmluZyBhIHJvdXRpbmUsIHdoaWNoIGlzIHN0aWxsIGEgcm91dGluZS48L3NtYWxsPjxicj4K5oiW6ICF5L2g55qE44CM5L2c5oGv44CN5bCx5piv5rKS5pyJ5L2c5oGv77yM6ICM6YCZ5Lmf6YKE5piv5LiA56iu5L2c5oGv44CCCgo8c21hbGw+QnV0IHdlIGRvbid0IGp1c3Qgd2FudCBhbnkgb2xkIHJvdXRpbmUuPC9zbWFsbD48YnI+CuS9huaIkeWAkeimgeeahOS4jeaYr+maqOS+v+S4gOWll+S9nOaBr+OAggoKPHNtYWxsPldlIHdhbnQgdG8gZW5zdXJlIHRoYXQgd2hhdCB5b3UgYXJlIHdvcmtpbmcgb24gbW92ZXMgdGhlIG5lZWRsZSB0b3dhcmQgdGhlIGxpZmUgeW91IHdhbnQuPC9zbWFsbD48YnI+CuaIkeWAkeimgeeiuuS/neS9oOWcqOWBmueahOS6i++8jOeiuuWvpuaKiuS9oOW+gOaDs+imgeeahOS6uueUn+aOqOmAsuOAggoKPHNtYWxsPkVzcGVjaWFsbHkgaWYgeW91IG9ubHkgaGF2ZSBvbmUgaG91ciB0byBzcGFyZS48L3NtYWxsPjxicj4K54m55Yil5piv55W25L2g5Y+q5pyJ5LiA5YCL5bCP5pmC5Y+v5Lul55So55qE5pmC5YCZ44CCCgo8c21hbGw+VGhlIHByb3RvY29sIGJlbG93IHdpbGwgaGVscCB5b3UgZGV0ZXJtaW5lIHdoYXQgaXMgd29ydGggdGhhdCBvbmUgaG91ciBvZiB5b3VyIHRpbWUuPC9zbWFsbD48YnI+CuS4i+mdoumAmeWll+a1geeoi+acg+W5q+S9oOWIpOaWt++8jOS7gOm6vOadseilv+WAvOW+l+S9oOiKsemCo+S4gOWwj+aZguOAggoKPHNtYWxsPk90aGVyIHRoYW4gdGhhdCwgSSB3b3VsZCBoaWdobHkgZW5jb3VyYWdlIHlvdSB0byB0YWtlIGludGVudGlvbmFsIHJlc3QgdGhyb3VnaG91dCB5b3VyIGRheXMuPC9zbWFsbD48YnI+CumZpOatpOS5i+Wklu+8jOaIkeaMuum8k+WLteS9oOWcqOS4gOWkqeeVtuS4re+8jOWIu+aEj+WuieaOkuS8keaBr+OAggoKPHNtYWxsPlBlcnNvbmFsbHksIEkgc3RydWN0dXJlIG15IGRheXMgYXMgYSBwcmlvcml0eSBsYWRkZXIuPC9zbWFsbD48YnI+CuaIkeiHquW3seaYr+aKiuavj+WkqeaOkuaIkOS4gOmBk+WEquWFiOmghuW6j+eahOair+WtkOOAggoKPHNtYWxsPkkgd3JpdGUgZmlyc3QgdGhpbmcgaW4gdGhlIG1vcm5pbmcsIGFzIHRoYXQgaXMgbXkgaGlnaGVzdCBsZXZlcmFnZSB0YXNrLiBJbiBteSBidXNpbmVzc2VzLCBJJ20gdGhlIGRpc3RyaWJ1dGlvbiBndXkuIFRoZSBzdWNjZXNzIG9mIHRoZSBjb21wYW55IGlzIGRlcGVuZGVudCBvbiBob3cgd2VsbCBteSB3cml0aW5nIGRvZXMuIDEgcG9zdCBjYW4gcmVhY2ggbWlsbGlvbnMsIHdoaWNoIGlzIGFuIGFic3VyZCBhbW91bnQgb2YgbGV2ZXJhZ2UgKG9mIGNvdXJzZSwgdGhhdCBkb2Vzbid0IGhhcHBlbiBldmVyeSB0aW1lKS48L3NtYWxsPjxicj4K5oiR5pep5LiK56ys5LiA5Lu25LqL5bCx5piv5a+r5L2c77yM5Zug54K66YKj5piv5oiR5qeT5qG/5pyA5aSn55qE5Lu75YuZ44CC5Zyo5oiR55qE5YWs5Y+46KOh77yM5oiR5piv6LKg6LKs6YCa6Lev55qE5Lq677yM5YWs5Y+455qE5oiQ5pWX6Lef6JGX5oiR5a+r55qE5p2x6KW/55qE6KGo54++6LWw44CC5LiA56+H6LK85paH5Y+v5Lul6Ke45Y+K5bm+55m+6JCs5Lq677yM6YCZ5piv6KqH5by155qE5qeT5qG/77yI55W254S277yM5LiN5piv5q+P5qyh6YO95pyD6YCZ5qij77yJ44CCCgo8c21hbGw+Rm9yIG90aGVyIHBlb3BsZSwgZXNwZWNpYWxseSBpZiB0aGV5IGhhdmVuJ3Qgc3RhcnRlZCBvbiB0aGVpciBvd24gcGF0aCwgYnVpbGRpbmcgdGhlIHByb2R1Y3QgY291bGQgYmUgdGhlIG1vc3QgaW1wb3J0YW50IHRhc2sgdG8gc3BlbmQgdGhlaXIgb25lIGhvdXIgb24uIFRoZW4sIG9uY2UgaXQncyBidWlsdCAocmVtZW1iZXIgdGhhdCB0aGVyZSBhcmUgMyB0eXBlcyBvZiB3b3JrIC0gYnVpbGRpbmcsIG1haW50ZW5hbmNlLCByZWNvdmVyeSksIHRoZXkgY2FuIHN0YXJ0IHRvIHNoaWZ0IHRoZWlyIHByaW9yaXRpZXMgYXJvdW5kLjwvc21hbGw+PGJyPgrlsI3lhbbku5bkurrkvoboqqrvvIznibnliKXmmK/pgoTmspLouI/kuIroh6rlt7HnmoTot6/nmoTkurrvvIzmiZPpgKDnlKLlk4Hlj6/og73lsLHmmK/pgqPkuIDlsI/mmYLmnIDoqbLlgZrnmoTkuovjgILnrYnnlKLlk4HlgZrlpb3kuobvvIjoqJjlvpflt6XkvZzmnIkgMyDnqK7vvJrlu7rpgKDjgIHntq3orbfjgIHmgaLlvqnvvInvvIzlho3plovlp4voqr/mlbTlhKrlhYjpoIbluo/jgIIKCjxzbWFsbD5JIHRlbmQgdG8gc3RydWN0dXJlIG15IHdvcmsgYmxvY2tzIGluIHR3byB3YXlzIC0gcHJvZHVjdGl2aXR5IGJsb2NrcyBhbmQgY3JlYXRpdml0eSBibG9ja3MuIFR3byBjb21wbGV0ZWx5IGRpZmZlcmVudCBtb2RlcyBvZiBmb2N1cy4gT25lIG5hcnJvdyBvbmUgb3Blbi48L3NtYWxsPjxicj4K5oiR55qE5bel5L2c5pmC5q616YCa5bi45YiG5YWp56iu77ya55Sf55Si5Yqb5pmC5q615ZKM5Ym15oSP5pmC5q6144CC5YWp56iu5a6M5YWo5LiN5ZCM55qE5bCI5rOo5qih5byP77yM5LiA56iu56qE77yM5LiA56iu6ZaL44CCCgo8c21hbGw+SSB3b3JrIG9uIHRoZSBoaWdoZXN0IHByaW9yaXR5IHRhc2sgZm9yIGJsb2NrIG9uZSwgZmlyc3QgdGhpbmcgaW4gdGhlIG1vcm5pbmcsIHRoZW4gSSBnbyBvbiBhIHdhbGsgYXMgYSBjcmVhdGl2aXR5IGJsb2NrIChyZW1lbWJlciB0aGUgRGVmYXVsdCBNb2RlIE5ldHdvcmsgaW4gdGhlIGJyYWluKS4gT24gdGhhdCB3YWxrLCBzb21ldGltZXMgSSByZWFkLCBzb21ldGltZXMgSSB0aGluaywgb3RoZXIgdGltZXMgSSB0cnkgdG8gc29sdmUgYSBwcm9ibGVtLiBUaGVuIEkgcmVwZWF0IHRoZSBwcm9jZXNzIGZvciBhIGZldyBtb3JlIHJvdW5kcyB1bnRpbCB0aGF0IGRheSdzIHdvcmsgaXMgZG9uZS4gVGhhdCBhY3RzIGFzIGEgaGFyZCBzdG9wIGZvciB0aGlua2luZyBhYm91dCB3b3JrLCBhbGxvd2luZyBteSBtaW5kIHRvIGRvIHdoYXQgaXQgZG9lcyBiZXN0Ljwvc21hbGw+PGJyPgrml6nkuIrkuIDotbfkvobvvIznrKzkuIDlgIvmmYLmrrXmiJHlgZrlhKrlhYjpoIbluo/mnIDpq5jnmoTku7vli5nvvIznhLblvozljrvmlaPmraXvvIznlbbkvZzlibXmhI/mmYLmrrXvvIjoqJjlvpflpKfohabnmoTpoJDoqK3mqKHlvI/ntrLot6/ll47vvInjgILmlaPmraXnmoTmmYLlgJnvvIzmnInmmYLlgJnmiJHoroDmnbHopb/vvIzmnInmmYLlgJnmg7Pkuovmg4XvvIzmnInmmYLlgJnoqabokZfop6PmsbrkuIDlgIvllY/poYzjgILmjqXokZfmiJHph43opIfpgJnlgIvmtYHnqIvlub7ovKrvvIznm7TliLDpgqPlpKnnmoTlt6XkvZzlgZrlrozjgILpgJnlsLHmmK/miJHlgZzmraLmg7Plt6XkvZznmoTnoazmgKfntYLpu57vvIzorpPmiJHnmoTlv4PmmbrljrvlgZrlroPmnIDmk4XplbfnmoTkuovjgIIKCjxzbWFsbD5XaXRoIHRoYXQgb3V0IG9mIHRoZSB3YXksIGhlcmUncyB0aGUgcHJvdG9jb2wgdG8gbGF1bmNoIGludG8gYSBzZWFzb24gb2YgaW50ZW5zZSBwcm9ncmVzcyB0b3dhcmQgeW91ciBnb2Fscy48L3NtYWxsPjxicj4K6Kyb5a6M6YCZ5Lqb77yM5LiL6Z2i5piv6K6T5L2g6YCy5YWl5LiA5q615pyd55uu5qiZ6auY6YCf5YmN6YCy5pmC5pyf55qE5rWB56iL44CCCgohW+mhmOaZr+mHkeWtl+WhlO+8mnZpc2lvbuOAgWFudGktdmlzaW9u44CBbWlzc2lvbuOAgWdvYWxz44CBcHJvamVjdHPjgIFlZHVjYXRpb27jgIFsZXZlcnNdKGh0dHBzOi8vczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vamlhbGluLWJhY2tyb29tcy9ibG9nLXYyL2Rhbi1rb2UtZXh0cmVtZS1mb2N1cy1vbi1jb21tYW5kLWkzLndlYnApPGJyPgo8c21hbGw+Y3JlZGl0IHRvIERhbiBLb2XvvIhAdGhlZGFua29l77yJPC9zbWFsbD4KCiMjIyAxKSDpoZjmma/oiIflj43poZjmma8KCjxzbWFsbD5CZWNvbWUgYnJ1dGFsbHkgYXdhcmUgb2YgMiB0aGluZ3M6PC9zbWFsbD48YnI+Cuavq+S4jeeVmeaDheWcsOiqjea4hSAyIOS7tuS6i++8mgoKLSA8c21hbGw+V2hhdCB5b3UgZG9uJ3Qgd2FudDwvc21hbGw+PGJyPuS9oOS4jeaDs+imgeS7gOm6vAotIDxzbWFsbD5XaGVyZSB5b3Ugd2lsbCBlbmQgdXAgaWYgeW91IGtlZXAgdGFraW5nIHRoZSBzYW1lIGFjdGlvbnM8L3NtYWxsPjxicj7lpoLmnpzkvaDnubznuozlgZrkuIDmqKPnmoTkuovvvIzkvaDmnIPokL3liLDlk6roo6EKCjxzbWFsbD5PYnNlcnZlIHRoZSBtYXNzZXMgYW5kIHNlZSB3aGVyZSBtaW5kbGVzcyBhY3Rpb24gbGVhZHMuIEl0J3Mgbm90IHByZXR0eS4gU2l0IHdpdGggeW91ciB0aG91Z2h0cyBoZXJlLiBJdCdzIGVhc2llciB0byBrbm93IHdoYXQgeW91IGRvbid0IHdhbnQgKGZyb20gZXhwZXJpZW5jZSkgdGhhbiB3aGF0IHlvdSB3YW50IChmcm9tIGltYWdpbmF0aW9uKS48L3NtYWxsPjxicj4K6KeA5a+f5aSn55y+77yM55yL55yL5LiN57aT5oCd6ICD55qE6KGM5YuV5pyD5oqK5Lq65bi25Yiw5ZOq6KOh44CC6YKj5LiN5aW955yL44CC5Zyo6YCZ6KOh6Lef6Ieq5bex55qE5b+16aCt5b6F5LiA5pyD5YWS44CC55+l6YGT6Ieq5bex5LiN5oOz6KaB5LuA6bq877yI5L6G6Ieq57aT6amX77yJ77yM5q+U55+l6YGT6Ieq5bex5oOz6KaB5LuA6bq877yI5L6G6Ieq5oOz5YOP77yJ5a655piT44CCCgo8c21hbGw+U28sIGNyZWF0ZSBhbiBhbnRpLXZpc2lvbiBmb3IgeW91ciBmdXR1cmUuPC9zbWFsbD48YnI+CuaJgOS7pe+8jOabv+S9oOeahOacquS+huW7uueri+S4gOWAi+WPjemhmOaZr+OAggoKPHNtYWxsPlNpdCB3aXRoIGEgbm90ZWJvb2sgYW5kIGdldCBzcGVjaWZpYy48L3NtYWxsPjxicj4K5ou/5LiA5pys562G6KiY5pys5Z2Q5LiL5L6G77yM5a+r5b6X5YW36auU5LiA6bue44CCCgo8c21hbGw+V3JpdGUgb3V0IGV2ZXJ5IHNpbmdsZSB0aGluZyB0aGF0IHlvdSBkb24ndCB3YW50IGFuZCB3aHkuIFlvdSBzaG91bGQgZmVlbCB0aGlzIGRlZXAgc2Vuc2Ugb2YgZGlzY29tZm9ydCA8bWFyaz5zdGFydCB0byBkbyBpdDwvbWFyaz4uIERvIG5vdCBzdG9wIHdyaXRpbmcgdW50aWwgeW91IGZlZWwgdGhpcy48L3NtYWxsPlteM108YnI+CuaKiuavj+S4gOS7tuS9oOS4jeaDs+imgeeahOS6i+WSjOWOn+WboOmDveWvq+WHuuS+huOAguS9oOaHieipsuacg+aEn+imuuWIsOS4gOeorua3sea3seeahOS4jeiIkuacjTxtYXJrPumWi+Wni+WOu+WBmjwvbWFyaz7jgILlnKjmhJ/oprrliLDlroPkuYvliY3vvIzkuI3opoHlgZznrYbjgIIKCjxzbWFsbD5XaXRoIHRoYXQgZGlzY29tZm9ydCwgZ2V0IDxtYXJrPnBldHR5PC9tYXJrPi4gTGlrZSByZWFsbHkgPG1hcms+cGV0dHk8L21hcms+LiBXcml0ZSBkb3duIGV4YWN0bHkgd2hhdCB5b3VyIGxpZmUgd291bGQgbG9vayBsaWtlIGlmIHlvdSB3ZXJlIGFibGUgdG8gY3JlYXRlIGl0IGZyb20gc2NyYXRjaC4gVGhpbmsgb2YgdGhlIGJpZyBnb2FscyB5b3UndmUgYWx3YXlzIHRob3VnaHQgb2YgYWNoaWV2aW5nIGJ1dCBzZXQgb24gdGhlIGJvb2tzaGVsZiBiZWNhdXNlIHRoZXkgYXJlbid0ICJyYXRpb25hbC4iPC9zbWFsbD5bXjRdPGJyPgrluLbokZfpgqPogqHkuI3oiJLmnI3vvIzororlvpc8bWFyaz7lsI/lv4PnnLw8L21hcms+5LiA6bue44CC55yf55qE5b6IPG1hcms+5bCP5b+D55y8PC9tYXJrPueahOmCo+eoruOAguaKiuS9oOeahOS6uueUn+WmguaenOiDveW+numbtuaJk+mAoO+8jOacg+mVt+S7gOm6vOaoo+WtkO+8jOeyvueiuuWcsOWvq+S4i+S+huOAguaDs+aDs+mCo+S6m+S9oOS4gOebtOaDs+mBlOaIkOOAgeWNu+WboOeCuuOAjOS4jeeQhuaAp+OAjeiAjOaTseWcqOabuOaetuS4iueahOWkp+ebruaomeOAggoKPHNtYWxsPklmIHlvdXIgZnJpZW5kcyBhbmQgZmFtaWx5IHRoaW5rIHlvdSB3b3VsZG4ndCBhY2hpZXZlIHRoZXNlIGdvYWxzLCBldmVuIGJldHRlci48L3NtYWxsPjxicj4K5aaC5p6c5L2g55qE5pyL5Y+L5ZKM5a625Lq66Ka65b6X5L2g6YGU5LiN5Yiw6YCZ5Lqb55uu5qiZ77yM6YKj5pu05aW944CCCgo8c21hbGw+SW4gdGhhdCBzYW1lIG5vdGVib29rIGZyb20gYWJvdmUsIHdyaXRlIG91dCBleGFjdGx5IHdoYXQgeW91IGFyZSBnb2luZyB0byBkbyB0byBhY2hpZXZlIHRob3NlIHRoaW5ncy4gV3JpdGUgZG93biBldmVyeSBsaXR0bGUgdGhpbmcgeW91IHdpbGwgbmVlZCB0byBsZWFybi4gRnJvbSB0aGUgdG9wIGRvd24gLSB5b3VyIGlkZWFsIGZ1dHVyZSB0byB0aGUgZXhhY3Qgc3RlcCB5b3UgbXVzdCB0YWtlIC0gbWFwIG91dCB3aGF0IG5lZWRzIHRvIGJlIGRvbmUuPC9zbWFsbD48YnI+CuWcqOWQjOS4gOacrOethuiomOacrOijoe+8jOeyvueiuuWvq+WHuuS9oOimgeWBmuS6m+S7gOm6vOS+humBlOaIkOmAmeS6m+S6i+OAguaKiuS9oOmcgOimgeWtuOeahOavj+S4gOS7tuWwj+S6i+mDveWvq+S4i+S+huOAguW+nuS4iuW+gOS4i++8jOW+nueQhuaDs+eahOacquS+huS4gOi3r+Wvq+WIsOS9oOW/hemgiOi4j+WHuueahOmCo+S4gOatpe+8jOaKiuipsuWBmueahOS6i+eVq+aIkOS4gOW8teWcsOWcluOAggoKPHNtYWxsPlRoZSBsYXN0IHRoaW5nIHlvdSBhcmUgZ29pbmcgdG8gd3JpdGUgZG93biBpcyBhbGwgb2YgdGhlIHBvdGVudGlhbCBkaXN0cmFjdGlvbnMgc3RhbmRpbmcgaW4gdGhlIHdheSBvZiB0aGUgbGlmZSB5b3Ugd2FudC48L3NtYWxsPjxicj4K5pyA5b6M6KaB5a+r55qE77yM5piv5omA5pyJ5Y+v6IO95pOL5Zyo5L2g5ZKM5L2g5oOz6KaB55qE5Lq655Sf5LmL6ZaT55qE5bmy5pO+44CCCgo8c21hbGw+U3VjY2VzcyBpcyBsZXNzIGFib3V0IGJlaW5nIGRpc2NpcGxpbmVkIGFuZCBtb3JlIGFib3V0IHJlbW92aW5nIHRoZSBkaXN0cmFjdGlvbnMgdGhhdCBtYWtlIGRpc2NpcGxpbmUgZGlmZmljdWx0Ljwvc21hbGw+PGJyPgrmiJDlip/ot5/oh6rlvovnmoTpl5zkv4Lmr5TovIPlsI/vvIzot5/np7vpmaTpgqPkupvorpPoh6rlvovororlm7Dpm6PnmoTlubLmk77pl5zkv4Lmr5TovIPlpKfjgIIKCjxzbWFsbD5OZXh0LCBkaXNhcHBlYXIuPC9zbWFsbD48YnI+CuaOpeiRl++8jOa2iOWkseOAggoKPHNtYWxsPk5vdCBmcm9tIGxpZmUsIGJ1dCBmcm9tIHdoYXQgaXMgYmluZGluZyB5b3UgdG8geW91ciBvbGQgd2F5cy48L3NtYWxsPjxicj4K5LiN5piv5b6e5Lq655Sf6KOh5raI5aSx77yM5piv5b6e6YKj5Lqb5oqK5L2g57aB5Zyo6IiK57+S5oWj5LiK55qE5p2x6KW/6KOh5raI5aSx44CCCgo8c21hbGw+VGhlc2UgY2FuIGJlIHBlb3BsZSwgZ2FtZXMsIGFwcHMuIEl0J3MgZWFzaWVyIHRvIHJlbW92ZSBldmVyeXRoaW5nIGF0IG9uY2UgYW5kIGRlYWwgd2l0aCB0aGUgcGFpbiB0aGFuIGl0IGlzIHRvIHRlbGwgZXZlcnlvbmUgeW91ciBwbGFucyAoYW5kIGxpc3RlbiB0byB0aGVpciBjcmFiLWluLWEtYnVja2V0IG9waW5pb25zKS48L3NtYWxsPjxicj4K6YCZ5Lqb5Y+v6IO95piv5Lq644CB6YGK5oiy44CBYXBw44CC5LiA5qyh5YWo6YOo56e76Zmk77yM54S25b6M5om/5Y+X6YKj5Lu955eb77yM5q+U6Lef5q+P5YCL5Lq66Kqq5L2g55qE6KiI55Wr77yI5YaN6IG95LuW5YCR6YKj5Lqb5qG25Lit6J6D6J+55byP55qE5oSP6KaL77yJ5a655piT44CCCgo8c21hbGw+SW4gb3RoZXIgd29yZHMsIGJyZWFrIHlvdXIgYWRkaWN0aW9uIHdpdGggZmVlbGluZyBob3JyaWJsZS48L3NtYWxsPjxicj4K5o+b5Y+l6Kmx6Kqq77yM5oiS5o6J5L2g5bCN44CM5oSf6Ka65b6I57Of44CN55qE5LiK55mu44CCCgo8c21hbGw+VXN1YWxseSBkdWUgdG8gZ2l2aW5nIHRpbWUgYW5kIGVuZXJneSB0byBwZW9wbGUsIGFjdGl2aXRpZXMsIGFuZCB0aGluZ3MgdGhhdCBkb24ndCBjYXJlIGZvciB5b3VyIHdlbGwtYmVpbmcuPC9zbWFsbD48YnI+CumAmemAmuW4uOaYr+WboOeCuuS9oOaKiuaZgumWk+WSjOeyvuWKm+e1puS6huS4jeWcqOS5juS9oOWlveS4jeWlveeahOS6uuOAgea0u+WLleWSjOS6i+eJqeOAggoKPHNtYWxsPllvdSBkb24ndCBuZWVkIHRvIGV4cGxhaW4geW91cnNlbGYuPC9zbWFsbD48YnI+CuS9oOS4jemcgOimgeino+mHi+OAggoKIyMjIDIpIOW7uueri+ebruaomeeahOmajuWxpAoKPHNtYWxsPlRoZSBtaW5kIGNyYXZlcyBvcmRlci48L3NtYWxsPjxicj4K5b+D5pm65ri05pyb56ep5bqP44CCCgo8c21hbGw+WW91IG5lZWQgdG8gY3JlYXRlIGEgbmV3IG1lbnRhbCBmcmFtZSB0aGF0IHlvdSBjYW4gdGFwIGludG8gYXQgYW55dGltZS4gQW5kIHJlbWVtYmVyLCB5b3UgbmVlZCB0byBwdXQgZW5lcmd5IGludG8gdGhlIHN5c3RlbSB0aGF0IHdpbGwgY3JlYXRlIHRoZSBsaWZlIHlvdSB3YW50LCBvciBlbHNlIHlvdXIgbWluZCB3aWxsIHNsb3dseSBiZWNvbWUgbW9yZSBkaXNvcmRlcmVkIGFuZCBjaGFvdGljLCB3aGV0aGVyIHlvdSBsaWtlIGl0IG9yIG5vdC48L3NtYWxsPjxicj4K5L2g6ZyA6KaB5bu656uL5LiA5YCL6Zqo5pmC6YO96IO95Y+W55So55qE5paw5b+D5pm65qGG5p6244CC6KiY5b6X77yM5L2g5b6X5oqK6IO96YeP5oqV5YWl6YKj5YCL5pyD5Ym16YCg5L2g5oOz6KaB55qE5Lq655Sf55qE57O757Wx77yM5LiN54S25LiN566h5L2g5Zac5LiN5Zac5q2h77yM5L2g55qE5b+D5pm66YO95pyD5oWi5oWi6K6K5b6X5pu05aSx5bqP44CB5pu05re35LqC44CCCgo8c21hbGw+VGhhdCdzIHdoYXQgd2UncmUgZG9pbmcgaGVyZS48L3NtYWxsPjxicj4K6YCZ5bCx5piv5oiR5YCR54++5Zyo5Zyo5YGa55qE5LqL44CCCgo8c21hbGw+V2UncmUgY3JlYXRpbmcgYW4gaW1wZW5ldHJhYmxlIGZyYW1lLjwvc21hbGw+PGJyPgrmiJHlgJHlnKjlu7rnq4vkuIDlgIvmiZPkuI3nqb/nmoTmoYbmnrbjgIIKCjxzbWFsbD5XZSBhcmVuJ3Qgc2V0dGluZyBnb2FscyBpbiBob3BlcyB0aGF0IHdlIGFjaGlldmUgdGhlbS48L3NtYWxsPjxicj4K5oiR5YCR6Kit55uu5qiZ77yM5LiN5piv54K65LqG5pyf5pyb6YGU5oiQ5a6D5YCR44CCCgo8c21hbGw+QmlnIGdvYWxzIGFyZSBmb3IgZGlyZWN0aW9uLiBTbWFsbCBnb2FscyBhcmUgZm9yIGNsYXJpdHkuIFlvdSBhcmUgc2ltcGx5IG1ha2luZyBhbiBlZHVjYXRlZCBndWVzcyBhdCB0aGUgcGF0aCB5b3UgbmVlZCB0byB0YWtlLiBXaGVuIGl0IGNvbWVzIHRvIGFjdHVhbGx5IG1vdmluZyBhbG9uZyB0aGF0IHBhdGgsIHlvdSB3aWxsIG5lZWQgdG8gYWRhcHQgaW4gcmVhbCB0aW1lLCB3aGljaCBpcyB3aGF0IHdlIHdpbGwgbGVhcm4gbGFzdC48L3NtYWxsPjxicj4K5aSn55uu5qiZ57Wm5pa55ZCR77yM5bCP55uu5qiZ57Wm5riF5pmw44CC5L2g5Y+q5piv5bCN6Ieq5bex6Kmy6LWw55qE6Lev5YGa5LiA5YCL5pyJ5qC55pOa55qE54yc5ris44CC55yf55qE5rK/6JGX6YKj5qKd6Lev6LWw55qE5pmC5YCZ77yM5L2g5b6X5Y2z5pmC6Kq/5pW077yM6YCZ5piv5oiR5YCR5pyA5b6M6KaB5a2455qE44CCCgo8c21hbGw+WW91IGRvbid0IG5lZWQgZW5kbGVzcyBtb3RpdmF0aW9uIHdoZW4gdGhlIHRhc2sgaW4gZnJvbnQgb2YgeW91IGlzIHNvIHN0dXBpZGx5IHNpbXBsZSB0aGF0IHlvdSBjYW4ndCBoZWxwIGJ1dCBjb21wbGV0ZSBpdC48L3NtYWxsPjxicj4K55W255y85YmN55qE5Lu75YuZ57Ch5Zau5Yiw6KCi77yM6KCi5Yiw5L2g5b+N5LiN5L2P5bCx5oqK5a6D5YGa5a6M77yM5L2g5bCx5LiN6ZyA6KaB54Sh56qu55qE5YuV5Yqb44CCCgo8c21hbGw+QnJlYWsgZG93biB5b3VyIHZpc2lvbiBpbnRvIHNtYWxsIHBpZWNlcy48L3NtYWxsPjxicj4K5oqK5L2g55qE6aGY5pmv5ouG5oiQ5bCP5aGK44CCCgo8c21hbGw+Q3JlYXRlIGEgMTAteWVhciBnb2FsLjwvc21hbGw+PGJyPgroqILkuIDlgIsgMTAg5bm055uu5qiZ44CCCgo8c21hbGw+VGhlbiBhIDEteWVhciBnb2FsLjwvc21hbGw+PGJyPgrlho3oqILkuIDlgIsgMSDlubTnm67mqJnjgIIKCjxzbWFsbD5UaGVuIGEgMS1tb250aCBnb2FsLjwvc21hbGw+PGJyPgrlho3oqILkuIDlgIsgMSDlgIvmnIjnm67mqJnjgIIKCjxzbWFsbD5UaGVuIGEgMS13ZWVrIGdvYWwuPC9zbWFsbD48YnI+CuWGjeioguS4gOWAiyAxIOmAseebruaomeOAggoKPHNtYWxsPkJ1dCBub3cgd2UgbmVlZCBzb21ldGhpbmcgd29ydGggd29ya2luZyBvbi4gVGhhdCBpcyBhcmd1YWJseSB0aGUgbWlzc2luZyBwaWVjZSBmcm9tIG1vc3QgcGVvcGxlJ3MgbGl2ZXMuPC9zbWFsbD48YnI+CuS9huePvuWcqOaIkeWAkemcgOimgeS4gOWAi+WAvOW+l+aKleWFpeeahOadseilv+OAgumAmeWkp+amguWwseaYr+WkmuaVuOS6uueUn+a0u+ijoee8uueahOmCo+WhiuaLvOWcluOAggoKIyMjIDMpIOeUqOWwiOahiOS+huWtuOe/kgoKPHNtYWxsPllvdSBrbm93IHdoYXQgeW91IGRvbid0IHdhbnQgb3V0IG9mIGxpZmUuPC9zbWFsbD48YnI+CuS9oOefpemBk+iHquW3seS4jeaDs+W+nuS6uueUn+W+l+WIsOS7gOm6vOOAggoKPHNtYWxsPllvdSBoYXZlIGFuIGlkZWEgb2Ygd2hhdCB5b3Ugd2FudCBvdXQgb2YgbGlmZS48L3NtYWxsPjxicj4K5L2g5aSn5qaC55+l6YGT6Ieq5bex5oOz5b6e5Lq655Sf5b6X5Yiw5LuA6bq844CCCgo8c21hbGw+Tm93IHlvdSBuZWVkIHRvIGFjcXVpcmUgdGhlIHNraWxscyBhbmQga25vd2xlZGdlIHRoYXQgYnJpZGdlIHRoZSBnYXAgYmV0d2VlbiBib3RoLjwvc21hbGw+PGJyPgrnj77lnKjkvaDpnIDopoHlrbjliLDog73loavlubPlhanogIXkuYvplpPokL3lt67nmoTmioDog73lkoznn6XorZjjgIIKCjxzbWFsbD5Ib3cgZG8geW91IHNsb3dseSBzdGFydCBtb3ZpbmcgaW50byB0aGUgdW5rbm93biBieSBoYXZpbmcgYSB3YXkgdG8gb3JkZXIgYW55IHBvdGVudGlhbCBjaGFvcyBhbG9uZyB0aGUgd2F5Pzwvc21hbGw+PGJyPgropoHmgI7purzkuIDpgormhaLmhaLotbDpgLLmnKrnn6XvvIzkuIDpgormnInovqbms5XmlbTnkIbot6/kuIrlj6/og73lh7rnj77nmoTmt7fkuoLvvJ8KCjxzbWFsbD5QZXJzb25hbCBwcm9qZWN0cy48L3NtYWxsPjxicj4K5YCL5Lq65bCI5qGI44CCCgo8c21hbGw+VGhlIGJlc3Qgd2F5IHRvIGxlYXJuIGlzIHRvIGJ1aWxkIGEgcmVhbC13b3JsZCBwcm9qZWN0IGFuZCBvbmx5IHNlYXJjaCBmb3IgaW5mb3JtYXRpb24gd2hlbiB5b3UgbmVlZCBpdC4gSG93IG11Y2ggeW91IGxlYXJuIGlzIGRpcmVjdGx5IGNvcnJlbGF0ZWQgd2l0aCBob3cgbXVjaCBwcm9ncmVzcyB5b3UgbWFrZSBvbiB0aGUgcHJvamVjdC48L3NtYWxsPjxicj4K5pyA5aW955qE5a2457+S5pa55byP77yM5piv5YGa5LiA5YCL55yf5a+m5LiW55WM55qE5bCI5qGI77yM5Y+q5Zyo6ZyA6KaB55qE5pmC5YCZ5omN5Y675om+6LOH5paZ44CC5L2g5a245Yiw55qE6YeP77yM6Lef5L2g5Zyo5bCI5qGI5LiK55qE6YCy5bqm55u05o6l55u46Zec44CCCgo8c21hbGw+V2hlbiB5b3Ugd2F0Y2ggZW5kbGVzcyB0dXRvcmlhbHMsIHlvdSBmaWxsIHlvdXIgbWluZCB3aXRoIG5vaXNlLiBNb3N0IG9mIHRoYXQgaW5mb3JtYXRpb24gZ29lcyB0byB3YXN0ZS4gSXQgbGVhZHMgdG8gb3ZlcndoZWxtLCBhbnhpZXR5LCBhbmQgc2xvd3MgZG93biBob3cgZmFzdCB5b3UgbGVhcm4uIFdoZW4gaXQgY29tZXMgdGltZSB0byBhY3R1YWxseSBidWlsZCB0aGUgcHJvamVjdCwgeW91IGZlZWwgYXMgaWYgeW91IGxlYXJuZWQgbm90aGluZywgYmVjYXVzZSB5b3Ugc3RpbGwgZG9uJ3Qga25vdyB3aGF0IHRvIGRvLiBFbmRsZXNzIGNvbnN1bXB0aW9uIGNyZWF0ZXMgZW5kbGVzcyBvcHRpb25zLiBXZSBkb24ndCB3YW50IHRoYXQuPC9zbWFsbD48YnI+CueVtuS9oOeci+aykuWujOaykuS6hueahOaVmeWtuOW9seeJh++8jOS9oOaYr+WcqOaLv+mbnOioiuWhnua7v+iFpuiii+OAguWkp+mDqOWIhueahOizh+ioiumDvea1quiyu+aOieS6huOAguWug+iuk+S9oOaLm+aetuS4jeS9j+OAgeeEpuaFru+8jOmChOacg+aLluaFouS9oOWtuOe/kueahOmAn+W6puOAguetieWIsOecn+eahOimgeWLleaJi+WBmuWwiOahiO+8jOS9oOacg+imuuW+l+iHquW3seS7gOm6vOmDveaykuWtuOWIsO+8jOWboOeCuuS9oOmChOaYr+S4jeefpemBk+ipsuWBmuS7gOm6vOOAgueEoeatoueboeeahOa2iOiyu++8jOacg+ijvemAoOeEoeatoueboeeahOmBuOmgheOAguaIkeWAkeS4jeimgemCo+aoo+OAggoKPHNtYWxsPkFzIGFuIGV4YW1wbGUsIGl0IGlzIHJhcmUgdGhhdCBwZW9wbGUganVzdCBsZWFybiBQaG90b3Nob3AgZnJvbSB3YXRjaGluZyB0dXRvcmlhbHMuIFRoZXkgaGF2ZSBhbiBpbWFnZSB0aGV5IHdhbnQgdG8gY3JlYXRlLiBUaGV5IHRyeSBhbmQgZmFpbCwgYW5kIGZyb20gdGhhdCBmYWlsdXJlLCB0aGV5IGhhdmUgc29tZXRoaW5nIHNwZWNpZmljIHRvIGxlYXJuIHRoYXQgY2FuIGJlIGRpcmVjdGx5IGFwcGxpZWQuIE5vIGtub3dsZWRnZSBnb2VzIHRvIHdhc3RlLiBZb3UgdHJ5LCBmYWlsLCBhbmQgc2VhcmNoIGZvciB0aGUgaW5mb3JtYXRpb24geW91IG5lZWQgcmlnaHQgd2hlbiB5b3UgbmVlZCBpdC48L3NtYWxsPjxicj4K6IiJ5L6L5L6G6Kqq77yM5b6I5bCR5pyJ5Lq65piv5YWJ55yL5pWZ5a245bCx5a245pyDIFBob3Rvc2hvcCDnmoTjgILku5blgJHlv4Poo6HmnInkuIDlvLXmg7PlgZrnmoTlnJbjgILku5blgJHlmJfoqabjgIHlpLHmlZfvvIzlvp7lpLHmlZfoo6HlvpfliLDkuIDlgIvlhbfpq5TjgIHlj6/ku6Xnm7TmjqXnlKjkuIrnmoTmnbHopb/ljrvlrbjjgILmspLmnInnn6XorZjooqvmtarosrvjgILkvaDlmJfoqabjgIHlpLHmlZfvvIzlnKjpnIDopoHnmoTnlbbkuIvljrvmib7kvaDpnIDopoHnmoTos4fmlpnjgIIKCjxzbWFsbD5Gb3IgdGhvc2Ugd29uZGVyaW5nLCBhICJwcm9qZWN0IiBjYW4gYmUgYW55dGhpbmcuIFlvdXIgaGVhbHRoIGNhbiBiZSBhIHByb2plY3QuIFlvdXIgYnVzaW5lc3MgY2FuIGJlIGEgcHJvamVjdC4gQSBwcm9qZWN0IGlzIHNpbXBseSBhIHN0cnVjdHVyZWQgd2F5IG9mIGFjaGlldmluZyBhIGdvYWwsIG9yIG1ha2luZyBwcm9ncmVzcyB0b3dhcmQgYSBnb2FsLjwvc21hbGw+PGJyPgrntablpb3lpYfnmoTkurrvvJrjgIzlsIjmoYjjgI3lj6/ku6XmmK/ku7vkvZXmnbHopb/jgILkvaDnmoTlgaXlurflj6/ku6XmmK/kuIDlgIvlsIjmoYjvvIzkvaDnmoTnlJ/mhI/kuZ/lj6/ku6XjgILlsIjmoYjlsLHlj6rmmK/kuIDnqK7mnInntZDmp4vnmoTmlrnlvI/vvIznlKjkvobpgZTmiJDkuIDlgIvnm67mqJnvvIzmiJbmnJ3kuIDlgIvnm67mqJnliY3pgLLjgIIKCjxzbWFsbD5UaGUgYnJpZGdlIGJldHdlZW4gd2hlcmUgeW91IGFyZSBhbmQgd2hlcmUgeW91IHdhbnQgdG8gYmUgaXMgYSBzZXJpZXMgb2YgcHJvamVjdHMgdGhhdCByZWZsZWN0IHRoZSB2YWx1ZSB5b3UndmUgZGV2ZWxvcGVkIGluIHlvdXJzZWxmLiBJZiB5b3UnZCBsaWtlLCB5b3UgY2FuIHR1cm4gdGhhdCBwcm9qZWN0IGludG8gYSBwcm9kdWN0LCBiZWNhdXNlIHlvdSd2ZSBzb2x2ZWQgYSBwcm9ibGVtIGluIHlvdXIgb3duIGxpZmUgYW5kIGNhbiBub3cgaGVscCBvdGhlcnMgZG8gdGhlIHNhbWUuIEEgcXVhbGl0eSBwcm9qZWN0IGlzIHRoZSBvbmx5IHF1YWxpZmljYXRpb24geW91IG5lZWQgdG8gc3RhcnQgYSBidXNpbmVzcyBub3dhZGF5cywgb3IgZXZlbiBnZXQgaGlyZWQgYnkgcG9zdGluZyBhYm91dCBpdCBvbmxpbmUsIHdoaWNoIGlzIGFuIGluY3JlZGlibGUgdGhpbmcgY29uc2lkZXJpbmcgaXQgaXMgb25lIG9mIHRoZSBsYXN0IG9wdGlvbnMgdG8gdGFrZSBvbmNlIGV2ZXJ5dGhpbmcgaXMgYXV0b21hdGVkIG91dCBvZiBleGlzdGVuY2UuPC9zbWFsbD48YnI+CumAo+aOpeS9oOePvuWcqOeahOS9jee9ruWSjOS9oOaDs+WOu+eahOWcsOaWueeahOmCo+W6p+api++8jOaYr+S4gOezu+WIl+WwiOahiO+8jOWPjeaYoOWHuuS9oOWcqOiHquW3sei6q+S4iuWfuemkiuWHuuS+hueahOWDueWAvOOAguWmguaenOS9oOaDs++8jOWPr+S7peaKiuWwiOahiOiuiuaIkOeUouWTge+8jOWboOeCuuS9oOW3sue2k+ino+axuuS6huiHquW3seS6uueUn+ijoeeahOS4gOWAi+WVj+mhjO+8jOePvuWcqOWPr+S7peW5q+WIpeS6uuino+axuuS4gOaoo+eahOWVj+mhjOOAguWmguS7iu+8jOS4gOWAi+acieWTgeizqueahOWwiOahiO+8jOWwseaYr+S9oOWJtealreWUr+S4gOmcgOimgeeahOizh+agvO+8jOeUmuiHs+WPquimgeaKiuWug+aUvuS4iue2suWwseiDveiiq+mMhOeUqOOAguiAg+aFruWIsOetieS4gOWIh+mDveiiq+iHquWLleWMluWIsOa2iOWkseS5i+W+jO+8jOmAmeacg+aYr+acgOW+jOWJqeS4i+eahOmBuOmgheS5i+S4gO+8jOmAmeS7tuS6i+aMuuS6huS4jei1t+eahOOAggoKPHNtYWxsPkhlcmUncyBob3cgeW91IHN0YXJ0Ojwvc21hbGw+PGJyPgrpgJnmqKPplovlp4vvvJoKCjxzbWFsbD5DaG9vc2Ugc29tZXRoaW5nIHRvIGJ1aWxkIHRoYXQgbW92ZXMgdGhlIG5lZWRsZSB0b3dhcmQgd2hhdCB5b3Ugd2FudCBpbiBsaWZlLiBUaGluayBvZiBpdCBhcyBhIHRyYWRpdGlvbmFsIGdvYWwsIGJ1dCBhIHByb2plY3QgdHVybnMgdGhhdCBnb2FsIGludG8gYSBzeXN0ZW0uIENyZWF0ZSBhIG5vdGUgYW5kIGJyYWluIGR1bXAgZXZlcnl0aGluZyB0aGF0IGNvbWVzIHRvIG1pbmQuIFNhdmUgMy01IHNvdXJjZXMgb2YgaW5zcGlyYXRpb24geW91IHdhbnQgdG8gZW11bGF0ZS4gU3R1ZHkgdGhvc2Ugc291cmNlcyBhbmQgYnJlYWsgZG93biB0aGVpciBzdHJ1Y3R1cmUuIE91dGxpbmUgdGhlIHByb2plY3QgaW50byBzZWN0aW9ucywgbWlsZXN0b25lcywgYW5kIHdoYXQgeW91IG5lZWQgdG8gbGVhcm4uPC9zbWFsbD48YnI+CumBuOS4gOWAi+iDveaKiuS9oOW+gOS6uueUn+aDs+imgeeahOaWueWQkeaOqOmAsueahOadseilv+S+huWBmuOAguaKiuWug+aDs+aIkOWCs+e1seeahOebruaome+8jOWPquaYr+WwiOahiOacg+aKiuebruaomeiuiuaIkOS4gOWAi+ezu+e1seOAgumWi+S4gOWJh+ethuiomO+8jOaKiuiFpuS4rea1ruePvueahOS4gOWIh+mDveWAkuWHuuS+huOAguWtmCAzIOWIsCA1IOWAi+S9oOaDs+aViOazleeahOmdiOaEn+S+hua6kOOAgueglOeptumAmeS6m+S+hua6kO+8jOaLhuino+Wug+WAkeeahOe1kOani+OAguabv+WwiOahiOWIl+WHuuWkp+e2se+8muWQhOWAi+mDqOWIhuOAgemHjOeoi+eike+8jOS7peWPiuS9oOmcgOimgeWtuOeahOadseilv+OAggoKPHNtYWxsPk5vdyB0aGF0IHlvdSdyZSByZWFkeSB0byBzdGFydCwgZG9uJ3Qgc3RhcnQgbGVhcm5pbmcuIFN0YXJ0IHdpdGggd2hhdCB5b3Uga25vdy48L3NtYWxsPjxicj4K54++5Zyo5L2g5rqW5YKZ5aW96ZaL5aeL5LqG77yM5L2G5LiN6KaB5YWI6ZaL5aeL5a2444CC5b6e5L2g5bey57aT5pyD55qE5p2x6KW/6ZaL5aeL44CCCgo8c21hbGw+TGVhcm5pbmcgY29tZXMgZnJvbSBzdHJ1Z2dsZSwgbm90IG1lbW9yaXphdGlvbi4gU3RhcnQgdGhlIHByb2plY3QuIExldCBpdCBleHBvc2UgdGhlIGdhcHMgaW4geW91ciBrbm93bGVkZ2UuIFRyeSB0byBmaWd1cmUgaXQgb3V0LiBTZWFyY2ggZm9yIHRoZSBhbnN3ZXIgd2hlbiB5b3VyIG1pbmQgaXMgbW9zdCBsaWtlbHkgdG8gcmVtZW1iZXIgaXQuPC9zbWFsbD48YnI+CuWtuOe/kuS+huiHquaOmeaJju+8jOS4jeaYr+S+huiHquiDjOiqpuOAgumWi+Wni+WBmuWwiOahiO+8jOiuk+Wug+aatOmcsuWHuuS9oOefpeitmOijoeeahOe8uuWPo+OAguippuiRl+iHquW3seaQnuaHguOAguWcqOS9oOeahOiFpuiii+acgOWPr+iDveiomOS9j+etlOahiOeahOaZguWAme+8jOWGjeWOu+aJvuetlOahiOOAggoKIyMjIDQpIOiDveaOqOWLleank+ahv+eahOS7u+WLmQoKPHNtYWxsPkV2ZXJ5IHNpbmdsZSBkYXksIGNvbXBsZXRlIGF0IGxlYXN0IDEtMyBwcmlvcml0eSB0YXNrcyB0aGF0IG1vdmUgdGhlIG5lZWRsZSB0b3dhcmQgY29tcGxldGluZyB0aGUgcHJvamVjdC48L3NtYWxsPjxicj4K5q+P5LiA5aSp77yM6Iez5bCR5a6M5oiQIDEg5YiwIDMg5YCL6IO95o6o5YuV5bCI5qGI5a6M5oiQ55qE5YSq5YWI5Lu75YuZ44CCCgo8c21hbGw+VGhhdCBpcyB0aGUgb25seSBwaWVjZSBvZiBwcm9kdWN0aXZpdHkgYWR2aWNlIHlvdSBuZWVkLjwvc21hbGw+PGJyPgrpgJnmmK/kvaDllK/kuIDpnIDopoHnmoTnlJ/nlKLlipvlu7rorbDjgIIKCjxzbWFsbD5BIGdvb2QgcnVsZSBvZiB0aHVtYiBpcyB0aGlzOjwvc21hbGw+PGJyPgrkuIDlgIvlpb3nlKjnmoTntpPpqZfms5XliYfmmK/vvJoKCjxzbWFsbD5BZnRlciAyIHdlZWtzLCBpZiB5b3UgaGF2ZW4ndCBtYWRlIGFueSBub3RpY2VhYmxlIHByb2dyZXNzIHRvd2FyZCB5b3VyIGdvYWxzLCB5b3UgYXJlIG5vdCBtb3ZpbmcgdGhlIHJpZ2h0IGxldmVycy4gWW91IGFyZSBkb2luZyBzb21ldGhpbmcgd3JvbmcuIE1vc3QgcGVvcGxlIHdvbid0IGFkbWl0IHRoYXQsIG9yIHRoZXkgd2lsbCBpbnRlbnRpb25hbGx5IGRvIGJ1c3kgd29yayB0byBhdm9pZCBtYWtpbmcgcHJvZ3Jlc3MsIGJlY2F1c2Ugc2VjcmV0bHkgdGhleSB3YW50IHRvIGZhaWwuPC9zbWFsbD48YnI+CjIg6YCx5b6M77yM5aaC5p6c5L2g5Zyo55uu5qiZ5LiK5rKS5pyJ5Lu75L2V5piO6aGv55qE6YCy5bGV77yM5bCx5Luj6KGo5L2g5o6o55qE5LiN5piv5bCN55qE5qeT5qG/44CC5L2g5p+Q5YCL5Zyw5pa55YGa6Yyv5LqG44CC5aSa5pW45Lq65LiN5pyD5om/6KqN6YCZ5LiA6bue77yM5oiW6ICF5pyD5Yi75oSP5YGa5Lqb556O5b+Z55qE5bel5L2c5L6G6YG/5YWN6YCy5bGV77yM5Zug54K65LuW5YCR5pqX5Zyw6KOh5oOz5aSx5pWX44CCCgo8c21hbGw+VGhhdCdzIGFuIGV2ZW4gYmlnZ2VyIHByb2JsZW0uPC9zbWFsbD48YnI+CumCo+aYr+abtOWkp+eahOWVj+mhjOOAggoKPHNtYWxsPllvdXIgbWluZCBub3RpY2VzIG9wcG9ydHVuaXRpZXMgdG8gYWNoaWV2ZSB5b3VyIGdvYWxzLCBhbmQgbWFueSBwZW9wbGUgaGF2ZSBhbiB1bmNvbnNjaW91cyBvciBkZWVwbHkgcHJvZ3JhbW1lZCBnb2FsIG9mIHN0YXlpbmcgdGhlIHNhbWUuIFRoZXkgd2FudCB0byBmYWlsLjwvc21hbGw+PGJyPgrkvaDnmoTlv4PmmbrmnIPms6jmhI/liLDog73pgZTmiJDnm67mqJnnmoTmqZ/mnIPvvIzogIzmnInkuI3lsJHkurrnmoTnhKHmhI/orZjoo6HvvIzmiJbmmK/ooqvmt7Hmt7Hlr6vpgLLohabooovoo6HnmoTnm67mqJnvvIzlsLHmmK/ntq3mjIHljp/mqKPjgILku5blgJHmg7PlpLHmlZfjgIIKCjxzbWFsbD5TbyBmYXIsIG91ciBhbnRpLWRpc3RyYWN0aW9uIGZyYW1lIGlzIGNvbXBvc2VkIG9mIGEgdmlzaW9uIOKGkiBhbnRpLXZpc2lvbiDihpIgaGllcmFyY2h5IG9mIGdvYWxzIOKGkiBwcm9qZWN0cyDihpIgbGV2ZXItbW92aW5nIHRhc2tzLjwvc21hbGw+PGJyPgrliLDnm67liY3ngrrmraLvvIzmiJHlgJHnmoTlj43lubLmk77moYbmnrbmmK/pgJnmqKPntYTmiJDnmoTvvJrpoZjmma8g4oaSIOWPjemhmOaZryDihpIg55uu5qiZ6ZqO5bGkIOKGkiDlsIjmoYgg4oaSIOaOqOWLleank+ahv+eahOS7u+WLmeOAggoKPHNtYWxsPlRoaXMgY3JlYXRlcyBhIHRpZ2h0IGZlZWRiYWNrIGxvb3AgdGhhdCBlbmNvdXJhZ2VzIG1vcmUgZmxvdyBzdGF0ZXMsIGVuam95bWVudCwgYW5kIHByb2dyZXNzLjwvc21hbGw+PGJyPgrpgJnmnIPlvaLmiJDkuIDlgIvnt4rlr4bnmoTlm57ppYvov7TlnIjvvIzluLbkvobmm7TlpJrlv4PmtYHjgIHmqILotqPlkozpgLLlsZXjgIIKCjxzbWFsbD5UaGF0J3MgdGhlIGZvdW5kYXRpb24uIFRoYXQncyB3aGF0IHB1c2hlcyB5b3UgZGVlcGVyIGludG8gdGhlIHVua25vd24uPC9zbWFsbD48YnI+CumAmeaYr+WcsOWfuu+8jOaYr+aKiuS9oOW+gOacquefpeabtOa3seiZleaOqOeahOadseilv+OAggoKPHNtYWxsPkxhc3RseSwgaG93IGRvIHlvdSBhY3R1YWxseSBuYXZpZ2F0ZSB0aGUgaGlnaHMsIGxvd3MsIGVtb3Rpb25zLCBhbmQgdW5jZXJ0YWludHkgYWxvbmcgdGhlIHdheT88L3NtYWxsPjxicj4K5pyA5b6M77yM6Lev5LiK55qE6auY5r2u44CB5L2O6LC344CB5oOF57eS5ZKM5LiN56K65a6a77yM5L2g5a+m6Zqb5LiK6KaB5oCO6bq85oeJ5bCN77yfCgojIyBWSe+8muS9oOeahOa9m+WKm++8jOeUseS9oOmhmOaEj+aTgeaKseeahOS4jeeiuuWumuS+huaxuuWumgoKPHNtYWxsPlVuY2VydGFpbnR5IGlzIHNpZ25hbCwgbm90IG5vaXNlLjwvc21hbGw+PGJyPgrkuI3norrlrprmmK/oqIromZ/vvIzkuI3mmK/pm5zoqIrjgIIKCjxzbWFsbD5Zb3UncmUgc3VwcG9zZWQgdG8gZmVlbCBsb3N0Ljwvc21hbGw+PGJyPgrkvaDmnKzkvoblsLHoqbLoprrlvpfov7flpLHjgIIKCjxzbWFsbD5Zb3UncmUgc3VwcG9zZWQgdG8gZmVlbCBvdmVyd2hlbG1lZC48L3NtYWxsPjxicj4K5L2g5pys5L6G5bCx6Kmy6Ka65b6X5oub5p625LiN5L2P44CCCgo8c21hbGw+WW91J3JlIHN1cHBvc2VkIHRvIGZlZWwgbGlrZSB5b3UgaGF2ZSBubyBpZGVhIHdoYXQgeW91J3JlIGRvaW5nLjwvc21hbGw+PGJyPgrkvaDmnKzkvoblsLHoqbLoprrlvpfoh6rlt7HlrozlhajkuI3nn6XpgZPoh6rlt7HlnKjlubnlmJvjgIIKCjxzbWFsbD5XaGF0IGluIHRoZSB3b3JsZCBkaWQgeW91IGV4cGVjdCB0byBoYXBwZW4gd2hlbiB5b3UgZGVjaWRlZCB0byBjaGFuZ2UgeW91ciBsaWZlPyBEaWQgeW91IGp1c3QgdGhpbmsgdGhhdCBhbGwgcG9zc2libGUga25vd2xlZGdlIGFuZCBza2lsbCB3b3VsZCBiZSBkZXBvc2l0ZWQgaW50byB5b3VyIGhlYWQgdGhlIG1vbWVudCB5b3UgdHJpZWQgdG8gZG8gc29tZXRoaW5nPzwvc21hbGw+PGJyPgrkvaDmsbrlrprmlLnororkurrnlJ/nmoTmmYLlgJnvvIzliLDlupXmnJ/lvoXmnIPnmbznlJ/ku4DpurzvvJ/kvaDku6XngrrlnKjkvaDlmJfoqablgZrmn5Dku7bkuovnmoTpgqPkuIDliLvvvIzmiYDmnInlj6/og73nmoTnn6XorZjlkozmioDog73lsLHmnIPnm7TmjqXlrZjpgLLkvaDohabooovoo6Hll47vvJ8KCjxzbWFsbD5XaGVuIHlvdSBjb21taXQgdG8gYnVpbGRpbmcgeW91ciBvd24gdGhpbmcsIHlvdSBjb21taXQgdG8gYSBsaWZlIG9mIHVuY2VydGFpbnR5LCBiZWNhdXNlIHlvdSBjb21taXQgdG8gYSBsaWZlIG9mIGxlYXJuaW5nLjwvc21hbGw+PGJyPgrnlbbkvaDmsbrlrprmiZPpgKDoh6rlt7HnmoTmnbHopb/vvIzkvaDlsLHmmK/msbrlrprpgY7kuIDnqK7lhYXmu7/kuI3norrlrprnmoTkurrnlJ/vvIzlm6DngrrkvaDmsbrlrprpgY7kuIDnqK7kuI3mlrflrbjnv5LnmoTkurrnlJ/jgIIKCjxzbWFsbD5UaGUgdGhpbmcgaXMsIHRoZSBtb3N0IHN1Y2Nlc3NmdWwgcGVvcGxlIGRvbid0IGZsaW5jaCBhdCB0aGlzLiBUaGV5IGRvbid0IHBlcmNlaXZlIHVuY2VydGFpbnR5IGFzIHNvbWV0aGluZyBkYW5nZXJvdXMsIHNvIHRoZWlyIGZpZ2h0IG9yIGZsaWdodCByZXNwb25zZSBkb2Vzbid0IGdvIG9mZi4gVGhleSBjYW4gdHJlayBpbnRvIHRoZSB1bmtub3duIHdpdGggYSBjbGVhciBoZWFkLCBhbGxvd2luZyB0aGVtIHRvIG1ha2UgcHJvcGVyIGRlY2lzaW9ucy48L3NtYWxsPjxicj4K5pyA5oiQ5Yqf55qE5Lq66Z2i5bCN6YCZ5Lu25LqL5LiN5pyD6YCA57iu44CC5LuW5YCR5LiN5oqK5LiN56K65a6a55yL5oiQ5Y2x6Zqq77yM5omA5Lul5LuW5YCR55qE5oiw5oiW6YCD5Y+N5oeJ5LiN5pyD6KKr6Ke455m844CC5LuW5YCR6IO96aCt6IWm5riF5qWa5Zyw6LWw6YCy5pyq55+l77yM5YGa5Ye66YGp55W255qE5rG65a6a44CCCgo8c21hbGw+SG93Pzwvc21hbGw+PGJyPgrmgI7purzlgZrliLDnmoTvvJ8KCjxzbWFsbD5CZWNhdXNlIHRoZXkgcmVhbGl6ZWQgdGhhdCBhbGwgb3V0c2l6ZWQgZ2FpbnMgbGllIGluIHRoZWlyIGFiaWxpdHkgdG8gZW1icmFjZSwgbWFuYWdlLCBhbmQgZXh0ZW5kIHVuY2VydGFpbnR5LiBUaGV5IHJlYWxpemVkIHRoYXQgdGhlICJjZXJ0YWluIiBsaWZlIGlzIHRoZSBsZWFzdCByZXdhcmRpbmcuPC9zbWFsbD48YnI+CuWboOeCuuS7luWAkeaYjueZve+8jOaJgOaciei2hemhjeeahOaUtuepq++8jOmDveS+huiHquS7luWAkeaTgeaKseOAgeeuoeeQhuWSjOW7tuS8uOS4jeeiuuWumueahOiDveWKm+OAguS7luWAkeaYjueZve+8jOOAjOeiuuWumuOAjeeahOS6uueUn+WbnuWgseacgOWwkeOAggoKPHNtYWxsPkEgam9iIGlzIGNlcnRhaW4uIFlvdXIgcGF5Y2hlY2sgcmVmbGVjdHMgdGhhdC4gQSBidXNpbmVzcyBpcyB1bmNlcnRhaW4sIGRlcGVuZGluZyBvbiB3aGF0IGxldmVsIHlvdSBhcmUgb3BlcmF0aW5nIGF0LiBTdGFydGluZyBvdXQgd2l0aCBhIGxvY2FsIGJ1c2luZXNzLCBhZ2VuY3kgd29yaywgZnJlZWxhbmNpbmcsIG9yIGV2ZW4gaW5mb3JtYXRpb24gcHJvZHVjdHMgaXMgbGV2ZWwgb25lLiBJdCdzIHVuY2VydGFpbiwgYnV0IGl0J3Mgc2ltcGxlLCBhbmQgeW91IGhhdmUgYSBjYXAgb2YgYWJvdXQgXCQxIHRvIFwkNSBtaWxsaW9uIGEgeWVhciBiZWZvcmUgeW91IG5lZWQgdG8gaW5jcmVhc2UgdGhlIHN0YWtlcyBldmVuIGZ1cnRoZXIgYnkgaGlyaW5nIGEgdGVhbSBvciBleHBhbmRpbmcgdGhlIGJ1c2luZXNzIG1vZGVsIGludG8gc29tZXRoaW5nIGxpa2Ugc29mdHdhcmUgb3IgcGh5c2ljYWwgcHJvZHVjdHMuPC9zbWFsbD48YnI+CuS4iuePreaYr+eiuuWumueahO+8jOS9oOeahOiWquawtOWwseWPjeaYoOS6humAmeS4gOm7nuOAguWBmueUn+aEj+aYr+S4jeeiuuWumueahO+8jOS4jeeiuuWumueahOeoi+W6pui3n+iRl+S9oOmBi+S9nOeahOWxpOe0mui1sOOAguW+nuWcqOWcsOWwj+eUn+aEj+OAgeS7o+eQhuWVhuOAgeaOpeahiO+8jOeUmuiHs+efpeitmOWei+eUouWTgei1t+atpe+8jOaYr+esrOS4gOe0muOAguWug+S4jeeiuuWumu+8jOS9huewoeWWru+8jOS4gOW5tOWkp+e0hOaciSAxMDAg6JCs5YiwIDUwMCDokKznvo7lhYPnmoTlpKnoirHmnb/vvIzlho3lvoDkuIrlsLHlvpfliqDlpKfos63ms6jvvJrntYTlnJjpmorvvIzmiJbmiorllYbmpa3mqKHlvI/mk7TlsZXliLDou5/pq5TmiJblr6bpq5TnlKLlk4HpgJnpoZ7mnbHopb/jgIIKCjxzbWFsbD5UaGUgc2FtZSBnb2VzIGZvciBpbnZlc3RpbmcuIFlvdSBjYW4gaW52ZXN0IHlvdXIgc2F2aW5ncyBpbiBhICJjZXJ0YWluIiA0MDFrLiBUaGF0J3MgbGV2ZWwgMS4gWW91IGNhbiBpbnZlc3QgaW4gdGhlIHN0b2NrIG1hcmtldC4gVGhhdCdzIGxldmVsIDIuIFlvdSBjYW4gaW52ZXN0IGluIGJ1c2luZXNzZXMsIEJpdGNvaW4sIG9yIGV2ZW4gbW9yZSB1bmNlcnRhaW4gYXNzZXRzLiBOYXR1cmFsbHksIHRob3NlIGhhdmUgdGhlIGhpZ2hlc3QgcmV0dXJucyBvbiBpbnZlc3RtZW50LCBidXQgYWxzbyB0aGUgaGlnaGVzdCByaXNrLjwvc21hbGw+PGJyPgrmipXos4fkuZ/kuIDmqKPjgILkvaDlj6/ku6XmiornqY3ok4TmlL7pgLLjgIznorrlrprjgI3nmoQgNDAxayDpgIDkvJHluLPmiLbvvIzpgqPmmK/nrKwgMSDntJrjgILkvaDlj6/ku6XmipXos4fogqHluILvvIzpgqPmmK/nrKwgMiDntJrjgILkvaDlj6/ku6XmipXos4flhazlj7jjgIHmr5TnibnluaPvvIzmiJbmm7TkuI3norrlrprnmoTos4fnlKLjgILpgJnkupvoh6rnhLbmnInmnIDpq5jnmoTmipXos4floLHphazvvIzkuZ/mnInmnIDpq5jnmoTpoqjpmqrjgIIKCjxzbWFsbD5QZW9wbGUgYXJlIHNvIGFmcmFpZCBvZiBtYWtpbmcgbWlzdGFrZXMgdGhhdCB0aGV5IG1ha2UgdGhlIGJpZ2dlc3QgbWlzdGFrZSBvZiB0aGVtIGFsbCwgbm90IG1ha2luZyBtaXN0YWtlcy48L3NtYWxsPjxicj4K5aSn5a625aSq5oCV54qv6Yyv77yM57WQ5p6c54qv5LqG5pyA5aSn55qE6Yyv77ya5LiN54qv6Yyv44CCCgo8c21hbGw+SW1hZ2luZSBhIHNlbGYtZHJpdmluZyBjYXIuPC9zbWFsbD48YnI+CuaDs+WDj+S4gOWPsOiHqumnlei7iuOAggoKPHNtYWxsPkZvciB5ZWFycywgaXQgaGFzIHJlY2VpdmVkIG5lZ2F0aXZlIGZlZWRiYWNrIHRoYXQgcmVmaW5lcyB0aGUgc3lzdGVtIHRoYXQgc2hhcGVzIHRoZSBtaW5kIG9mIHRoZSBjYXIuPC9zbWFsbD48YnI+CuWlveW5vuW5tOS+hu+8jOWug+S4jeaWt+aUtuWIsOiyoOmdouWbnumli++8jOmAmeS6m+Wbnumli+S4gOm7nuS4gOm7nuS/ruato+WhkemAoOmAmeWPsOi7iuOAjOW/g+aZuuOAjeeahOezu+e1seOAggoKPHNtYWxsPkl0IGNhbiBuYXZpZ2F0ZSByb2FkcyB3aXRoIGVhc2UgYW5kIG1heSBiZSBhcmd1YWJseSBzYWZlciB0aGFuIGEgaHVtYW4gZHJpdmluZyB0aGUgY2FyLjwvc21hbGw+PGJyPgrlroPog73ovJXprIblnKjot6/kuIrooYzpp5vvvIznlJroh7Plj6/ku6Xoqqrlj6/og73mr5TkurrpoZ7plovou4rmm7TlronlhajjgIIKCjxzbWFsbD5FdmVuIHRob3VnaCB3ZSBvZnRlbiBkb24ndCB0aGluayBvZiBpdCBsaWtlIHRoaXMsIHRoZSBzZWxmLWRyaXZpbmcgY2FyIG1hZGUgbWlsbGlvbnMgaWYgbm90IGJpbGxpb25zIG9mIG1pc3Rha2VzIGJlZm9yZSBpdCBjb3VsZCBhY3R1YWxseSByZWFjaCBhIG1lYW5pbmdmdWwgZGVzdGluYXRpb24uPC9zbWFsbD48YnI+CumblueEtuaIkeWAkemAmuW4uOS4jeacg+mAmeaoo+aDs++8jOS9huiHqumnlei7iuWcqOecn+ato+iDveaKtemBlOS4gOWAi+acieaEj+e+qeeahOebrueahOWcsOS5i+WJje+8jOeKr+mBjuW5vueZvuiQrOOAgeeUmuiHs+W5vuWNgeWEhOWAi+mMr+OAggoKPHNtYWxsPkkgd2lzaCBJIGNvdWxkIHRlbGwgeW91IHRoYXQgZXZlcnlvbmUgcmVhZGluZyB0aGlzIGNhbiBqdXN0IHNlZSBzdWNjZXNzIHRoZSBmaXJzdCB0aW1lIHRoZXkgc3RhcnQgd29ya2luZyB0b3dhcmQgYSBnb2FsLiBCdXQgaWYgdGhhdCB3ZXJlIHRoZSBjYXNlLCB0aGUgZ29hbCB3b3VsZCBsb3NlIGFsbCBtZWFuaW5nLjwvc21hbGw+PGJyPgrmiJHlvojluIzmnJvog73lkYroqLTkvaDvvIzmr4/lgIvoroDliLDpgJnoo6HnmoTkurrvvIznrKzkuIDmrKHmnJ3nm67mqJnliqrlipvlsLHog73miJDlip/jgILkvYblpoLmnpznnJ/mmK/pgqPmqKPvvIznm67mqJnlsLHlpLHljrvmiYDmnInmhI/nvqnkuobjgIIKCjxzbWFsbD5FdmVyeXRoaW5nIHdlIGp1c3QgZGlkIGlzIHVzZWZ1bCwgYnV0IEkgY2Fubm90IGhvbGQgeW91ciBoYW5kIHRocm91Z2hvdXQgdGhlIHByb2Nlc3MsIG5vciBjYW4gYW55b25lIGVsc2UuPC9zbWFsbD48YnI+CuaIkeWAkeWJm+WJm+WBmueahOS4gOWIh+mDveacieeUqO+8jOS9huaIkeaykui+puazleWcqOaVtOWAi+mBjueoi+ijoeeJveiRl+S9oOeahOaJi++8jOWFtuS7luS6uuS5n+S4jeihjOOAggoKPHNtYWxsPllvdSBtdXN0IGdvIHRocm91Z2ggdGhlIGV4YWN0IHNhbWUgcHJvY2VzcyBhcyBldmVyeSBvdGhlciBzdWNjZXNzZnVsIHBlcnNvbi48L3NtYWxsPjxicj4K5L2g5b+F6aCI6LWw6YGO6Lef5q+P5YCL5oiQ5Yqf55qE5Lq65LiA5qih5LiA5qij55qE6YGO56iL44CCCgo8c21hbGw+WW91IG11c3QgaW52ZXN0IGluIHlvdXIgcG9ydGZvbGlvIG9mIGZhaWx1cmVzIHVudGlsIHlvdSBjYW4gYWZmb3JkIHRvIHN1Y2NlZWQuPC9zbWFsbD48YnI+CuS9oOW/hemgiOaMgee6jOaKleizh+S9oOeahOWkseaVl+e1hOWQiO+8jOebtOWIsOS9oOiyoOaTlOW+l+i1t+aIkOWKn+OAggoKPHNtYWxsPuKAkyBEYW48L3NtYWxsPjxicj4K4oCU4oCURGFuCgotLS0KClteMV06IOWOn+aWhyAidGhhdCdzIGJlZW4gcmFuIHRocm91Z2gi77yMcmFuIOaHieeCuumBjuWOu+WIhuipniBydW7jgILlj6rmmK/mlofms5XvvIzkuK3mlofnv7vms5XkuI3lj5flvbHpn7/jgIIKW14yXTog5Y6f5paHICJ0aGF0J3MgYXNpZGUgdGhlIHBvaW50Iu+8jOaFo+eUqOiqnuaYryAiYmVzaWRlIHRoZSBwb2ludCLvvIjpm6LpoYzjgIHkuI3mmK/ph43pu57vvInjgILkuK3mlofnhafmhaPnlKjoqp7nmoTmhI/mgJ3nv7vjgIIKW14zXTog5Y6f5paHICJZb3Ugc2hvdWxkIGZlZWwgdGhpcyBkZWVwIHNlbnNlIG9mIGRpc2NvbWZvcnQgc3RhcnQgdG8gZG8gaXQi77yM5Y+l5a2Q5bCR5LqG6YCj5o6l6Kme77yM5b6e5LiK5LiL5paH55yL5oeJ5pivICJhcyB5b3Ugc3RhcnQgdG8gZG8gaXQi77yI6ZaL5aeL5a+r55qE5pmC5YCZ77yJ44CC5Lit5paH54Wn5Y6f5paH57+777yM5rKS5pyJ6KOc5a2X77yM5omA5Lul6YCZ5Y+l5Lit5paH5Lmf5piv5pa355qE44CCClteNF06IOWOn+aWhyAiZ2V0IHBldHR5LiBMaWtlIHJlYWxseSBwZXR0eSLjgIJwZXR0eSDmmK/jgIzlsI/lv4PnnLzjgIHmlqTmlqToqIjovIPjgI3vvIzot5/lvozpnaLopoHkvaDlr6vkuIvnkIbmg7PkurrnlJ/jgIHmg7PlpKfnm67mqJnnmoTlhaflrrnmjqXkuI3otbfkvobvvIzlj6/og73mmK8gcHJldHR5IOaIluWIpeeahOWtl+aJk+mMr++8jOS5n+WPr+iDveaYr+S9nOiAheaDs+iqquOAjOWvq+W+l+eRo+eijuWFt+mrlOOAjeOAgueEoeazleeiuuWumu+8jOS4reaWh+eFp+Wtl+mdoue/u+OAggo=8:["$","div",null,{"id":"root","children":["$","main",null,{"id":"main","className":"reading","children":["$","$L13",null,{"htmlContent":"$14","rawContent":"$15","base64Content":"$16","title":"Full guide: how to unlock extreme focus on command","createdAt":"$undefined","updatedAt":"$undefined","tags":["translation","self-help"],"altHtmlContent":"$undefined","altTitle":"$undefined","currentLang":"$undefined","altLang":"$undefined","canonicalPath":"$undefined"}]}]}]
+c:{"metadata":[["$","title","0",{"children":"Full guide: how to unlock extreme focus on command  | jialinhuang"}],["$","meta","1",{"name":"description","content":"Dan Koe 的 X 長文 Full guide: how to unlock extreme focus on command，英文原文與中文翻譯逐段對照。"}],["$","link","2",{"rel":"canonical","href":"/writing/dan-koe-extreme-focus-on-command"}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"
