@@ -1,0 +1,353 @@
+1:"$Sreact.fragment"
+2:I[48245,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"ThemeProvider"]
+3:I[92233,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"default"]
+4:I[48350,[],""]
+5:I[11412,[],""]
+6:I[43714,["4345","static/chunks/app/not-found-d958f5a82c6bd60e.js"],"default"]
+7:I[74646,["6711","static/chunks/6711-28504c068f3cc299.js","3814","static/chunks/app/writing/layout-8a1925e3e456474e.js"],"default"]
+9:I[96727,[],"OutletBoundary"]
+b:I[14038,[],"AsyncMetadataOutlet"]
+d:I[96727,[],"ViewportBoundary"]
+f:I[96727,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[92950,[],""]
+:HL["/_next/static/media/86f65e8637cc94e3-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8760c4774489e4ba-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0dfb7953300d8ee7.css","style"]
+:HL["/_next/static/css/441434e0f4c0fbb1.css","style"]
+:HL["/_next/static/css/f18ff65194ef1f2e.css","style"]
+:HL["/_next/static/css/6a64424697caf6b1.css","style"]
+0:{"P":null,"b":"4VWLF_HAY5Z07gl6HEXR_","p":"","c":["","writing","millerd-pathless-path"],"i":false,"f":[[["",{"children":["writing",{"children":[["slug","millerd-pathless-path","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0dfb7953300d8ee7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/441434e0f4c0fbb1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"jialin's RSS Feed","href":"https://jialin00.com/rss.xml"}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/fav.svg"}],["$","link",null,{"rel":"apple-touch-icon","sizes":"180x180","href":"/apple-touch-icon-180x180.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href=\"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap\";document.head.appendChild(l)})()"}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap"}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org/\",\"@type\":\"WebSite\",\"name\":\"jialin00.com\",\"author\":{\"@type\":\"Person\",\"name\":\"JiaLin Huang\"},\"datePublished\":\"2022-05-17\",\"description\":\"Exploring web technologies, cloud computing, and AWS, while integrating philosophical perspectives. We examine technological advancements and their impact on human understanding, emphasizing the essential role of philosophy in tech-driven life.\",\"keywords\":\"cloud, cicd, Nextjs, philosophy, simplification\"}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]]}],{"children":["writing",["$","$1","c",{"children":[null,[["$","$L7",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]]}],{"children":[["slug","millerd-pathless-path","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f18ff65194ef1f2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6a64424697caf6b1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"}]]
+a:null
+13:I[40248,["7654","static/chunks/7654-ef8856d50fcf14da.js","5851","static/chunks/app/writing/%5Bslug%5D/page-1df004d5acc5af2c.js"],"MdDoc"]
+14:T42d4,<p>原書 <em>The Pathless Path: Imagining a New Story for Work and Life</em>，Paul Millerd 2022 年自費出版。繁中版《無路之路》由沈聿德翻譯，一起來出版，2025 年 7 月，256 頁，多收一篇〈給台灣讀者的話〉。全書兩部十章，第一部「預設之路」講他怎麼進去，第二部「無路之路」講出來之後怎麼活。</p>
+<p>這份筆記沒有讀全書。讀過的是作者在 <a href="https://speakerdeck.com/pmillerd/the-pathless-path-intro">Speaker Deck 公開的序章全文</a>、Goodreads 上讀者的 Kindle highlights（例如 <a href="https://www.goodreads.com/notes/60151185-the-pathless-path/22976650-thomas-belanger">Thomas Belanger</a>、<a href="https://www.goodreads.com/notes/60151185-the-pathless-path/2680940-varun">Varun</a>、<a href="https://www.goodreads.com/notes/60151185-the-pathless-path/152886176-christopher-rone">Christopher Rone</a>）、作者網站的 <a href="https://pathlesspath.com/about">About 頁</a>，跟 <a href="https://okapi.books.com.tw/article/18870">OKAPI 2025 年 7 月的中文作者訪談</a>。章名是中譯本的，各章內容對到哪一章沒有拿原書核對。英文引文都出自序章或 highlights，引文下面的中文是對照英文的翻譯，跟中譯本的字句未必相同。</p>
+<p>作者的背景一段講完。UConn 工業工程，MIT MBA。策略顧問做了十年左右，含 McKinsey 跟 BCG，後來在紐約一家 executive search 公司做 CEO 接班評估。2017 年沒有下一份收入就辭職，2018 年初搬到台灣，一個月後認識太太 Angie。About 頁現在寫的是他跟太太、女兒在亞洲各地移動著住。</p>
+<h2>第一部　預設之路</h2>
+<h3>序章</h3>
+<p>預設之路是這樣的順序：好好唸書、拿好成績、進好公司，然後一直往上。這條路說走完會快樂。他走了十年，沒有。</p>
+<p>無路之路這個詞來自詩人 David Whyte 的《The Three Marriages》。Whyte 說它是個悖論，你看不到它，也認不出它，一開始本來就不該完全懂。</p>
+<p>The pathless path is an alternative to the default path. It is an embrace of uncertainty and discomfort. It's a call to adventure in a world that tells us to conform.</p>
+<blockquote>
+<p>無路之路是預設之路以外的另一種選擇，代表接受不確定跟不安，在這個要人順從的世界裡，是對冒險的召喚。</p>
+</blockquote>
+<p>他在紐約的顧問公司年薪將近 20 萬美金，替知名 CEO 做專案，早上起不來，不知道同事是不是也這樣。十年換了五家公司，中間唸兩年研究所，每一次都以為下一份是最後一份。做高階主管評估的時候他看到一件事，一個人在公司待越久，變成公司要的樣子的機率越高。這句讓他想走。</p>
+<p>辭職的時候他對下一步沒有信心。退了 24,000 美金的簽約金，放棄再做九個月就能拿的 30,000 美金獎金。計畫是接 freelance，那個計畫很快也出了問題。</p>
+<blockquote>
+<p>I was in the wrong rooms asking the wrong questions about how to live.</p>
+</blockquote>
+<h3>人生勝利組</h3>
+<p>高中輔導老師勸他別唸工程，理由是太難。他記到現在。</p>
+<p>大學他只挑拿得到 A 的課，避開難的課跟實習，因為目標是擠進菁英圈。書裡引 Paul Graham 講聲望，聲望是「a powerful magnet that warps even your beliefs about what you enjoy」，會扭曲你對自己喜好的判斷。接著是 Millerd 自己的話。</p>
+<p>This is the trap of prestigious career paths. Instead of thinking about what you want to do with your life, you default to the options most admired by your peers.</p>
+<blockquote>
+<p>這就是有聲望的職涯路徑設下的圈套，你不會去想人生要做什麼，而是直接選同儕最讚賞的選項。</p>
+</blockquote>
+<p>選項太多的時候，人會先抓一個確定的，省掉想清楚的功夫。每一次升遷都是一次不用面對問題的理由。他說自己那時已經不太把自己當成「成功的人」，人還留在那個世界裡。</p>
+<h3>工作、工作、工作</h3>
+<p>這章是工作史。要想像新的工作觀，得先知道現在這套是怎麼來的。</p>
+<p>人類大部分歷史裡，做到夠用就停才是常態。Weber 叫這種態度 traditionalist。Aristotle 把賺錢的人生說成違反自然，沉思才是最高的。</p>
+<p>十六世紀宗教改革，Luther 跟 Calvin 攻擊修道院的閒散，把榮耀神改寫成在世俗天職裡努力工作，於是努力變成了跟神的關係的證明。書裡接著引的是 Erich Fromm 在 1940 年代的話，北歐國家從十六世紀起，人長出了一種以前的自由人沒有的 obsessional craving to work。</p>
+<p>Steinbeck 1966 年寫美國人期待小孩過得比父母好，這變成國家的夢。Yale 的 Amy Wrzesniewski 研究人對工作的三種態度，job、career、calling，把工作當 calling 的人為了充實而做，不為薪水或升遷。這套期待堆到 2010 年代，變成每個大學畢業生都該找到 calling。</p>
+<p>這章最後引 Seth Godin，受過教育、努力工作的多數人還在照做被交代的事，但已經拿不到他們應得的。</p>
+<h3>覺醒</h3>
+<blockquote>
+<p>I had no master plan to quit my job.</p>
+</blockquote>
+<p>離開是沒有計畫的慢慢醒來。他借 Khe Hy 的說法，Hy 在金融業十五年，那種感覺像鞋裡有顆小石頭，加薪升遷能減輕不適，拿不掉。Hy 說自己成了人生的「消極參與者」。</p>
+<p>生病好了之後他坐不住。回到公司，人在會議室裡，像外來的人類學家觀察同事，問他們快不快樂、想不想這樣花時間。一旦開始問，就很難再活在矛盾裡。</p>
+<p>他的解法是開始在工作上表現不佳。不設鬧鐘、取消早上的會議、週五遠距、在辦公室午睡、多陪祖母。2013 年起他的手機每天 8:30 跳出四個優先順序，健康、關係、玩與創作、事業。頭腦想把事業排第二，心把它排最後。</p>
+<blockquote>
+<p>How do you design a life that doesn't put work first?</p>
+</blockquote>
+<p>收入一路升，動力一路降。承認自己不喜歡這份工作花了一年半。他把自己分成兩個人，Default Path Paul 繼續找下一份工作，Pathless Path Paul 跟著線索走。照他看別人的經驗，要離開預設之路的人常會先做最後一搏，證據都在了還加碼。最大的障礙是想像不出另一種人生。</p>
+<h3>掙脫</h3>
+<p>Burnout 這個詞 1970 年代才由心理學家 Herbert Freudenberger 造出來。書引的研究說它最常發生在最投入、最想把事做好、同時想付出又想取悅人的那群人身上，而且是機構的價值跟個人的價值衝突時發生。</p>
+<p>離開的第一反應是犬儒跟對抗。沒有計畫也沒有地方去，情緒只能整個面對。客戶端的工作全是小危機，每一個都用同樣的恐慌對待，不管重不重要。</p>
+<p>Many self-employed people are surprised to find that once they no longer have to work for anyone else, they still have a manager in their head.</p>
+<blockquote>
+<p>很多自僱的人不用再替別人工作之後，才意外發現腦子裡還住著一個主管。</p>
+</blockquote>
+<p>希臘文的「工作」字面是「不在閒暇」。Aristotle 說我們不閒暇是為了能閒暇；今天反過來，工作是為了賺到閒暇。Andrew Taggart 叫現在這種狀態 total work，人先把自己定義成 worker。</p>
+<p>這章最後留三個問題。你是 worker 嗎？不是的話你是誰？怎樣的生活對你算夠？</p>
+<h3>萬事起頭難</h3>
+<blockquote>
+<p>My story is not one of courage, but of pragmatic and safe experiments, experiences, and questioning over several years.</p>
+</blockquote>
+<p>John Zeratsky 辭職去中美洲航海十八個月。之前先過夜，再長週末，一週，兩週，兩個月，整個過程好幾年。每一步都在把風險降低一點。</p>
+<p>For most people, life is not based on all-or-nothing leaps of faith.</p>
+<blockquote>
+<p>對大部分的人來說，人生靠的不是孤注一擲的放手一搏。</p>
+</blockquote>
+<p>人留在痛苦裡，是因為有應對機制。他寫成兩條式子。</p>
+<pre><code>不確定的不適 &#x3C; 確定的不適 + 應對機制        → 人不動
+不確定的不適 + wonder > 確定的不適          → 人動了
+</code></pre>
+<p>wonder 是對世界、它的美跟可能性保持打開。它把「最壞會怎樣」換成「最好會怎樣」。</p>
+<p>他跟幾百個人談過，聽到的恐懼只有五類，成功、錢、健康、歸屬、快樂。Tim Ferriss 的 fear-setting 六步，前四步是定義改變、列最壞結果、列補救、列回到今天的步驟。他認為最有力的是最後兩問，部分成功能得到什麼，以及不動的話三個月、十二個月、幾年後會失去什麼。有些恐懼像重力，解不掉，接受就好。</p>
+<p>Agnes Callard 的 aspiration，慢慢試穿你希望有一天會有的價值觀。她說 ambition 會吃掉一個人大部分的力氣，aspiration 不會。</p>
+<h2>第二部　無路之路</h2>
+<h3>無路之路的智慧</h3>
+<p>離開的人大致走四個階段。注意到自己在受苦，好奇心回來，想繼續這段非工作的旅程，開始寫。</p>
+<p>放假是離開工作幾天再回去；mini-retirement 是一到三個月不工作，拿來重新想人生要怎麼過。他自己的做法是把時間切成一到三個月一段，每一段只試一兩件事。另外每七週休一週，這是跟 Sean McCabe 學的。</p>
+<blockquote>
+<p>On the pathless path, retirement is neither a destination nor a financial calculation.</p>
+</blockquote>
+<p>他問自己，以前那條路是不是已經把退休後要用的自發跟精力耗掉了。如果退休不是選項，決定會怎麼變？能不能現在就試一下退休後想做的事？</p>
+<p>錢這段叫 Reimagine Money。Thomas J. Bevan 的詞 misery tax，不快樂的工作讓你花錢應付它。對他是酒、貴的食物、度假。他後來相信這些開銷就是他需要那份薪水的原因。Vicki Robin 的講法，錢是生命能量換來的東西。先存夠錢再活成自己要的樣子，不是可靠的公式，走錯路的每一年都在推遲走對路的那一年。錢能買治療、休息、retreat，買不到「事情會沒事」的那種信任。</p>
+<h3>重新定義成功</h3>
+<p>Ben-Shahar 的 arrival fallacy，以為到了某個里程碑就會一直快樂。到了之後沒有，人會把目標調高，空虛留在原地。</p>
+<blockquote>
+<p>If we don't define "enough," we default to more, which makes it impossible to understand when to say no.</p>
+</blockquote>
+<p>enough 的用處是讓你能對明顯的賺錢機會說不。</p>
+<blockquote>
+<p>Behind our money fears are existential fears, like the fear of death or the fear of not being loved, respected, and admired.</p>
+</blockquote>
+<p>這章最後是 Derek Sivers 的四問。有幫到人嗎？他們開心嗎？你開心嗎？有賺錢嗎？這樣還不夠嗎？</p>
+<h3>人生真正的「工作」</h3>
+<p>On the pathless path, the goal is not to find a job, make money, build a business, or achieve any other metric. It's to actively and consciously search for the work that you want to keep doing.</p>
+<blockquote>
+<p>走在無路之路上，目標不是找份工作、賺錢、創業或達成其他指標，而是主動、有意識地去找你想一直做下去的工作。</p>
+</blockquote>
+<p>人不怕辛苦，怕的是不被需要。預設之路上工作會給你認可，自己走就沒了，所以要知道自己服務誰。他列自己要留的事，mentor 年輕人、寫、教、分享想法、把人連起來、有意義的對話。</p>
+<p>Robert Kegan 說人正從 fit in 走向 self-authoring，靠自己的敘事解釋為什麼這樣活，不靠外面的提示。這條路孤獨，但至少要一個能深談的朋友。</p>
+<p>實驗到進入 virtuous cycle 為止，好玩的工作自然帶來好的機會跟人。最大的失敗模式是犬儒。他看過的離開者裡不少是因為犬儒、想逃才走的，但逃只是第一步，留得住要有希望。</p>
+<h3>長遠佈局的人生遊戲</h3>
+<p>規劃從最壞的情況倒推。寫下你不想變成的那個人，列出會把你變成他的行動，看現在生活裡已經有哪幾項。</p>
+<p>他早期的風險是 freelancing 加單一收入，於是像城市有多種產業那樣分散。但他認為更大的風險是會消耗樂觀跟精力的活動，還有沒錢。他要保住的是繼續探索的時間，光有能付帳單的工作不夠。</p>
+<p>James Carse 的 infinite game。有限遊戲玩來贏，無限遊戲玩來能一直玩。他曾考慮把課程 scale 賺更多錢，想到賺到錢也是拿來寫，那現在就能寫，於是寫了這本書。每次有機會長大超過一人公司，他都停下來想一次。</p>
+<p>Erich Fromm 講過，從壓迫裡解放出來、卻建立不起正向自由的人，會覺得孤立跟焦慮。David Foster Wallace 那段畢業演講，教育的價值是不要 uniquely, completely, imperially alone 地過完成年人生。照大家的做法做是自然的，別的做法要刻意。</p>
+<p>文化是一組推動決定的假設。他把自己的列出來：人能做的比自己相信的多；創造帶來樂觀、意義跟連結；跟世界互動不需要許可；每個人都有創造力；閒暇跟主動的沉思很重要；賺錢的方法很多；找到有意義的工作就是人生真正的工作。J. S. Mill 叫這種事 experiments in living。</p>
+<p>章末十步。</p>
+<ol>
+<li>質疑預設。他以前以為全職工作是唯一的結構。</li>
+<li>認識真正的自己，照你看重的東西去蓋生活。</li>
+<li>弄清楚自己能給什麼，先寫訊息給親近的人。</li>
+<li>暫停並斷線。一般的假不夠。</li>
+<li>去交一個走有趣路的朋友。</li>
+<li>去做一個東西。</li>
+<li>慷慨給。慷慨是技能，幫你定義 enough。</li>
+<li>對結構、工作方式、休息、地點、金錢信念做實驗。</li>
+<li>承諾。目標不是逃離工作，是能做自己選的工作。</li>
+<li>耐心。他花了幾年才辭職，又花幾年才找到工作、人跟世界觀的組合。</li>
+</ol>
+<h2>給台灣讀者（OKAPI 訪談）</h2>
+<p>繁中版多收的〈給台灣讀者的話〉沒有讀到，這一節依據的是 <a href="https://okapi.books.com.tw/article/18870">OKAPI 的中文訪談</a>。</p>
+<p>台灣年輕人對工作的態度跟美國像，從小被教要好好唸書才有好工作，心裡有一套劇本。現在的現實跟劇本對不上，台北買房要十到十五年。他在書裡提過一個年輕人，說要先買第一間房才願意想人生的下一步。他問她有沒有想過不買，她說從沒想過。</p>
+<p>美國人不敢辭職常是怕沒醫療保險。台灣有健保，離職的風險低很多，台灣人留在原路的壓力多半來自家庭跟社會期待。他給台灣讀者的建議是不要一次大轉彎，工作幾年後安排三個月的休息期，反思、試新東西。</p>
+<p>他不信「改變心態」。真正的改變從具體行動開始。辭職前他當志工、幫朋友看履歷、開免費履歷課、辦聚餐、在 LinkedIn 發第一篇文。發文那天他怕老闆來炒他，結果幾乎沒人說什麼，幾週後一個同事約吃飯。</p>
+<h2>書評</h2>
+<p>以下都是讀英文原書的書評。</p>
+<p><a href="https://dharma.substack.com/p/book-review-paul-millerds-pathless">Venky Ramachandran 2022 年 2 月在 Substack《Dharma and Dharmasankata》的書評</a>整篇是正面的，他說這本書很難一口氣讀完，因為讀到一半就會停下來想自己的選擇。</p>
+<p>It's a profound, radioactive book that will make you re-examine the choices you have made</p>
+<blockquote>
+<p>這是一本深刻、後勁很強的書，會讓你重新檢視自己做過的選擇。</p>
+</blockquote>
+<p><a href="https://charliebecker.substack.com/p/reflections-on-the-pathless-path">Charlie Becker 2022 年 5 月在 Substack《Castles in the Sky》系列的書評</a>推薦這本書，說它其實不是一本講職涯的書。他的批評是書繞得很遠，讀過一半還說不清它在講什麼。</p>
+<p>It's hard to get exactly at what this book is about, even well over halfway through it.</p>
+<blockquote>
+<p>讀過一半好一段了，還是很難說清楚這本書到底在講什麼。</p>
+</blockquote>
+<p><a href="https://acceptable.substack.com/p/thoughts-on-the-pathless-imagining">Chris James 2022 年 11 月在 Substack《All Outcomes Are Acceptable》的書評</a>大致正面，但嫌有些段落太溫吞，想看到更多作者自己在國外頭幾年、低潮跟孤單的細節。書裡說人們已經不住在小而熟悉的社群裡，他要的是數據。</p>
+<p>I want to see empirical evidence to support the claim.</p>
+<blockquote>
+<p>我想看到支持這個說法的實證資料。</p>
+</blockquote>15:T3e91,
+原書 *The Pathless Path: Imagining a New Story for Work and Life*，Paul Millerd 2022 年自費出版。繁中版《無路之路》由沈聿德翻譯，一起來出版，2025 年 7 月，256 頁，多收一篇〈給台灣讀者的話〉。全書兩部十章，第一部「預設之路」講他怎麼進去，第二部「無路之路」講出來之後怎麼活。
+
+這份筆記沒有讀全書。讀過的是作者在 [Speaker Deck 公開的序章全文](https://speakerdeck.com/pmillerd/the-pathless-path-intro)、Goodreads 上讀者的 Kindle highlights（例如 [Thomas Belanger](https://www.goodreads.com/notes/60151185-the-pathless-path/22976650-thomas-belanger)、[Varun](https://www.goodreads.com/notes/60151185-the-pathless-path/2680940-varun)、[Christopher Rone](https://www.goodreads.com/notes/60151185-the-pathless-path/152886176-christopher-rone)）、作者網站的 [About 頁](https://pathlesspath.com/about)，跟 [OKAPI 2025 年 7 月的中文作者訪談](https://okapi.books.com.tw/article/18870)。章名是中譯本的，各章內容對到哪一章沒有拿原書核對。英文引文都出自序章或 highlights，引文下面的中文是對照英文的翻譯，跟中譯本的字句未必相同。
+
+作者的背景一段講完。UConn 工業工程，MIT MBA。策略顧問做了十年左右，含 McKinsey 跟 BCG，後來在紐約一家 executive search 公司做 CEO 接班評估。2017 年沒有下一份收入就辭職，2018 年初搬到台灣，一個月後認識太太 Angie。About 頁現在寫的是他跟太太、女兒在亞洲各地移動著住。
+
+## 第一部　預設之路
+
+### 序章
+
+預設之路是這樣的順序：好好唸書、拿好成績、進好公司，然後一直往上。這條路說走完會快樂。他走了十年，沒有。
+
+無路之路這個詞來自詩人 David Whyte 的《The Three Marriages》。Whyte 說它是個悖論，你看不到它，也認不出它，一開始本來就不該完全懂。
+
+The pathless path is an alternative to the default path. It is an embrace of uncertainty and discomfort. It's a call to adventure in a world that tells us to conform.
+
+> 無路之路是預設之路以外的另一種選擇，代表接受不確定跟不安，在這個要人順從的世界裡，是對冒險的召喚。
+
+他在紐約的顧問公司年薪將近 20 萬美金，替知名 CEO 做專案，早上起不來，不知道同事是不是也這樣。十年換了五家公司，中間唸兩年研究所，每一次都以為下一份是最後一份。做高階主管評估的時候他看到一件事，一個人在公司待越久，變成公司要的樣子的機率越高。這句讓他想走。
+
+辭職的時候他對下一步沒有信心。退了 24,000 美金的簽約金，放棄再做九個月就能拿的 30,000 美金獎金。計畫是接 freelance，那個計畫很快也出了問題。
+
+> I was in the wrong rooms asking the wrong questions about how to live.
+
+### 人生勝利組
+
+高中輔導老師勸他別唸工程，理由是太難。他記到現在。
+
+大學他只挑拿得到 A 的課，避開難的課跟實習，因為目標是擠進菁英圈。書裡引 Paul Graham 講聲望，聲望是「a powerful magnet that warps even your beliefs about what you enjoy」，會扭曲你對自己喜好的判斷。接著是 Millerd 自己的話。
+
+This is the trap of prestigious career paths. Instead of thinking about what you want to do with your life, you default to the options most admired by your peers.
+
+> 這就是有聲望的職涯路徑設下的圈套，你不會去想人生要做什麼，而是直接選同儕最讚賞的選項。
+
+選項太多的時候，人會先抓一個確定的，省掉想清楚的功夫。每一次升遷都是一次不用面對問題的理由。他說自己那時已經不太把自己當成「成功的人」，人還留在那個世界裡。
+
+### 工作、工作、工作
+
+這章是工作史。要想像新的工作觀，得先知道現在這套是怎麼來的。
+
+人類大部分歷史裡，做到夠用就停才是常態。Weber 叫這種態度 traditionalist。Aristotle 把賺錢的人生說成違反自然，沉思才是最高的。
+
+十六世紀宗教改革，Luther 跟 Calvin 攻擊修道院的閒散，把榮耀神改寫成在世俗天職裡努力工作，於是努力變成了跟神的關係的證明。書裡接著引的是 Erich Fromm 在 1940 年代的話，北歐國家從十六世紀起，人長出了一種以前的自由人沒有的 obsessional craving to work。
+
+Steinbeck 1966 年寫美國人期待小孩過得比父母好，這變成國家的夢。Yale 的 Amy Wrzesniewski 研究人對工作的三種態度，job、career、calling，把工作當 calling 的人為了充實而做，不為薪水或升遷。這套期待堆到 2010 年代，變成每個大學畢業生都該找到 calling。
+
+這章最後引 Seth Godin，受過教育、努力工作的多數人還在照做被交代的事，但已經拿不到他們應得的。
+
+### 覺醒
+
+> I had no master plan to quit my job.
+
+離開是沒有計畫的慢慢醒來。他借 Khe Hy 的說法，Hy 在金融業十五年，那種感覺像鞋裡有顆小石頭，加薪升遷能減輕不適，拿不掉。Hy 說自己成了人生的「消極參與者」。
+
+生病好了之後他坐不住。回到公司，人在會議室裡，像外來的人類學家觀察同事，問他們快不快樂、想不想這樣花時間。一旦開始問，就很難再活在矛盾裡。
+
+他的解法是開始在工作上表現不佳。不設鬧鐘、取消早上的會議、週五遠距、在辦公室午睡、多陪祖母。2013 年起他的手機每天 8:30 跳出四個優先順序，健康、關係、玩與創作、事業。頭腦想把事業排第二，心把它排最後。
+
+> How do you design a life that doesn't put work first?
+
+收入一路升，動力一路降。承認自己不喜歡這份工作花了一年半。他把自己分成兩個人，Default Path Paul 繼續找下一份工作，Pathless Path Paul 跟著線索走。照他看別人的經驗，要離開預設之路的人常會先做最後一搏，證據都在了還加碼。最大的障礙是想像不出另一種人生。
+
+### 掙脫
+
+Burnout 這個詞 1970 年代才由心理學家 Herbert Freudenberger 造出來。書引的研究說它最常發生在最投入、最想把事做好、同時想付出又想取悅人的那群人身上，而且是機構的價值跟個人的價值衝突時發生。
+
+離開的第一反應是犬儒跟對抗。沒有計畫也沒有地方去，情緒只能整個面對。客戶端的工作全是小危機，每一個都用同樣的恐慌對待，不管重不重要。
+
+Many self-employed people are surprised to find that once they no longer have to work for anyone else, they still have a manager in their head.
+
+> 很多自僱的人不用再替別人工作之後，才意外發現腦子裡還住著一個主管。
+
+希臘文的「工作」字面是「不在閒暇」。Aristotle 說我們不閒暇是為了能閒暇；今天反過來，工作是為了賺到閒暇。Andrew Taggart 叫現在這種狀態 total work，人先把自己定義成 worker。
+
+這章最後留三個問題。你是 worker 嗎？不是的話你是誰？怎樣的生活對你算夠？
+
+### 萬事起頭難
+
+> My story is not one of courage, but of pragmatic and safe experiments, experiences, and questioning over several years.
+
+John Zeratsky 辭職去中美洲航海十八個月。之前先過夜，再長週末，一週，兩週，兩個月，整個過程好幾年。每一步都在把風險降低一點。
+
+For most people, life is not based on all-or-nothing leaps of faith.
+
+> 對大部分的人來說，人生靠的不是孤注一擲的放手一搏。
+
+人留在痛苦裡，是因為有應對機制。他寫成兩條式子。
+
+```
+不確定的不適 < 確定的不適 + 應對機制        → 人不動
+不確定的不適 + wonder > 確定的不適          → 人動了
+```
+
+wonder 是對世界、它的美跟可能性保持打開。它把「最壞會怎樣」換成「最好會怎樣」。
+
+他跟幾百個人談過，聽到的恐懼只有五類，成功、錢、健康、歸屬、快樂。Tim Ferriss 的 fear-setting 六步，前四步是定義改變、列最壞結果、列補救、列回到今天的步驟。他認為最有力的是最後兩問，部分成功能得到什麼，以及不動的話三個月、十二個月、幾年後會失去什麼。有些恐懼像重力，解不掉，接受就好。
+
+Agnes Callard 的 aspiration，慢慢試穿你希望有一天會有的價值觀。她說 ambition 會吃掉一個人大部分的力氣，aspiration 不會。
+
+## 第二部　無路之路
+
+### 無路之路的智慧
+
+離開的人大致走四個階段。注意到自己在受苦，好奇心回來，想繼續這段非工作的旅程，開始寫。
+
+放假是離開工作幾天再回去；mini-retirement 是一到三個月不工作，拿來重新想人生要怎麼過。他自己的做法是把時間切成一到三個月一段，每一段只試一兩件事。另外每七週休一週，這是跟 Sean McCabe 學的。
+
+> On the pathless path, retirement is neither a destination nor a financial calculation.
+
+他問自己，以前那條路是不是已經把退休後要用的自發跟精力耗掉了。如果退休不是選項，決定會怎麼變？能不能現在就試一下退休後想做的事？
+
+錢這段叫 Reimagine Money。Thomas J. Bevan 的詞 misery tax，不快樂的工作讓你花錢應付它。對他是酒、貴的食物、度假。他後來相信這些開銷就是他需要那份薪水的原因。Vicki Robin 的講法，錢是生命能量換來的東西。先存夠錢再活成自己要的樣子，不是可靠的公式，走錯路的每一年都在推遲走對路的那一年。錢能買治療、休息、retreat，買不到「事情會沒事」的那種信任。
+
+### 重新定義成功
+
+Ben-Shahar 的 arrival fallacy，以為到了某個里程碑就會一直快樂。到了之後沒有，人會把目標調高，空虛留在原地。
+
+> If we don't define "enough," we default to more, which makes it impossible to understand when to say no.
+
+enough 的用處是讓你能對明顯的賺錢機會說不。
+
+> Behind our money fears are existential fears, like the fear of death or the fear of not being loved, respected, and admired.
+
+這章最後是 Derek Sivers 的四問。有幫到人嗎？他們開心嗎？你開心嗎？有賺錢嗎？這樣還不夠嗎？
+
+### 人生真正的「工作」
+
+On the pathless path, the goal is not to find a job, make money, build a business, or achieve any other metric. It's to actively and consciously search for the work that you want to keep doing.
+
+> 走在無路之路上，目標不是找份工作、賺錢、創業或達成其他指標，而是主動、有意識地去找你想一直做下去的工作。
+
+人不怕辛苦，怕的是不被需要。預設之路上工作會給你認可，自己走就沒了，所以要知道自己服務誰。他列自己要留的事，mentor 年輕人、寫、教、分享想法、把人連起來、有意義的對話。
+
+Robert Kegan 說人正從 fit in 走向 self-authoring，靠自己的敘事解釋為什麼這樣活，不靠外面的提示。這條路孤獨，但至少要一個能深談的朋友。
+
+實驗到進入 virtuous cycle 為止，好玩的工作自然帶來好的機會跟人。最大的失敗模式是犬儒。他看過的離開者裡不少是因為犬儒、想逃才走的，但逃只是第一步，留得住要有希望。
+
+### 長遠佈局的人生遊戲
+
+規劃從最壞的情況倒推。寫下你不想變成的那個人，列出會把你變成他的行動，看現在生活裡已經有哪幾項。
+
+他早期的風險是 freelancing 加單一收入，於是像城市有多種產業那樣分散。但他認為更大的風險是會消耗樂觀跟精力的活動，還有沒錢。他要保住的是繼續探索的時間，光有能付帳單的工作不夠。
+
+James Carse 的 infinite game。有限遊戲玩來贏，無限遊戲玩來能一直玩。他曾考慮把課程 scale 賺更多錢，想到賺到錢也是拿來寫，那現在就能寫，於是寫了這本書。每次有機會長大超過一人公司，他都停下來想一次。
+
+Erich Fromm 講過，從壓迫裡解放出來、卻建立不起正向自由的人，會覺得孤立跟焦慮。David Foster Wallace 那段畢業演講，教育的價值是不要 uniquely, completely, imperially alone 地過完成年人生。照大家的做法做是自然的，別的做法要刻意。
+
+文化是一組推動決定的假設。他把自己的列出來：人能做的比自己相信的多；創造帶來樂觀、意義跟連結；跟世界互動不需要許可；每個人都有創造力；閒暇跟主動的沉思很重要；賺錢的方法很多；找到有意義的工作就是人生真正的工作。J. S. Mill 叫這種事 experiments in living。
+
+章末十步。
+
+1. 質疑預設。他以前以為全職工作是唯一的結構。
+2. 認識真正的自己，照你看重的東西去蓋生活。
+3. 弄清楚自己能給什麼，先寫訊息給親近的人。
+4. 暫停並斷線。一般的假不夠。
+5. 去交一個走有趣路的朋友。
+6. 去做一個東西。
+7. 慷慨給。慷慨是技能，幫你定義 enough。
+8. 對結構、工作方式、休息、地點、金錢信念做實驗。
+9. 承諾。目標不是逃離工作，是能做自己選的工作。
+10. 耐心。他花了幾年才辭職，又花幾年才找到工作、人跟世界觀的組合。
+
+## 給台灣讀者（OKAPI 訪談）
+
+繁中版多收的〈給台灣讀者的話〉沒有讀到，這一節依據的是 [OKAPI 的中文訪談](https://okapi.books.com.tw/article/18870)。
+
+台灣年輕人對工作的態度跟美國像，從小被教要好好唸書才有好工作，心裡有一套劇本。現在的現實跟劇本對不上，台北買房要十到十五年。他在書裡提過一個年輕人，說要先買第一間房才願意想人生的下一步。他問她有沒有想過不買，她說從沒想過。
+
+美國人不敢辭職常是怕沒醫療保險。台灣有健保，離職的風險低很多，台灣人留在原路的壓力多半來自家庭跟社會期待。他給台灣讀者的建議是不要一次大轉彎，工作幾年後安排三個月的休息期，反思、試新東西。
+
+他不信「改變心態」。真正的改變從具體行動開始。辭職前他當志工、幫朋友看履歷、開免費履歷課、辦聚餐、在 LinkedIn 發第一篇文。發文那天他怕老闆來炒他，結果幾乎沒人說什麼，幾週後一個同事約吃飯。
+
+## 書評
+
+以下都是讀英文原書的書評。
+
+[Venky Ramachandran 2022 年 2 月在 Substack《Dharma and Dharmasankata》的書評](https://dharma.substack.com/p/book-review-paul-millerds-pathless)整篇是正面的，他說這本書很難一口氣讀完，因為讀到一半就會停下來想自己的選擇。
+
+It's a profound, radioactive book that will make you re-examine the choices you have made
+
+> 這是一本深刻、後勁很強的書，會讓你重新檢視自己做過的選擇。
+
+[Charlie Becker 2022 年 5 月在 Substack《Castles in the Sky》系列的書評](https://charliebecker.substack.com/p/reflections-on-the-pathless-path)推薦這本書，說它其實不是一本講職涯的書。他的批評是書繞得很遠，讀過一半還說不清它在講什麼。
+
+It's hard to get exactly at what this book is about, even well over halfway through it.
+
+> 讀過一半好一段了，還是很難說清楚這本書到底在講什麼。
+
+[Chris James 2022 年 11 月在 Substack《All Outcomes Are Acceptable》的書評](https://acceptable.substack.com/p/thoughts-on-the-pathless-imagining)大致正面，但嫌有些段落太溫吞，想看到更多作者自己在國外頭幾年、低潮跟孤單的細節。書裡說人們已經不住在小而熟悉的社群裡，他要的是數據。
+
+I want to see empirical evidence to support the claim.
+
+> 我想看到支持這個說法的實證資料。
+16:T54b8,LS0tCnRpdGxlOiAi54Sh6Lev5LmL6LevIFRoZSBQYXRobGVzcyBQYXRoIgpkYXRlOiAyMDI2LTExLTAzVDExOjQ0OjUwCnRhZ3M6IFtib29rLCB3b3JrLCBjYXJlZXJdCmRlc2NyaXB0aW9uOiAiUGF1bCBNaWxsZXJk44CK54Sh6Lev5LmL6Lev44CL6YCQ56ug5pGY6KaB44CC5bel5L2c5oCO6bq86K6K5oiQ5Lq655Sf55qE5Lit5b+D77yM5Lul5Y+K5LiA5YCL5Lq65oCO6bq85b6e6YCZ5aWX5YqH5pys6KOh6LWw5Ye65L6G44CCIgotLS0KCuWOn+abuCAqVGhlIFBhdGhsZXNzIFBhdGg6IEltYWdpbmluZyBhIE5ldyBTdG9yeSBmb3IgV29yayBhbmQgTGlmZSrvvIxQYXVsIE1pbGxlcmQgMjAyMiDlubToh6rosrvlh7rniYjjgILnuYHkuK3niYjjgIrnhKHot6/kuYvot6/jgIvnlLHmsojogb/lvrfnv7vora/vvIzkuIDotbfkvoblh7rniYjvvIwyMDI1IOW5tCA3IOaciO+8jDI1NiDpoIHvvIzlpJrmlLbkuIDnr4fjgIjntablj7DngaPoroDogIXnmoToqbHjgInjgILlhajmm7jlhanpg6jljYHnq6DvvIznrKzkuIDpg6jjgIzpoJDoqK3kuYvot6/jgI3orJvku5bmgI7purzpgLLljrvvvIznrKzkuozpg6jjgIznhKHot6/kuYvot6/jgI3orJvlh7rkvobkuYvlvozmgI7purzmtLvjgIIKCumAmeS7veethuiomOaykuacieiugOWFqOabuOOAguiugOmBjueahOaYr+S9nOiAheWcqCBbU3BlYWtlciBEZWNrIOWFrOmWi+eahOW6j+eroOWFqOaWh10oaHR0cHM6Ly9zcGVha2VyZGVjay5jb20vcG1pbGxlcmQvdGhlLXBhdGhsZXNzLXBhdGgtaW50cm8p44CBR29vZHJlYWRzIOS4iuiugOiAheeahCBLaW5kbGUgaGlnaGxpZ2h0c++8iOS+i+WmgiBbVGhvbWFzIEJlbGFuZ2VyXShodHRwczovL3d3dy5nb29kcmVhZHMuY29tL25vdGVzLzYwMTUxMTg1LXRoZS1wYXRobGVzcy1wYXRoLzIyOTc2NjUwLXRob21hcy1iZWxhbmdlcinjgIFbVmFydW5dKGh0dHBzOi8vd3d3Lmdvb2RyZWFkcy5jb20vbm90ZXMvNjAxNTExODUtdGhlLXBhdGhsZXNzLXBhdGgvMjY4MDk0MC12YXJ1binjgIFbQ2hyaXN0b3BoZXIgUm9uZV0oaHR0cHM6Ly93d3cuZ29vZHJlYWRzLmNvbS9ub3Rlcy82MDE1MTE4NS10aGUtcGF0aGxlc3MtcGF0aC8xNTI4ODYxNzYtY2hyaXN0b3BoZXItcm9uZSnvvInjgIHkvZzogIXntrLnq5nnmoQgW0Fib3V0IOmggV0oaHR0cHM6Ly9wYXRobGVzc3BhdGguY29tL2Fib3V0Ke+8jOi3nyBbT0tBUEkgMjAyNSDlubQgNyDmnIjnmoTkuK3mlofkvZzogIXoqKroq4ddKGh0dHBzOi8vb2thcGkuYm9va3MuY29tLnR3L2FydGljbGUvMTg4NzAp44CC56ug5ZCN5piv5Lit6K2v5pys55qE77yM5ZCE56ug5YWn5a655bCN5Yiw5ZOq5LiA56ug5rKS5pyJ5ou/5Y6f5pu45qC45bCN44CC6Iux5paH5byV5paH6YO95Ye66Ieq5bqP56ug5oiWIGhpZ2hsaWdodHPvvIzlvJXmlofkuIvpnaLnmoTkuK3mlofmmK/lsI3nhafoi7HmlofnmoTnv7vora/vvIzot5/kuK3ora/mnKznmoTlrZflj6XmnKrlv4Xnm7jlkIzjgIIKCuS9nOiAheeahOiDjOaZr+S4gOauteism+WujOOAglVDb25uIOW3pealreW3peeoi++8jE1JVCBNQkHjgILnrZbnlaXpoafllY/lgZrkuobljYHlubTlt6blj7PvvIzlkKsgTWNLaW5zZXkg6LefIEJDR++8jOW+jOS+huWcqOe0kOe0hOS4gOWutiBleGVjdXRpdmUgc2VhcmNoIOWFrOWPuOWBmiBDRU8g5o6l54+t6KmV5Lyw44CCMjAxNyDlubTmspLmnInkuIvkuIDku73mlLblhaXlsLHovq3ogbfvvIwyMDE4IOW5tOWIneaQrOWIsOWPsOeBo++8jOS4gOWAi+aciOW+jOiqjeitmOWkquWkqiBBbmdpZeOAgkFib3V0IOmggeePvuWcqOWvq+eahOaYr+S7lui3n+WkquWkquOAgeWls+WFkuWcqOS6nua0suWQhOWcsOenu+WLleiRl+S9j+OAggoKIyMg56ys5LiA6YOo44CA6aCQ6Kit5LmL6LevCgojIyMg5bqP56ugCgrpoJDoqK3kuYvot6/mmK/pgJnmqKPnmoTpoIbluo/vvJrlpb3lpb3llLjmm7jjgIHmi7/lpb3miJDnuL7jgIHpgLLlpb3lhazlj7jvvIznhLblvozkuIDnm7TlvoDkuIrjgILpgJnmop3ot6/oqqrotbDlrozmnIPlv6vmqILjgILku5botbDkuobljYHlubTvvIzmspLmnInjgIIKCueEoei3r+S5i+i3r+mAmeWAi+ipnuS+huiHquipqeS6uiBEYXZpZCBXaHl0ZSDnmoTjgIpUaGUgVGhyZWUgTWFycmlhZ2Vz44CL44CCV2h5dGUg6Kqq5a6D5piv5YCL5oKW6KuW77yM5L2g55yL5LiN5Yiw5a6D77yM5Lmf6KqN5LiN5Ye65a6D77yM5LiA6ZaL5aeL5pys5L6G5bCx5LiN6Kmy5a6M5YWo5oeC44CCCgpUaGUgcGF0aGxlc3MgcGF0aCBpcyBhbiBhbHRlcm5hdGl2ZSB0byB0aGUgZGVmYXVsdCBwYXRoLiBJdCBpcyBhbiBlbWJyYWNlIG9mIHVuY2VydGFpbnR5IGFuZCBkaXNjb21mb3J0LiBJdCdzIGEgY2FsbCB0byBhZHZlbnR1cmUgaW4gYSB3b3JsZCB0aGF0IHRlbGxzIHVzIHRvIGNvbmZvcm0uCgo+IOeEoei3r+S5i+i3r+aYr+mgkOioreS5i+i3r+S7peWklueahOWPpuS4gOeorumBuOaTh++8jOS7o+ihqOaOpeWPl+S4jeeiuuWumui3n+S4jeWuie+8jOWcqOmAmeWAi+imgeS6uumghuW+nueahOS4lueVjOijoe+8jOaYr+WwjeWGkumaqueahOWPrOWWmuOAggoK5LuW5Zyo57SQ57SE55qE6aGn5ZWP5YWs5Y+45bm06Jaq5bCH6L+RIDIwIOiQrOe+jumHke+8jOabv+efpeWQjSBDRU8g5YGa5bCI5qGI77yM5pep5LiK6LW35LiN5L6G77yM5LiN55+l6YGT5ZCM5LqL5piv5LiN5piv5Lmf6YCZ5qij44CC5Y2B5bm05o+b5LqG5LqU5a625YWs5Y+477yM5Lit6ZaT5ZS45YWp5bm056CU56m25omA77yM5q+P5LiA5qyh6YO95Lul54K65LiL5LiA5Lu95piv5pyA5b6M5LiA5Lu944CC5YGa6auY6ZqO5Li7566h6KmV5Lyw55qE5pmC5YCZ5LuW55yL5Yiw5LiA5Lu25LqL77yM5LiA5YCL5Lq65Zyo5YWs5Y+45b6F6LaK5LmF77yM6K6K5oiQ5YWs5Y+46KaB55qE5qij5a2Q55qE5qmf546H6LaK6auY44CC6YCZ5Y+l6K6T5LuW5oOz6LWw44CCCgrovq3ogbfnmoTmmYLlgJnku5blsI3kuIvkuIDmraXmspLmnInkv6Hlv4PjgILpgIDkuoYgMjQsMDAwIOe+jumHkeeahOewvee0hOmHke+8jOaUvuajhOWGjeWBmuS5neWAi+aciOWwseiDveaLv+eahCAzMCwwMDAg576O6YeR542O6YeR44CC6KiI55Wr5piv5o6lIGZyZWVsYW5jZe+8jOmCo+WAi+ioiOeVq+W+iOW/q+S5n+WHuuS6huWVj+mhjOOAggoKPiBJIHdhcyBpbiB0aGUgd3Jvbmcgcm9vbXMgYXNraW5nIHRoZSB3cm9uZyBxdWVzdGlvbnMgYWJvdXQgaG93IHRvIGxpdmUuCgojIyMg5Lq655Sf5Yud5Yip57WECgrpq5jkuK3ovJTlsI7ogIHluKvli7jku5bliKXllLjlt6XnqIvvvIznkIbnlLHmmK/lpKrpm6PjgILku5boqJjliLDnj77lnKjjgIIKCuWkp+WtuOS7luWPquaMkeaLv+W+l+WIsCBBIOeahOiqsu+8jOmBv+mWi+mbo+eahOiqsui3n+Wvpue/ku+8jOWboOeCuuebruaomeaYr+aToOmAsuiPgeiLseWciOOAguabuOijoeW8lSBQYXVsIEdyYWhhbSDorJvogbLmnJvvvIzogbLmnJvmmK/jgIxhIHBvd2VyZnVsIG1hZ25ldCB0aGF0IHdhcnBzIGV2ZW4geW91ciBiZWxpZWZzIGFib3V0IHdoYXQgeW91IGVuam9544CN77yM5pyD5omt5puy5L2g5bCN6Ieq5bex5Zac5aW955qE5Yik5pa344CC5o6l6JGX5pivIE1pbGxlcmQg6Ieq5bex55qE6Kmx44CCCgpUaGlzIGlzIHRoZSB0cmFwIG9mIHByZXN0aWdpb3VzIGNhcmVlciBwYXRocy4gSW5zdGVhZCBvZiB0aGlua2luZyBhYm91dCB3aGF0IHlvdSB3YW50IHRvIGRvIHdpdGggeW91ciBsaWZlLCB5b3UgZGVmYXVsdCB0byB0aGUgb3B0aW9ucyBtb3N0IGFkbWlyZWQgYnkgeW91ciBwZWVycy4KCj4g6YCZ5bCx5piv5pyJ6IGy5pyb55qE6IG35rav6Lev5b6R6Kit5LiL55qE5ZyI5aWX77yM5L2g5LiN5pyD5Y675oOz5Lq655Sf6KaB5YGa5LuA6bq877yM6ICM5piv55u05o6l6YG45ZCM5YSV5pyA6K6a6LOe55qE6YG46aCF44CCCgrpgbjpoIXlpKrlpJrnmoTmmYLlgJnvvIzkurrmnIPlhYjmipPkuIDlgIvnorrlrprnmoTvvIznnIHmjonmg7PmuIXmpZrnmoTlip/lpKvjgILmr4/kuIDmrKHljYfpgbfpg73mmK/kuIDmrKHkuI3nlKjpnaLlsI3llY/poYznmoTnkIbnlLHjgILku5boqqroh6rlt7HpgqPmmYLlt7LntpPkuI3lpKrmioroh6rlt7HnlbbmiJDjgIzmiJDlip/nmoTkurrjgI3vvIzkurrpgoTnlZnlnKjpgqPlgIvkuJbnlYzoo6HjgIIKCiMjIyDlt6XkvZzjgIHlt6XkvZzjgIHlt6XkvZwKCumAmeeroOaYr+W3peS9nOWPsuOAguimgeaDs+WDj+aWsOeahOW3peS9nOingO+8jOW+l+WFiOefpemBk+ePvuWcqOmAmeWll+aYr+aAjum6vOS+hueahOOAggoK5Lq66aGe5aSn6YOo5YiG5q235Y+y6KOh77yM5YGa5Yiw5aSg55So5bCx5YGc5omN5piv5bi45oWL44CCV2ViZXIg5Y+r6YCZ56iu5oWL5bqmIHRyYWRpdGlvbmFsaXN044CCQXJpc3RvdGxlIOaKiuizuumMoueahOS6uueUn+iqquaIkOmBleWPjeiHqueEtu+8jOayieaAneaJjeaYr+acgOmrmOeahOOAggoK5Y2B5YWt5LiW57SA5a6X5pWZ5pS56Z2p77yMTHV0aGVyIOi3nyBDYWx2aW4g5pS75pOK5L+u6YGT6Zmi55qE6ZaS5pWj77yM5oqK5qau6ICA56We5pS55a+r5oiQ5Zyo5LiW5L+X5aSp6IG36KOh5Yqq5Yqb5bel5L2c77yM5pa85piv5Yqq5Yqb6K6K5oiQ5LqG6Lef56We55qE6Zec5L+C55qE6K2J5piO44CC5pu46KOh5o6l6JGX5byV55qE5pivIEVyaWNoIEZyb21tIOWcqCAxOTQwIOW5tOS7o+eahOipse+8jOWMl+atkOWci+WutuW+nuWNgeWFreS4lue0gOi1t++8jOS6uumVt+WHuuS6huS4gOeoruS7peWJjeeahOiHqueUseS6uuaykuacieeahCBvYnNlc3Npb25hbCBjcmF2aW5nIHRvIHdvcmvjgIIKClN0ZWluYmVjayAxOTY2IOW5tOWvq+e+juWci+S6uuacn+W+heWwj+WtqemBjuW+l+avlOeItuavjeWlve+8jOmAmeiuiuaIkOWci+WutueahOWkouOAgllhbGUg55qEIEFteSBXcnplc25pZXdza2kg56CU56m25Lq65bCN5bel5L2c55qE5LiJ56iu5oWL5bqm77yMam9i44CBY2FyZWVy44CBY2FsbGluZ++8jOaKiuW3peS9nOeVtiBjYWxsaW5nIOeahOS6uueCuuS6huWFheWvpuiAjOWBmu+8jOS4jeeCuuiWquawtOaIluWNh+mBt+OAgumAmeWll+acn+W+heWghuWIsCAyMDEwIOW5tOS7o++8jOiuiuaIkOavj+WAi+Wkp+WtuOeVoualreeUn+mDveipsuaJvuWIsCBjYWxsaW5n44CCCgrpgJnnq6DmnIDlvozlvJUgU2V0aCBHb2Rpbu+8jOWPl+mBjuaVmeiCsuOAgeWKquWKm+W3peS9nOeahOWkmuaVuOS6uumChOWcqOeFp+WBmuiiq+S6pOS7o+eahOS6i++8jOS9huW3sue2k+aLv+S4jeWIsOS7luWAkeaHieW+l+eahOOAggoKIyMjIOimuumGkgoKPiBJIGhhZCBubyBtYXN0ZXIgcGxhbiB0byBxdWl0IG15IGpvYi4KCumboumWi+aYr+aykuacieioiOeVq+eahOaFouaFoumGkuS+huOAguS7luWAnyBLaGUgSHkg55qE6Kqq5rOV77yMSHkg5Zyo6YeR6J6N5qWt5Y2B5LqU5bm077yM6YKj56iu5oSf6Ka65YOP6Z6L6KOh5pyJ6aGG5bCP55+z6aCt77yM5Yqg6Jaq5Y2H6YG36IO95rib6LyV5LiN6YGp77yM5ou/5LiN5o6J44CCSHkg6Kqq6Ieq5bex5oiQ5LqG5Lq655Sf55qE44CM5raI5qW15Y+D6IiH6ICF44CN44CCCgrnlJ/nl4Xlpb3kuobkuYvlvozku5blnZDkuI3kvY/jgILlm57liLDlhazlj7jvvIzkurrlnKjmnIPorbDlrqToo6HvvIzlg4/lpJbkvobnmoTkurrpoZ7lrbjlrrbop4Dlr5/lkIzkuovvvIzllY/ku5blgJHlv6vkuI3lv6vmqILjgIHmg7PkuI3mg7PpgJnmqKPoirHmmYLplpPjgILkuIDml6bplovlp4vllY/vvIzlsLHlvojpm6Plho3mtLvlnKjnn5vnm77oo6HjgIIKCuS7lueahOino+azleaYr+mWi+Wni+WcqOW3peS9nOS4iuihqOePvuS4jeS9s+OAguS4jeioremsp+mQmOOAgeWPlua2iOaXqeS4iueahOacg+itsOOAgemAseS6lOmBoOi3neOAgeWcqOi+puWFrOWupOWNiOedoeOAgeWkmumZquelluavjeOAgjIwMTMg5bm06LW35LuW55qE5omL5qmf5q+P5aSpIDg6MzAg6Lez5Ye65Zub5YCL5YSq5YWI6aCG5bqP77yM5YGl5bq344CB6Zec5L+C44CB546p6IiH5Ym15L2c44CB5LqL5qWt44CC6aCt6IWm5oOz5oqK5LqL5qWt5o6S56ys5LqM77yM5b+D5oqK5a6D5o6S5pyA5b6M44CCCgo+IEhvdyBkbyB5b3UgZGVzaWduIGEgbGlmZSB0aGF0IGRvZXNuJ3QgcHV0IHdvcmsgZmlyc3Q/CgrmlLblhaXkuIDot6/ljYfvvIzli5XlipvkuIDot6/pmY3jgILmib/oqo3oh6rlt7HkuI3llpzmraHpgJnku73lt6XkvZzoirHkuobkuIDlubTljYrjgILku5bmioroh6rlt7HliIbmiJDlhanlgIvkurrvvIxEZWZhdWx0IFBhdGggUGF1bCDnubznuozmib7kuIvkuIDku73lt6XkvZzvvIxQYXRobGVzcyBQYXRoIFBhdWwg6Lef6JGX57ea57Si6LWw44CC54Wn5LuW55yL5Yil5Lq655qE57aT6amX77yM6KaB6Zui6ZaL6aCQ6Kit5LmL6Lev55qE5Lq65bi45pyD5YWI5YGa5pyA5b6M5LiA5pCP77yM6K2J5pOa6YO95Zyo5LqG6YKE5Yqg56K844CC5pyA5aSn55qE6Zqc56SZ5piv5oOz5YOP5LiN5Ye65Y+m5LiA56iu5Lq655Sf44CCCgojIyMg5o6Z6ISrCgpCdXJub3V0IOmAmeWAi+ipniAxOTcwIOW5tOS7o+aJjeeUseW/g+eQhuWtuOWutiBIZXJiZXJ0IEZyZXVkZW5iZXJnZXIg6YCg5Ye65L6G44CC5pu45byV55qE56CU56m26Kqq5a6D5pyA5bi455m855Sf5Zyo5pyA5oqV5YWl44CB5pyA5oOz5oqK5LqL5YGa5aW944CB5ZCM5pmC5oOz5LuY5Ye65Y+I5oOz5Y+W5oKF5Lq655qE6YKj576k5Lq66Lqr5LiK77yM6ICM5LiU5piv5qmf5qeL55qE5YO55YC86Lef5YCL5Lq655qE5YO55YC86KGd56qB5pmC55m855Sf44CCCgrpm6LplovnmoTnrKzkuIDlj43mh4nmmK/niqzlhJLot5/lsI3mipfjgILmspLmnInoqIjnlavkuZ/mspLmnInlnLDmlrnljrvvvIzmg4Xnt5Llj6rog73mlbTlgIvpnaLlsI3jgILlrqLmiLbnq6/nmoTlt6XkvZzlhajmmK/lsI/ljbHmqZ/vvIzmr4/kuIDlgIvpg73nlKjlkIzmqKPnmoTmgZDmhYzlsI3lvoXvvIzkuI3nrqHph43kuI3ph43opoHjgIIKCk1hbnkgc2VsZi1lbXBsb3llZCBwZW9wbGUgYXJlIHN1cnByaXNlZCB0byBmaW5kIHRoYXQgb25jZSB0aGV5IG5vIGxvbmdlciBoYXZlIHRvIHdvcmsgZm9yIGFueW9uZSBlbHNlLCB0aGV5IHN0aWxsIGhhdmUgYSBtYW5hZ2VyIGluIHRoZWlyIGhlYWQuCgo+IOW+iOWkmuiHquWDseeahOS6uuS4jeeUqOWGjeabv+WIpeS6uuW3peS9nOS5i+W+jO+8jOaJjeaEj+WklueZvOePvuiFpuWtkOijoemChOS9j+iRl+S4gOWAi+S4u+euoeOAggoK5biM6IeY5paH55qE44CM5bel5L2c44CN5a2X6Z2i5piv44CM5LiN5Zyo6ZaS5pqH44CN44CCQXJpc3RvdGxlIOiqquaIkeWAkeS4jemWkuaah+aYr+eCuuS6huiDvemWkuaah++8m+S7iuWkqeWPjemBjuS+hu+8jOW3peS9nOaYr+eCuuS6huizuuWIsOmWkuaah+OAgkFuZHJldyBUYWdnYXJ0IOWPq+ePvuWcqOmAmeeorueLgOaFiyB0b3RhbCB3b3Jr77yM5Lq65YWI5oqK6Ieq5bex5a6a576p5oiQIHdvcmtlcuOAggoK6YCZ56ug5pyA5b6M55WZ5LiJ5YCL5ZWP6aGM44CC5L2g5pivIHdvcmtlciDll47vvJ/kuI3mmK/nmoToqbHkvaDmmK/oqrDvvJ/mgI7mqKPnmoTnlJ/mtLvlsI3kvaDnrpflpKDvvJ8KCiMjIyDokKzkuovotbfpoK3pm6MKCj4gTXkgc3RvcnkgaXMgbm90IG9uZSBvZiBjb3VyYWdlLCBidXQgb2YgcHJhZ21hdGljIGFuZCBzYWZlIGV4cGVyaW1lbnRzLCBleHBlcmllbmNlcywgYW5kIHF1ZXN0aW9uaW5nIG92ZXIgc2V2ZXJhbCB5ZWFycy4KCkpvaG4gWmVyYXRza3kg6L6t6IG35Y675Lit576O5rSy6Iiq5rW35Y2B5YWr5YCL5pyI44CC5LmL5YmN5YWI6YGO5aSc77yM5YaN6ZW36YCx5pyr77yM5LiA6YCx77yM5YWp6YCx77yM5YWp5YCL5pyI77yM5pW05YCL6YGO56iL5aW95bm+5bm044CC5q+P5LiA5q2l6YO95Zyo5oqK6aKo6Zqq6ZmN5L2O5LiA6bue44CCCgpGb3IgbW9zdCBwZW9wbGUsIGxpZmUgaXMgbm90IGJhc2VkIG9uIGFsbC1vci1ub3RoaW5nIGxlYXBzIG9mIGZhaXRoLgoKPiDlsI3lpKfpg6jliIbnmoTkurrkvoboqqrvvIzkurrnlJ/pnaDnmoTkuI3mmK/lraTms6jkuIDmk7LnmoTmlL7miYvkuIDmkI/jgIIKCuS6uueVmeWcqOeXm+iLpuijoe+8jOaYr+WboOeCuuacieaHieWwjeapn+WItuOAguS7luWvq+aIkOWFqeaineW8j+WtkOOAggoKYGBgCuS4jeeiuuWumueahOS4jemBqSA8IOeiuuWumueahOS4jemBqSArIOaHieWwjeapn+WItiAgICAgICAg4oaSIOS6uuS4jeWLlQrkuI3norrlrprnmoTkuI3pgakgKyB3b25kZXIgPiDnorrlrprnmoTkuI3pgakgICAgICAgICAg4oaSIOS6uuWLleS6hgpgYGAKCndvbmRlciDmmK/lsI3kuJbnlYzjgIHlroPnmoTnvo7ot5/lj6/og73mgKfkv53mjIHmiZPplovjgILlroPmiorjgIzmnIDlo57mnIPmgI7mqKPjgI3mj5vmiJDjgIzmnIDlpb3mnIPmgI7mqKPjgI3jgIIKCuS7lui3n+W5vueZvuWAi+S6uuirh+mBju+8jOiBveWIsOeahOaBkOaHvOWPquacieS6lOmhnu+8jOaIkOWKn+OAgemMouOAgeWBpeW6t+OAgeatuOWxrOOAgeW/q+aoguOAglRpbSBGZXJyaXNzIOeahCBmZWFyLXNldHRpbmcg5YWt5q2l77yM5YmN5Zub5q2l5piv5a6a576p5pS56K6K44CB5YiX5pyA5aOe57WQ5p6c44CB5YiX6KOc5pWR44CB5YiX5Zue5Yiw5LuK5aSp55qE5q2l6amf44CC5LuW6KqN54K65pyA5pyJ5Yqb55qE5piv5pyA5b6M5YWp5ZWP77yM6YOo5YiG5oiQ5Yqf6IO95b6X5Yiw5LuA6bq877yM5Lul5Y+K5LiN5YuV55qE6Kmx5LiJ5YCL5pyI44CB5Y2B5LqM5YCL5pyI44CB5bm+5bm05b6M5pyD5aSx5Y675LuA6bq844CC5pyJ5Lqb5oGQ5oe85YOP6YeN5Yqb77yM6Kej5LiN5o6J77yM5o6l5Y+X5bCx5aW944CCCgpBZ25lcyBDYWxsYXJkIOeahCBhc3BpcmF0aW9u77yM5oWi5oWi6Kmm56m/5L2g5biM5pyb5pyJ5LiA5aSp5pyD5pyJ55qE5YO55YC86KeA44CC5aW56KqqIGFtYml0aW9uIOacg+WQg+aOieS4gOWAi+S6uuWkp+mDqOWIhueahOWKm+awo++8jGFzcGlyYXRpb24g5LiN5pyD44CCCgojIyDnrKzkuozpg6jjgIDnhKHot6/kuYvot68KCiMjIyDnhKHot6/kuYvot6/nmoTmmbrmhacKCumboumWi+eahOS6uuWkp+iHtOi1sOWbm+WAi+majuauteOAguazqOaEj+WIsOiHquW3seWcqOWPl+iLpu+8jOWlveWlh+W/g+WbnuS+hu+8jOaDs+e5vOe6jOmAmeautemdnuW3peS9nOeahOaXheeoi++8jOmWi+Wni+Wvq+OAggoK5pS+5YGH5piv6Zui6ZaL5bel5L2c5bm+5aSp5YaN5Zue5Y6777ybbWluaS1yZXRpcmVtZW50IOaYr+S4gOWIsOS4ieWAi+aciOS4jeW3peS9nO+8jOaLv+S+humHjeaWsOaDs+S6uueUn+imgeaAjum6vOmBjuOAguS7luiHquW3seeahOWBmuazleaYr+aKiuaZgumWk+WIh+aIkOS4gOWIsOS4ieWAi+aciOS4gOaute+8jOavj+S4gOauteWPquippuS4gOWFqeS7tuS6i+OAguWPpuWkluavj+S4g+mAseS8keS4gOmAse+8jOmAmeaYr+i3nyBTZWFuIE1jQ2FiZSDlrbjnmoTjgIIKCj4gT24gdGhlIHBhdGhsZXNzIHBhdGgsIHJldGlyZW1lbnQgaXMgbmVpdGhlciBhIGRlc3RpbmF0aW9uIG5vciBhIGZpbmFuY2lhbCBjYWxjdWxhdGlvbi4KCuS7luWVj+iHquW3se+8jOS7peWJjemCo+ainei3r+aYr+S4jeaYr+W3sue2k+aKiumAgOS8keW+jOimgeeUqOeahOiHqueZvOi3n+eyvuWKm+iAl+aOieS6huOAguWmguaenOmAgOS8keS4jeaYr+mBuOmghe+8jOaxuuWumuacg+aAjum6vOiuiu+8n+iDveS4jeiDveePvuWcqOWwseippuS4gOS4i+mAgOS8keW+jOaDs+WBmueahOS6i++8nwoK6Yyi6YCZ5q615Y+rIFJlaW1hZ2luZSBNb25leeOAglRob21hcyBKLiBCZXZhbiDnmoToqZ4gbWlzZXJ5IHRheO+8jOS4jeW/q+aogueahOW3peS9nOiuk+S9oOiKsemMouaHieS7mOWug+OAguWwjeS7luaYr+mFkuOAgeiytOeahOmjn+eJqeOAgeW6puWBh+OAguS7luW+jOS+huebuOS/oemAmeS6m+mWi+mKt+WwseaYr+S7lumcgOimgemCo+S7veiWquawtOeahOWOn+WboOOAglZpY2tpIFJvYmluIOeahOism+azle+8jOmMouaYr+eUn+WRveiDvemHj+aPm+S+hueahOadseilv+OAguWFiOWtmOWkoOmMouWGjea0u+aIkOiHquW3seimgeeahOaoo+WtkO+8jOS4jeaYr+WPr+mdoOeahOWFrOW8j++8jOi1sOmMr+i3r+eahOavj+S4gOW5tOmDveWcqOaOqOmBsui1sOWwjei3r+eahOmCo+S4gOW5tOOAgumMouiDveiyt+ayu+eZguOAgeS8keaBr+OAgXJldHJlYXTvvIzosrfkuI3liLDjgIzkuovmg4XmnIPmspLkuovjgI3nmoTpgqPnqK7kv6Hku7vjgIIKCiMjIyDph43mlrDlrprnvqnmiJDlip8KCkJlbi1TaGFoYXIg55qEIGFycml2YWwgZmFsbGFjee+8jOS7peeCuuWIsOS6huafkOWAi+mHjOeoi+eikeWwseacg+S4gOebtOW/q+aoguOAguWIsOS6huS5i+W+jOaykuacie+8jOS6uuacg+aKiuebruaomeiqv+mrmO+8jOepuuiZm+eVmeWcqOWOn+WcsOOAggoKPiBJZiB3ZSBkb24ndCBkZWZpbmUgImVub3VnaCwiIHdlIGRlZmF1bHQgdG8gbW9yZSwgd2hpY2ggbWFrZXMgaXQgaW1wb3NzaWJsZSB0byB1bmRlcnN0YW5kIHdoZW4gdG8gc2F5IG5vLgoKZW5vdWdoIOeahOeUqOiZleaYr+iuk+S9oOiDveWwjeaYjumhr+eahOizuumMouapn+acg+iqquS4jeOAggoKPiBCZWhpbmQgb3VyIG1vbmV5IGZlYXJzIGFyZSBleGlzdGVudGlhbCBmZWFycywgbGlrZSB0aGUgZmVhciBvZiBkZWF0aCBvciB0aGUgZmVhciBvZiBub3QgYmVpbmcgbG92ZWQsIHJlc3BlY3RlZCwgYW5kIGFkbWlyZWQuCgrpgJnnq6DmnIDlvozmmK8gRGVyZWsgU2l2ZXJzIOeahOWbm+WVj+OAguacieW5q+WIsOS6uuWXju+8n+S7luWAkemWi+W/g+WXju+8n+S9oOmWi+W/g+WXju+8n+acieizuumMouWXju+8n+mAmeaoo+mChOS4jeWkoOWXju+8nwoKIyMjIOS6uueUn+ecn+ato+eahOOAjOW3peS9nOOAjQoKT24gdGhlIHBhdGhsZXNzIHBhdGgsIHRoZSBnb2FsIGlzIG5vdCB0byBmaW5kIGEgam9iLCBtYWtlIG1vbmV5LCBidWlsZCBhIGJ1c2luZXNzLCBvciBhY2hpZXZlIGFueSBvdGhlciBtZXRyaWMuIEl0J3MgdG8gYWN0aXZlbHkgYW5kIGNvbnNjaW91c2x5IHNlYXJjaCBmb3IgdGhlIHdvcmsgdGhhdCB5b3Ugd2FudCB0byBrZWVwIGRvaW5nLgoKPiDotbDlnKjnhKHot6/kuYvot6/kuIrvvIznm67mqJnkuI3mmK/mib7ku73lt6XkvZzjgIHos7rpjKLjgIHlibXmpa3miJbpgZTmiJDlhbbku5bmjIfmqJnvvIzogIzmmK/kuLvli5XjgIHmnInmhI/orZjlnLDljrvmib7kvaDmg7PkuIDnm7TlgZrkuIvljrvnmoTlt6XkvZzjgIIKCuS6uuS4jeaAlei+m+iLpu+8jOaAleeahOaYr+S4jeiiq+mcgOimgeOAgumgkOioreS5i+i3r+S4iuW3peS9nOacg+e1puS9oOiqjeWPr++8jOiHquW3sei1sOWwseaykuS6hu+8jOaJgOS7peimgeefpemBk+iHquW3seacjeWLmeiqsOOAguS7luWIl+iHquW3seimgeeVmeeahOS6i++8jG1lbnRvciDlubTovJXkurrjgIHlr6vjgIHmlZnjgIHliIbkuqvmg7Pms5XjgIHmiorkurrpgKPotbfkvobjgIHmnInmhI/nvqnnmoTlsI3oqbHjgIIKClJvYmVydCBLZWdhbiDoqqrkurrmraPlvp4gZml0IGluIOi1sOWQkSBzZWxmLWF1dGhvcmluZ++8jOmdoOiHquW3seeahOaVmOS6i+ino+mHi+eCuuS7gOm6vOmAmeaoo+a0u++8jOS4jemdoOWklumdoueahOaPkOekuuOAgumAmeainei3r+WtpOeNqO+8jOS9huiHs+WwkeimgeS4gOWAi+iDvea3seirh+eahOaci+WPi+OAggoK5a+m6amX5Yiw6YCy5YWlIHZpcnR1b3VzIGN5Y2xlIOeCuuatou+8jOWlveeOqeeahOW3peS9nOiHqueEtuW4tuS+huWlveeahOapn+acg+i3n+S6uuOAguacgOWkp+eahOWkseaVl+aooeW8j+aYr+eKrOWEkuOAguS7lueci+mBjueahOmboumWi+iAheijoeS4jeWwkeaYr+WboOeCuueKrOWEkuOAgeaDs+mAg+aJjei1sOeahO+8jOS9humAg+WPquaYr+esrOS4gOatpe+8jOeVmeW+l+S9j+imgeacieW4jOacm+OAggoKIyMjIOmVt+mBoOS9iOWxgOeahOS6uueUn+mBiuaIsgoK6KaP5YqD5b6e5pyA5aOe55qE5oOF5rOB5YCS5o6o44CC5a+r5LiL5L2g5LiN5oOz6K6K5oiQ55qE6YKj5YCL5Lq677yM5YiX5Ye65pyD5oqK5L2g6K6K5oiQ5LuW55qE6KGM5YuV77yM55yL54++5Zyo55Sf5rS76KOh5bey57aT5pyJ5ZOq5bm+6aCF44CCCgrku5bml6nmnJ/nmoTpoqjpmqrmmK8gZnJlZWxhbmNpbmcg5Yqg5Zau5LiA5pS25YWl77yM5pa85piv5YOP5Z+O5biC5pyJ5aSa56iu55Si5qWt6YKj5qij5YiG5pWj44CC5L2G5LuW6KqN54K65pu05aSn55qE6aKo6Zqq5piv5pyD5raI6ICX5qiC6KeA6Lef57K+5Yqb55qE5rS75YuV77yM6YKE5pyJ5rKS6Yyi44CC5LuW6KaB5L+d5L2P55qE5piv57m857qM5o6i57Si55qE5pmC6ZaT77yM5YWJ5pyJ6IO95LuY5biz5Zau55qE5bel5L2c5LiN5aSg44CCCgpKYW1lcyBDYXJzZSDnmoQgaW5maW5pdGUgZ2FtZeOAguaciemZkOmBiuaIsueOqeS+hui0j++8jOeEoemZkOmBiuaIsueOqeS+huiDveS4gOebtOeOqeOAguS7luabvuiAg+aFruaKiuiqsueoiyBzY2FsZSDos7rmm7TlpJrpjKLvvIzmg7PliLDos7rliLDpjKLkuZ/mmK/mi7/kvoblr6vvvIzpgqPnj77lnKjlsLHog73lr6vvvIzmlrzmmK/lr6vkuobpgJnmnKzmm7jjgILmr4/mrKHmnInmqZ/mnIPplbflpKfotoXpgY7kuIDkurrlhazlj7jvvIzku5bpg73lgZzkuIvkvobmg7PkuIDmrKHjgIIKCkVyaWNoIEZyb21tIOism+mBju+8jOW+nuWjk+i/q+ijoeino+aUvuWHuuS+huOAgeWNu+W7uueri+S4jei1t+ato+WQkeiHqueUseeahOS6uu+8jOacg+imuuW+l+WtpOeri+i3n+eEpuaFruOAgkRhdmlkIEZvc3RlciBXYWxsYWNlIOmCo+auteeVoualrea8lOism++8jOaVmeiCsueahOWDueWAvOaYr+S4jeimgSB1bmlxdWVseSwgY29tcGxldGVseSwgaW1wZXJpYWxseSBhbG9uZSDlnLDpgY7lrozmiJDlubTkurrnlJ/jgILnhaflpKflrrbnmoTlgZrms5XlgZrmmK/oh6rnhLbnmoTvvIzliKXnmoTlgZrms5XopoHliLvmhI/jgIIKCuaWh+WMluaYr+S4gOe1hOaOqOWLleaxuuWumueahOWBh+ioreOAguS7luaKiuiHquW3seeahOWIl+WHuuS+hu+8muS6uuiDveWBmueahOavlOiHquW3seebuOS/oeeahOWkmu+8m+WJtemAoOW4tuS+huaoguingOOAgeaEj+e+qei3n+mAo+e1kO+8m+i3n+S4lueVjOS6kuWLleS4jemcgOimgeioseWPr++8m+avj+WAi+S6uumDveacieWJtemAoOWKm++8m+mWkuaah+i3n+S4u+WLleeahOayieaAneW+iOmHjeimge+8m+izuumMoueahOaWueazleW+iOWkmu+8m+aJvuWIsOacieaEj+e+qeeahOW3peS9nOWwseaYr+S6uueUn+ecn+ato+eahOW3peS9nOOAgkouIFMuIE1pbGwg5Y+r6YCZ56iu5LqLIGV4cGVyaW1lbnRzIGluIGxpdmluZ+OAggoK56ug5pyr5Y2B5q2l44CCCgoxLiDos6rnlpHpoJDoqK3jgILku5bku6XliY3ku6Xngrrlhajogbflt6XkvZzmmK/llK/kuIDnmoTntZDmp4vjgIIKMi4g6KqN6K2Y55yf5q2j55qE6Ieq5bex77yM54Wn5L2g55yL6YeN55qE5p2x6KW/5Y676JOL55Sf5rS744CCCjMuIOW8hOa4healmuiHquW3seiDvee1puS7gOm6vO+8jOWFiOWvq+ioiuaBr+e1puimqui/keeahOS6uuOAggo0LiDmmqvlgZzkuKbmlrfnt5rjgILkuIDoiKznmoTlgYfkuI3lpKDjgIIKNS4g5Y675Lqk5LiA5YCL6LWw5pyJ6Laj6Lev55qE5pyL5Y+L44CCCjYuIOWOu+WBmuS4gOWAi+adseilv+OAggo3LiDmhbfmhajntabjgILmhbfmhajmmK/mioDog73vvIzluavkvaDlrprnvqkgZW5vdWdo44CCCjguIOWwjee1kOani+OAgeW3peS9nOaWueW8j+OAgeS8keaBr+OAgeWcsOm7nuOAgemHkemMouS/oeW/teWBmuWvpumpl+OAggo5LiDmib/oq77jgILnm67mqJnkuI3mmK/pgIPpm6Llt6XkvZzvvIzmmK/og73lgZroh6rlt7HpgbjnmoTlt6XkvZzjgIIKMTAuIOiAkOW/g+OAguS7luiKseS6huW5vuW5tOaJjei+reiBt++8jOWPiOiKseW5vuW5tOaJjeaJvuWIsOW3peS9nOOAgeS6uui3n+S4lueVjOingOeahOe1hOWQiOOAggoKIyMg57Wm5Y+w54Gj6K6A6ICF77yIT0tBUEkg6Kiq6KuH77yJCgrnuYHkuK3niYjlpJrmlLbnmoTjgIjntablj7DngaPoroDogIXnmoToqbHjgInmspLmnInoroDliLDvvIzpgJnkuIDnr4Dkvp3mk5rnmoTmmK8gW09LQVBJIOeahOS4reaWh+ioquirh10oaHR0cHM6Ly9va2FwaS5ib29rcy5jb20udHcvYXJ0aWNsZS8xODg3MCnjgIIKCuWPsOeBo+W5tOi8leS6uuWwjeW3peS9nOeahOaFi+W6pui3n+e+juWci+WDj++8jOW+nuWwj+iiq+aVmeimgeWlveWlveWUuOabuOaJjeacieWlveW3peS9nO+8jOW/g+ijoeacieS4gOWll+WKh+acrOOAguePvuWcqOeahOePvuWvpui3n+WKh+acrOWwjeS4jeS4iu+8jOWPsOWMl+iyt+aIv+imgeWNgeWIsOWNgeS6lOW5tOOAguS7luWcqOabuOijoeaPkOmBjuS4gOWAi+W5tOi8leS6uu+8jOiqquimgeWFiOiyt+esrOS4gOmWk+aIv+aJjemhmOaEj+aDs+S6uueUn+eahOS4i+S4gOatpeOAguS7luWVj+WlueacieaykuacieaDs+mBjuS4jeiyt++8jOWlueiqquW+nuaykuaDs+mBjuOAggoK576O5ZyL5Lq65LiN5pWi6L6t6IG35bi45piv5oCV5rKS6Yar55mC5L+d6Zqq44CC5Y+w54Gj5pyJ5YGl5L+d77yM6Zui6IG355qE6aKo6Zqq5L2O5b6I5aSa77yM5Y+w54Gj5Lq655WZ5Zyo5Y6f6Lev55qE5aOT5Yqb5aSa5Y2K5L6G6Ieq5a625bqt6Lef56S+5pyD5pyf5b6F44CC5LuW57Wm5Y+w54Gj6K6A6ICF55qE5bu66K2w5piv5LiN6KaB5LiA5qyh5aSn6L2J5b2O77yM5bel5L2c5bm+5bm05b6M5a6J5o6S5LiJ5YCL5pyI55qE5LyR5oGv5pyf77yM5Y+N5oCd44CB6Kmm5paw5p2x6KW/44CCCgrku5bkuI3kv6HjgIzmlLnororlv4PmhYvjgI3jgILnnJ/mraPnmoTmlLnororlvp7lhbfpq5TooYzli5Xplovlp4vjgILovq3ogbfliY3ku5bnlbblv5flt6XjgIHluavmnIvlj4vnnIvlsaXmrbfjgIHplovlhY3osrvlsaXmrbfoqrLjgIHovqbogZrppJDjgIHlnKggTGlua2VkSW4g55m856ys5LiA56+H5paH44CC55m85paH6YKj5aSp5LuW5oCV6ICB6ZeG5L6G54KS5LuW77yM57WQ5p6c5bm+5LmO5rKS5Lq66Kqq5LuA6bq877yM5bm+6YCx5b6M5LiA5YCL5ZCM5LqL57SE5ZCD6aOv44CCCgojIyDmm7joqZUKCuS7peS4i+mDveaYr+iugOiLseaWh+WOn+abuOeahOabuOipleOAggoKW1Zlbmt5IFJhbWFjaGFuZHJhbiAyMDIyIOW5tCAyIOaciOWcqCBTdWJzdGFja+OAikRoYXJtYSBhbmQgRGhhcm1hc2Fua2F0YeOAi+eahOabuOiplV0oaHR0cHM6Ly9kaGFybWEuc3Vic3RhY2suY29tL3AvYm9vay1yZXZpZXctcGF1bC1taWxsZXJkcy1wYXRobGVzcynmlbTnr4fmmK/mraPpnaLnmoTvvIzku5boqqrpgJnmnKzmm7jlvojpm6PkuIDlj6PmsKPoroDlrozvvIzlm6DngrroroDliLDkuIDljYrlsLHmnIPlgZzkuIvkvobmg7Poh6rlt7HnmoTpgbjmk4fjgIIKCkl0J3MgYSBwcm9mb3VuZCwgcmFkaW9hY3RpdmUgYm9vayB0aGF0IHdpbGwgbWFrZSB5b3UgcmUtZXhhbWluZSB0aGUgY2hvaWNlcyB5b3UgaGF2ZSBtYWRlCgo+IOmAmeaYr+S4gOacrOa3seWIu+OAgeW+jOWLgeW+iOW8t+eahOabuO+8jOacg+iuk+S9oOmHjeaWsOaqouimluiHquW3seWBmumBjueahOmBuOaTh+OAggoKW0NoYXJsaWUgQmVja2VyIDIwMjIg5bm0IDUg5pyI5ZyoIFN1YnN0YWNr44CKQ2FzdGxlcyBpbiB0aGUgU2t544CL57O75YiX55qE5pu46KmVXShodHRwczovL2NoYXJsaWViZWNrZXIuc3Vic3RhY2suY29tL3AvcmVmbGVjdGlvbnMtb24tdGhlLXBhdGhsZXNzLXBhdGgp5o6o6Jam6YCZ5pys5pu477yM6Kqq5a6D5YW25a+m5LiN5piv5LiA5pys6Kyb6IG35rav55qE5pu444CC5LuW55qE5om56KmV5piv5pu457me5b6X5b6I6YGg77yM6K6A6YGO5LiA5Y2K6YKE6Kqq5LiN5riF5a6D5Zyo6Kyb5LuA6bq844CCCgpJdCdzIGhhcmQgdG8gZ2V0IGV4YWN0bHkgYXQgd2hhdCB0aGlzIGJvb2sgaXMgYWJvdXQsIGV2ZW4gd2VsbCBvdmVyIGhhbGZ3YXkgdGhyb3VnaCBpdC4KCj4g6K6A6YGO5LiA5Y2K5aW95LiA5q615LqG77yM6YKE5piv5b6I6Zuj6Kqq5riF5qWa6YCZ5pys5pu45Yiw5bqV5Zyo6Kyb5LuA6bq844CCCgpbQ2hyaXMgSmFtZXMgMjAyMiDlubQgMTEg5pyI5ZyoIFN1YnN0YWNr44CKQWxsIE91dGNvbWVzIEFyZSBBY2NlcHRhYmxl44CL55qE5pu46KmVXShodHRwczovL2FjY2VwdGFibGUuc3Vic3RhY2suY29tL3AvdGhvdWdodHMtb24tdGhlLXBhdGhsZXNzLWltYWdpbmluZynlpKfoh7TmraPpnaLvvIzkvYblq4zmnInkupvmrrXokL3lpKrmuqvlkJ7vvIzmg7PnnIvliLDmm7TlpJrkvZzogIXoh6rlt7HlnKjlnIvlpJbpoK3lub7lubTjgIHkvY7mva7ot5/lraTllq7nmoTntLDnr4DjgILmm7joo6HoqqrkurrlgJHlt7LntpPkuI3kvY/lnKjlsI/ogIznhp/mgonnmoTnpL7nvqToo6HvvIzku5bopoHnmoTmmK/mlbjmk5rjgIIKCkkgd2FudCB0byBzZWUgZW1waXJpY2FsIGV2aWRlbmNlIHRvIHN1cHBvcnQgdGhlIGNsYWltLgoKPiDmiJHmg7PnnIvliLDmlK/mjIHpgJnlgIvoqqrms5XnmoTlr6borYnos4fmlpnjgIIK8:["$","div",null,{"id":"root","children":["$","main",null,{"id":"main","className":"reading","children":["$","$L13",null,{"htmlContent":"$14","rawContent":"$15","base64Content":"$16","title":"無路之路 The Pathless Path","createdAt":"2026-11-03T11:44:50.000Z","updatedAt":"$undefined","tags":["book","work","career"],"altHtmlContent":"$undefined","altTitle":"$undefined","currentLang":"$undefined","altLang":"$undefined","canonicalPath":"$undefined"}]}]}]
+c:{"metadata":[["$","title","0",{"children":"無路之路 The Pathless Path  | jialinhuang"}],["$","meta","1",{"name":"description","content":"Paul Millerd《無路之路》逐章摘要。工作怎麼變成人生的中心，以及一個人怎麼從這套劇本裡走出來。"}],["$","link","2",{"rel":"canonical","href":"/writing/millerd-pathless-path"}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"

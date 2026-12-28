@@ -1,0 +1,865 @@
+1:"$Sreact.fragment"
+2:I[48245,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"ThemeProvider"]
+3:I[92233,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"default"]
+4:I[48350,[],""]
+5:I[11412,[],""]
+6:I[43714,["4345","static/chunks/app/not-found-d958f5a82c6bd60e.js"],"default"]
+7:I[74646,["6711","static/chunks/6711-28504c068f3cc299.js","3814","static/chunks/app/writing/layout-8a1925e3e456474e.js"],"default"]
+9:I[96727,[],"OutletBoundary"]
+b:I[14038,[],"AsyncMetadataOutlet"]
+d:I[96727,[],"ViewportBoundary"]
+f:I[96727,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[92950,[],""]
+:HL["/_next/static/media/86f65e8637cc94e3-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8760c4774489e4ba-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0dfb7953300d8ee7.css","style"]
+:HL["/_next/static/css/441434e0f4c0fbb1.css","style"]
+:HL["/_next/static/css/f18ff65194ef1f2e.css","style"]
+:HL["/_next/static/css/6a64424697caf6b1.css","style"]
+0:{"P":null,"b":"4VWLF_HAY5Z07gl6HEXR_","p":"","c":["","writing","nudge"],"i":false,"f":[[["",{"children":["writing",{"children":[["slug","nudge","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0dfb7953300d8ee7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/441434e0f4c0fbb1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"jialin's RSS Feed","href":"https://jialin00.com/rss.xml"}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/fav.svg"}],["$","link",null,{"rel":"apple-touch-icon","sizes":"180x180","href":"/apple-touch-icon-180x180.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href=\"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap\";document.head.appendChild(l)})()"}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap"}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org/\",\"@type\":\"WebSite\",\"name\":\"jialin00.com\",\"author\":{\"@type\":\"Person\",\"name\":\"JiaLin Huang\"},\"datePublished\":\"2022-05-17\",\"description\":\"Exploring web technologies, cloud computing, and AWS, while integrating philosophical perspectives. We examine technological advancements and their impact on human understanding, emphasizing the essential role of philosophy in tech-driven life.\",\"keywords\":\"cloud, cicd, Nextjs, philosophy, simplification\"}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]]}],{"children":["writing",["$","$1","c",{"children":[null,[["$","$L7",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]]}],{"children":[["slug","nudge","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f18ff65194ef1f2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6a64424697caf6b1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"}]]
+a:null
+13:I[40248,["7654","static/chunks/7654-ef8856d50fcf14da.js","5851","static/chunks/app/writing/%5Bslug%5D/page-1df004d5acc5af2c.js"],"MdDoc"]
+14:T7d82,<h2>一般人與經濟人</h2>
+<ul>
+<li>偏見與謬誤</li>
+<li>如何抗拒誘惑？</li>
+<li>從眾心理</li>
+<li>我們何時需要推力？</li>
+<li>選擇設計</li>
+</ul>
+<h2>金錢——投資、儲蓄與借貸</h2>
+<ul>
+<li>「明日存更多」計畫</li>
+<li>天真的投資人</li>
+<li>信用市場</li>
+</ul>
+<h2>推力如何讓社會更美好</h2>
+<ul>
+<li>社會安全制度應該民營化嗎？——以瑞典為例</li>
+<li>問題重重的處方藥計畫</li>
+<li>如何提高器官捐贈率？</li>
+<li>拯救地球</li>
+<li>婚姻民營化</li>
+</ul>
+<h2>延伸運用與反對意見</h2>
+<ul>
+<li>12種推力</li>
+<li>反對意見</li>
+<li>真正的第三條路</li>
+</ul>
+<br>
+<br>
+<h2>偏見與謬誤</h2>
+<h3>我們思考的方式——兩種系統</h3>
+<p>專家認為人類的思考方式主要可分為兩種：一種是直覺、不假思索的，另一種是思考、理性的。第一種為自動系統（Automatic System），第二種稱為省思系統（Reflective System）。</p>
+<br>
+<p>本書的一個主要目的是探討如何讓世上眾多的荷馬．辛普森（以及潛藏在我們心中荷馬）過得更愉快、更安全。如果人們可以倚賴自動系統而不致惹上嚴重的麻煩，一定可以活得更輕鬆、更愉快、更長壽。</p>
+<br>
+<h3>經驗法則</h3>
+<p>經驗法則可以很有用，但也可能引發一貫的偏見。</p>
+<br>
+<p>⋯⋯三種捷思法（Heuristics）或經驗法則——定錨（anchoring）、可得性（availability）、代表性（representativeness）——及其相關的偏見。</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">定錨</mark></strong></p>
+<p>你先找出一個定錨——役及你之到的數字，然後朝你認為適當的方向調整。聽起來似乎沒什麼問題，會發生偏差通常是因為調整的幅度不夠。</p>
+<p>定錨具有輕推的功能，在特定情況下，我們可以用非常不明確的方式提議你從某個點開始思考，從而影響你選擇的數字。</p>
+<br>
+<p><mark style="background:rgba(223,22,0,0.094);color:inherit"><strong>可得性</strong></mark></p>
+<p>地震剛發生時經常能帶動地震保單熱賣，但隨著記憶逐漸消退，熱潮也穩定下降。</p>
+<br>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">代表性</mark></strong></p>
+<p>範例：</p>
+<ul>
+<li>琳達關切社會正義，因此猜測「積極參加女性運動的銀行員」機率高於「銀行員」。</li>
+<li>多數籃球迷相信，一個球員若剛進一球（進許多球更好），再進球的機率較大（hot hand）。</li>
+<li>德軍轟炸飛彈落點，並非沒打中的地方因此是德國間諜的藏身之處。</li>
+</ul>
+<br>
+<h3>樂觀與過度自信</h3>
+<p>不實際的樂觀是普遍的人性，多數社會類屬（social categories）的多數人都有此特性。</p>
+<p>只要提醒人們注意負面的事件，他們就不會那麼樂觀了。</p>
+<br>
+<h3>得與失</h3>
+<p>失去A的痛苦大約比得到A的快樂高出一倍。</p>
+<p>嫌惡損失的心裡會讓人產生惰性，亦即強烈地想要保有目前擁有的東西⋯⋯促使我們維持現狀，即使狀況改變才真正對我們有利。</p>
+<h3>維持現狀的偏見</h3>
+<p>造成維持現狀偏見的一個原因是心不在焉。很多人會採取「無所謂」捷思法，一個很好的例子是看電視的延續習慣⋯⋯人們既有嫌惡損失心理的特性，又常未加深思做出選擇，這表示某亦選項若被設定為「預設值」，很容易就能強占市場大餅。<strong>預設選項因此成為很強大的推力。</strong></p>
+<br>
+<h3>框架</h3>
+<p>「如果你不使用節能方法，每年會損失350美元」比「省下」角度更能有效促進節能。</p>
+<p>剛進入危險彎曲路段時，駕駛人會看到路面出現降低速度的警語，接著是一連串的白色條紋。該條文並未提供多少觸覺上資訊（那不是減速丘），只是傳遞視覺的訊息。剛開始條紋的距離很平均，到了最危險的路段時，條紋變得密集起來。</p>
+<br>
+<br>
+<h2>如何抗拒誘惑？</h2>
+<h3>誘惑</h3>
+<p>要瞭解自制的問題，我們可以想像一個人的內在同時包含兩個半自主的我：一個審慎有遠見的「計畫者」，一個是短視的「行動者」。你可以把計畫者想成省思系統的代言人，或隱藏在內心的史巴克；行動者則深受自動系統的影響，或者說是每個人心中的荷馬．辛普森。</p>
+<br>
+<h3>不用心的選擇</h3>
+<p>大盤子與大包裝就是會讓人吃下更多，這是一種選擇設計，也是一種推力。</p>
+<br>
+<p>當自制的問題與無心的選擇加在一起，結果就是一連串負面的結果。數百萬美國人明知抽菸有害身體健康還是繼續抽菸，很重要的一點是，絕大多數癮君子都表示想戒菸⋯⋯很多人一直沒有參加公司的退休計畫。</p>
+<br>
+<h3>自制策略</h3>
+<p>日光節約時間是比較有趣的例子（很多地方稱為夏令時間）。調查顯示很多人支持這個措施，覺得白天「多出」一小時很不錯。當然，每一天的白晝時間是固定的，將時鐘往前撥一個小時根本不會讓白晝真的延長，只不過是將時間的名稱改變了——將「六點」稱為「七點」——如此卻可發揮推力讓我們提早一個小時醒來。</p>
+<br>
+<p>曾風行一時的一種獨特金融服務——聖誕儲蓄俱樂部（Christmas savings club）——就是一個有趣的例子。俱樂部的典型運作方式是這樣的：11月時（感恩節前後），客戶到銀行開戶，同意一年內每週存入固定金額（如10美元），中間不可以領出來，期滿領出時正好趕上聖誕節購物季。這類帳戶利息通常接近零。</p>
+<br>
+<h3>心理帳戶</h3>
+<p>人們獲得意外之財時比較可能衝動大買奢侈品，但若是慢慢存下來的錢則往往捨不得花，縱使那些存下來的錢完全閒置著。</p>
+<br>
+<p>⋯⋯將這些錢指定為「娛樂費」。他可以用這筆錢買時髦的新腳踏車或一箱上好的美酒，但絕對不能拿來修屋頂。<br></p>
+<br>
+<h2>從眾心理</h2>
+<h3>和別人一樣</h3>
+<p>⋯⋯不難明白為什麼有很多團體會落入「集體保守主義」（collective conservatism）的窠臼：即使時移勢轉，需要新的做法才能適應，人們往往還是會堅持既有的模式。一種做法（如打領帶）一旦變成習慣變很可能延續下去，即使已經沒有存在的理由。有些傳統可以延續很久，獲得許多人的支持或至少默認，其實最初只是一小撮人甚至一個人稍微輕推的結果。當然，如果可以證明某種做法會造成嚴重的問題，人們還是可能改變；但若無法確知有害，人們可能就會繼續原來的做法。</p>
+<br>
+<br>
+<p>別人不像你想的那麼注意你。</p>
+<br>
+<h3>文化變遷、政治變遷與不可預測性</h3>
+<p>多數歌曲紅不紅與最早下載者的選擇很有關係。</p>
+<p>⋯⋯目前當紅的歌手，可能與數十名甚至數百名名不見經傳但同樣有才華的人難分軒輊。我們還可以繼續推斷下去。目前在職的多數州長，可能與數十名甚至數百名仕途不順的政治人物不相上下。</p>
+<br>
+<h3>利用社會推力進行選擇設計</h3>
+<p><mark style="background:rgba(223,22,0,0.094);color:inherit"><strong>從眾與納稅</strong></mark></p>
+<p>明尼蘇達州政府的一項實驗變很有效地促成了行為的改變。他們提供四種資訊給四組納稅人：第一組被告知他們的稅金用於教育、警政、消防等有益的事；第二組被威脅若不繳稅要如何處罰；第三組被告知對報稅有任何不清楚的地方如何求助；<mark style="color:rgba(207,81,72,1);background:none"><strong>第四組被告知超過九成的明尼蘇達人已依法報稅。</strong></mark></p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">維護化石木</mark></strong></p>
+<p>「請不要將公園裡的化石木帶回家，共同維護公園的自然狀態。」</p>
+<p><mark style="background:rgba(223,22,0,0.094);color:inherit"><strong>微笑、皺眉與節能</strong></mark></p>
+<p>每一戶都被告知他們前幾週的能源使用量，另外還有居住地區的家戶平均用量。這些訊息對居民的行為產生了驚人的影響，其後數週，用量高於平均值的人明顯減少用量，用量低於平均值的人則明顯增加用量。後者稱為反彈效果（boomerang effect）⋯⋯<strong>如果你要輕推人們朝社會認可的方向發展，絕對不要透露他們目前的行為優於社會規範</strong>。</p>
+<br>
+<p>高用戶若拿到不開心的表情符號，下次減量幅度會更大⋯⋯低用量戶拿到開心的表情符號時，反彈效果便完全消失了！如果他們只是被告知用量低於平均值，他們會覺得還有增加用量的「空間」。</p>
+<br>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">促發</mark></strong></p>
+<p>當人們被問到是否準備去做某事時，最後的行為表現很可能與其回答一致。（mere-measurement effect）。</p>
+<br>
+<p>人們對陌生人的判斷，會因為自己正在喝冰咖啡或熱咖啡而不同！喝冰咖啡的人比喝熱咖啡的人更容易覺得別人自私、不合群、冷漠。這種影響同樣是在意識層之下進行的。</p>
+<br>
+<br>
+<h2>我們何時需要推力？</h2>
+<h3>棘手的選擇</h3>
+<p><mark style="background:rgba(223,22,0,0.094);color:inherit"><strong>先享受後付代價</strong></mark></p>
+<p>自制力最可能受到考驗的情況是做了選擇之後要隔一段時間才能看到後果。</p>
+<p>一種極端的例子或可稱為「投資財」（investment goods），如運動、使用牙線、節食等。</p>
+<p>另一個極端的例子可稱為「罪惡財」（sinful goods）：抽菸、喝酒、超大巧克力甜甜圈等。</p>
+<p><mark style="background:rgba(223,22,0,0.094);color:inherit"><strong>困難度</strong></mark></p>
+<p>選對貸款恐怕比選對吐司更需要旁人的協助</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">頻率</mark></strong></p>
+<p>少見、艱難的選擇很適合運用推力</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">反饋</mark></strong></p>
+<p>一個人除非特別去做實驗，否則可能永遠無法知道走一條不熟悉的路會通往哪裡。費時較久的事物也很少提供反饋。</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">瞭解你的喜惡</mark></strong></p>
+<p>如果人們無法將面對的選擇轉化為即將發生的體驗，就比較難做出明確的決定。</p>
+<h3>市場機制——毀譽參半</h3>
+<p>假設一支手機售價200美元，第一年免費保固。但業者提供一個條件：付20美元可以多保固一年。兩年後消費者也差不多要計畫買新手機了。假設手機第二年損壞的機率是1%，那麼平均而言，這個延長保固的條件帶改消費者的利益是2美元。但業者提出的價格卻是20美元——這筆錢包含給保險公司的正常利潤，以及給銷售員的抽頭（呃，應該說佣金）。</p>
+<br>
+<br>
+<h2>選擇設計</h2>
+<p>NUDGES(i<mark style="background:rgba(223,22,0,0.094);color:inherit">N</mark>centives(誘因), <mark style="background:rgba(223,22,0,0.094);color:inherit">U</mark>nderstand mappings(了解對應關係), <mark style="background:rgba(223,22,0,0.094);color:inherit">D</mark>efault(預設值), <mark style="background:rgba(223,22,0,0.094);color:inherit">G</mark>ive feedback(提供反饋), <mark style="background:rgba(223,22,0,0.094);color:inherit">E</mark>xpect error(預期錯誤), <mark style="background:rgba(223,22,0,0.094);color:inherit">S</mark>tructure complex choices(安排複雜的選擇))</p>
+<p><strong>預設值——鋪一條阻力最小的路</strong></p>
+<p>多數軟體在安裝上都採用提供協助的預設值</p>
+<p><strong>預期錯誤</strong></p>
+<p>「完成後的錯誤」（postcompletion error）：當你完成主要任務後，經常會忘了與先前的步驟相關的事。</p>
+<p>你必須取回提款卡才能拿到現金（forcing function）</p>
+<p>柴油的油管比較大</p>
+<p>倫敦市政府在很多轉角處的人行道設立「看右邊！」的標示。</p>
+<p><strong>提供反饋</strong></p>
+<p>快門聲</p>
+<p><strong>了解「對應」關係——從選擇到結果</strong></p>
+<p>店家提供的是大家都很熟悉的口味，像是香草、巧克力、草莓，多數人大概都可以準確預測選擇之後能獲得怎樣的消費經驗。我們稱這種選擇與效益的關係為「對應」。</p>
+<p><strong>複雜的選擇</strong></p>
+<p>「消去化」（elimination by aspects），先決定哪一項特點最重要，建立一個門檻，將未達標準的一律去除</p>
+<p><strong>誘因</strong></p>
+<p>立即顯示成本的恆溫器又必然比（溫和）調高電價更有助於減少用電量。</p>
+<br>
+<br>
+<h2>「明日存更多」計畫</h2>
+<p>確定給付制（defined-benefit）：都在同一家公司的人</p>
+<p>確定提撥制（defined contribution plan）：換工作帶著走</p>
+<br>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">加入與否——輕推人們加入</mark></strong></p>
+<p>英國有些確定給付計畫根本不需要員工出錢，全部由雇主提撥，只不過員工必須主動去加入。我們分析25種確定給付計畫發現，符合資格的員工只有半數（51%）登記！這等於是公司開支票給你，而你卻沒有去兌現。</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">自動儲蓄</mark></strong></p>
+<p>改自動加入制⋯⋯不想加入的人必須以文字說明。事實證明這個方法能有效提高美國確定提撥制的登記率。</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">強制選擇與簡化措施</mark></strong></p>
+<p>除了自動加入制之外，另一種做法是要求每個員工都必須決定是否要加入。當勞工就業取得資格時，可要求他必須在加入或不加入擇一打勾才能領薪水。</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">選擇提撥率</mark></strong></p>
+<p>員工要參與退休計畫時，通常要選定提撥薪資的某個百分比。</p>
+<p>另一個常見的原則是提撥到足以獲得雇主完全相對提撥的程度。例如員工若提撥6%，可獲得雇主完全相對提撥，很多員工便選擇6%。如果員工有這種現象，雇主要鼓勵員工儲蓄，不妨改變相對提撥的規定。例如從6%以內相對提撥50%，改為10%以內相對提撥30%。</p>
+<p><strong><mark style="background:rgba(223,22,0,0.094);color:inherit">「明日存更多」</mark></strong></p>
+<p>有些人厭惡看到薪水縮水，因此改成「每次加薪時，將儲蓄率提高3%」，而非直接調高5%></p>
+<br>
+<br>
+<h2>天真的投資人</h2>
+<p>一種計畫提供的股票基金越多，人們投資在股票的資金比重越高</p>
+<br>
+<p>⋯⋯例如有一種計畫提供三種生活型態基金以及另外六種基金（指數型、成長型、債券型），研究發現參與者的行為很有趣，選擇保守型生活型態基金的人只投入31%的基金，其餘的分散到其他基金。但因為其他基金以投資股票為主，總計它放在股票的比重高達77%。這當然應該稱為積極型而非保守行，但這些投資人可能不自知。</p>
+<br>
+<br>
+<h2>信用市場</h2>
+<p>RECAP(Record, Evaluate, Compare Alternative Prices)</p>
+<br>
+<br>
+<h2>社會安全制度應該民營化嗎？—以瑞典為例</h2>
+<p>關於預設基金有兩點值得探討。第一，投資組合應該包含哪些標的？第二，政府的立場為何——是鼓勵民中選擇，或希望民眾不要選擇，或其他？以下列出其中幾種可能的選擇：</p>
+<ul>
+<li>參與者沒有選擇：唯一的選擇就是預設基金 （不符合自由家長制）</li>
+<li>提供預設基金，但希望民眾不要選擇</li>
+<li><strong>提供預設基金，且鼓勵民眾選擇（自選後來逐漸降低，廣告少）</strong></li>
+<li>提供預設基金。但未鼓勵民眾選擇，也沒有希望民眾不要選擇</li>
+<li>強制選擇。沒有提供預設基金；參與者必須自選，否則等於棄權（太嚴苛了吧！）</li>
+</ul>
+<br>
+<p>自選組合的報酬率，一部份是選擇國內股票占比高（home bias）而較預設基金偏低。</p>
+<br>
+<br>
+<h2>問題重重的處方藥計畫</h2>
+<h3>處方藥保險的設計</h3>
+<ol>
+<li>處方藥保險是自發參加的計畫，加入之後才能受益。先前納入醫療補助計畫（Medicaid）的人必須從另外的次級民間計畫中做選擇，這些都是符合一定門檻的最便宜、最基本的計畫（2007, 5~20個不等）。任何人若未積極做選擇，就會被隨機納入其中一個計畫。</li>
+<li>合乎資格的老人如果沒有加入，也沒有參加其他民間計畫，延遲的每個月都會被扣款。</li>
+<li>每一州提供的計畫個不相同，多數州提供50至60種之間。自法律實施以來，持續增加中。</li>
+<li>第一次加入吉安，政府推出4億美元的宣傳活動，鼓勵民眾選擇適合自己的計畫⋯⋯許多公司也自己打廣告。</li>
+<li>給付範圍始於患者需要的第一種處方藥，當患者用掉一定金額後便停止，等回復另一個低點之後再重新開始。媒體通常將這個空檔戲稱為「甜甜圈洞」。</li>
+</ol>
+<p><strong>老人必須從太多複雜的計畫裡做選擇，也難怪他們無法提供業者正確的訊號</strong></p>
+<br>
+<br>
+<h3>極弱勢者的隨機預設選項</h3>
+<p>這麼低的轉換率有兩種可能的解釋。擁護這套計畫的人最喜歡的是第一種選擇——因未大家都沒有問題，因此不必轉換，我們有各式各樣的計畫可以處理不同的健康狀況，老年人也都選擇了最符合需求的計畫⋯⋯如果參與者是一般人，則第二種解釋比較說得通：很少人轉換計畫是惰性與維持現狀的偏見使然。</p>
+<p>一個方法是比較自選計畫與政府隨機為其指派計畫的人，我們當然不能假定後者被指派的就是最適合的計畫。事實是，這兩種的轉換率都很低，足證第二種解釋才對。</p>
+<h3>對使用者不夠友善</h3>
+<p>藥物名稱難記</p>
+<p>處方藥計畫不斷在更新藥價</p>
+<br>
+<h3>民眾的選擇能力堪慮</h3>
+<p>經濟學家麥法登曾做過這方面的評估實驗，研究團提供合理的機會讓老年人可以做出明確的選擇，老年人不須擔憂個人用藥在哪些藥局才買得到或事先授權的問題⋯⋯為了讓選擇工作更簡化，他們設置不必考量個人的經濟狀況，因為四種計畫的給付金額都一樣，唯一的差別是用要支出增加時提供不同程度的保障⋯⋯<strong>研究發現，近三分之二的人未能選出個人支出最少的計畫。</strong></p>
+<br>
+<h3>可能的推力</h3>
+<ul>
+<li>智慧型指派緬因州依據當事人三個月內的處方藥使用紀錄，評選出達到政府給付標準的十種計畫。凡是目前所採取的計畫給付用藥不到80%的人自動移轉（但當事人仍保有取消移轉的權利）。另一群參與者則是以信件告知有更適合他們的計畫，建議與相關單位洽詢詳情。</li>
+<li>RECAP</li>
+</ul>
+<br>
+<br>
+<h2>如何提高器官捐贈率？</h2>
+<h3>明確同意制</h3>
+<p>民眾必須採取具體行動表明願意捐贈。顯然有很多有意願的人沒有採取這些行動。</p>
+<h3>認定同意制</h3>
+<p>自由家長制的基本精神是讓人們在實現自由意志時只需付出極低的代價；可能的話，最好不用付出任何代價。從某種意義來說，認定同意似與明確同意相反，但兩者其實有個很重要的共同點——不任同捐贈者都必需登記才能選擇退出。</p>
+<p>明確同意（預設不同意）？認定同意（預設同意）？中立模式？</p>
+<p>認定同意與中立模式遠高於明確同意方式。</p>
+<br>
+<br>
+<h2>拯救地球</h2>
+<h3>更好的誘因</h3>
+<ul>
+<li>課徵溫室氣體排放稅</li>
+<li>總量控制與交易制度（cap-and-trade）</li>
+</ul>
+<h3>反饋與資訊</h3>
+<p>除了提供適當的價格機制（或等待政治人物鼓起勇氣提高價格），還應採取其他推力，以政治上較容易被接受的方式解決問題。</p>
+<p>一個很重要且非常符合自由意志主義的方法是：透過資訊的揭露改善消費者獲得反饋的方式。這種做法不但能讓市場與政府的效率提高，所費的成本也比議會偏好的命令與控制更低。</p>
+<p>一個很成功的資訊揭露法案，是緊急計畫及公眾資訊法（Emergency Planning and Community Right to Know Act），於1986年烏克蘭發生車諾比（Chernobyl）核子反應爐事故之後通過。這原本是溫和不具爭議的方案，設計的目的並不是要達到任何環保的效果，而是作為一種紀錄的方法，協助環保局掌握情勢。⋯⋯其中的資訊揭露規定——毒物排放資料庫（Toxic Release Inventory）的建立——可能是所有環境法規中明顯最成功的例子。</p>
+<p>⋯⋯法規規定企業或個人必須向政府報告他們儲存或是出了多少潛在危險的化學物質。</p>
+<p>⋯⋯這向法案並未強制要求任何行為改變，卻發揮了極大的效果，促使全美毒物排放大量減少。</p>
+<br>
+<br>
+<h2>婚姻民營化</h2>
+<p>從歷史發展來看，官方婚姻制的一個主要功能並非限制人們進入婚姻，而是管控離開婚姻——讓人很難放棄對彼此的承諾。</p>
+<p>⋯⋯婚姻的民營化很值得推行——亦即應容許宗教或其他民間機自辦，但要遵循預設規則，也不得違背法律。我們主張政府應廢除現有的「婚姻制」，改而仰賴公民伴侶制。如果宗教組織要將「婚姻」限制在異性戀者之間，當然沒有問題；如果他們要對離婚（即「婚姻」終止）設限，也悉聽尊便。這麼做的優點是可促進各種實驗——增近個人與宗教組織的自由，同時減少當前許多不必要，甚至不堪的激烈爭辯。</p>
+<br>
+<br>
+<h2>12種推力</h2>
+<ol>
+<li>「明日捐更多」計畫人們的省思系統想要捐錢，但自動系統卻沒有去做。基本概念是詢問人們是否願意在不久後開始小額捐款給選定的慈善機構，然後承諾每年增加捐款（若將增加的幅度與加薪幅度連結恐怕不太實際）。</li>
+<li>慈善簽帳卡與捐款抵稅由銀行發行的特殊簽帳卡，只能付給慈善機構。有了慈善機構，所有捐款都可以從一般帳戶扣帳⋯⋯這份對帳單甚至可以直接寄給國稅局，政府就可以自動替你扣稅。</li>
+<li>自動報稅（Automatic Tax Return）任何人只要未使用列舉扣除，且沒有任何未報稅的收入（如小費），就會收到一份已填好的報稅單。納稅人只要簽名後寄出，就完成報稅（更理想的狀況是上國稅局的安全網站，簽名後按鍵送出）。</li>
+<li>Stikk.com若未能達成目標，那筆錢變捐給慈善機構。另一個作法是加入團體金錢約定，大家拿錢出來，最後平分給達成目標的人。（比較強硬、不懷好意但可能更有效的方法，是將錢指定給當事人最討厭的組織——如反對的正黨，或敵對的球迷俱樂部）</li>
+<li>自然戒菸將買菸的錢存入。半年後，客戶驗尿以證明最近確實沒有抽菸。試驗通過便可將錢領回，否則銀河會關閉帳戶，將錢捐給慈善機構。</li>
+<li>機車安全帽⋯⋯一派強硬的家長制擁護者強調這種行為很危險，應該禁止；另一派大力擁護自由放任主義（laissez-faire），堅持政府應該讓人民自己決定。專欄作家提爾尼提出一種類似推力的建議（2006），既可保障安全又不妨礙自由。其基本概念是不想戴安全帽的人必須取得特出的駕照，他必須額外上課才能取得此駕照，另外還要提供保險證明。</li>
+<li>自發戒賭過去十年來，已有幾個州（包括伊利諾、印第安納、密蘇里）立法讓賭徒自願列入黑名單⋯⋯基本概念是認為自制力薄弱的人很清楚自己的問題，希望別人能幫助他的省思系統控制自動系統。</li>
+<li>注定健康計畫只要你在某一週到健身房運動，或是讓你的孩子參加足球隊，或接受血壓檢查且結果正常，都可以獲得「健康幣」，健康幣可以用來購買飛機票、訂飯店、訂雜誌、買電子產品，透過這種方式將推力融入健康保險，鼓勵人們追求健康的生活。</li>
+<li>一天一元未成年懷孕是一個嚴重的問題，且生下一個孩子之後，往往會在一、兩年內再度懷孕。現在有幾個城市進行「一天一元」的實驗，讓已經育有一子的少女，在沒有懷孕的每一天都可以得到一美元。</li>
+<li>空調過濾器：實用的警示紅燈在顯著的地方安裝警示紅燈，提醒人們該更換了。</li>
+<li>防咬指甲油和二硫龍有人希望改掉咬指甲的壞習慣，便可購買Mavala Stop或Orly No Bite苦味指甲油。另一個極端的例子是二硫龍（Disulfiram），專治酒鬼，也是運用同樣的概念。二硫龍讓人才開始喝酒就吐，還會感到宿醉，對於一些慢性酗酒的人，將二硫龍列入治療計畫能達到強大的效果。</li>
+<li>禮貌守門員一種禮貌守門員系統，可精準判斷你將寄出的電郵是否充滿怒氣，並提醒你：「警告：這似乎是一封不太禮貌的信，你真的確定要寄出嗎？」</li>
+</ol>
+<h2>反對意見</h2>
+<h3>滑坡理論</h3>
+<p>滑坡理論有避重就輕之嫌，因為這種論點並未正面回答我們的建議本身是否值得採行⋯⋯如果我們的政策不高明，直接提出批評才比較有建設性，而非訴諸假設性的滑坡理論。如果我們的建議有價值，那就讓我們攜手前進，盡力在滑溜的坡道撒上止滑的沙子吧（如果真的很擔憂的話）。</p>
+<p>我們的自由意志主義立場，要求的是低成本的選擇退出制（opt-out），應該可以讓看似滑溜的坡道不至於太陡峭。只要有心自主行動的人能輕易避開家長制的干預，反對家長制的人所批評的風險就不會太高。</p>
+<p>很多時候某種形式的推力無法避免，要求政府袖手不管根本沒有意義。正如建築物必然是某種設計的結果，任何選擇也必然不脫選擇的背景。不論公私領域的選擇設計師總要做點什麼⋯⋯人生常會出現讓人意想不到的問題——包括投資、租車、信用卡合約、抵押貸款、能源的使用等等，公司機構都需要一套規則來決定問題出現時如何處理。有時候你以為沒有規則，那是因為規則不言自明，以致不被任何人視為規則，單其實還是存在的。當然這個社會上也有不太合理的規則。</p>
+<br>
+<p>⋯⋯滑坡論者的說法彷彿政府可以不存在——彷彿所有作為基礎的預設值都是天上掉下來的，這是很大的謬誤。當然，目前存在的預設值或許最能促進人們的整體利益，但這必須禁得起質疑，不能假設一定是如此。</p>
+<h3>有心人士與不當的推力</h3>
+<p>《經濟學人》（<em>Economist</em>）的編輯在一篇文章中對自由家長制基本上抱持同情的態度，他們提出下列忠告：「談自由總有過猶不及的危險，我們也就有謹慎的理由。畢竟政治人物都很擅長利用公眾的選擇，操弄公眾的決定，已達到所屬政黨的目的。我們如何譨避免利益良善的計劃被遊說團體、只圖私利者，以及各式各樣的好事者狹持？」</p>
+<p>美國最高法院法官布蘭迪斯（Louos Brandeis）鼓吹：「陽光是最佳的殺菌劑。」民主政府和威權體制一樣都應該讓陽光普照。</p>
+<h3>犯錯的權利</h3>
+<p>針對判斷力不足的民眾，在過程中設置一些警告標示應該沒有害處。就好比滑雪場會對新手與中級滑雪者提出警告：「如果你不是專家，絕對不要嘗試這條路徑。」</p>
+<h3>論處罰、再分配與選擇</h3>
+<p>真正熱情的自由意志主義派還有一把寶劍尚未出鞘——他們關切的是自由與選擇權而不是社會福利，因此他們認為強制選擇優於提供推力。他們至多可以認同提供必要的資訊幫助人們做出明智的選擇，但最後還是要讓人們自己去選擇：絕不能運用推力！（瑞典要民眾自行投資組合、器官捐贈不提供預設選項）。</p>
+<p>⋯⋯當人們（自由且自願）抗拒選擇時，鼓吹自由的人士實在沒有理由強迫人們做選擇。假設你請服務生推薦是佐餐的酒，但他請你自己選擇，你恐怕不會太高興吧！</p>
+<p>⋯⋯強迫人們做出選擇未必明智，想要保持客觀也未必都能做到。</p>
+<h3>設定界線與公開原則</h3>
+<p>潛意識廣告（subliminal advertising）可視為一種自由家長制嗎？畢竟這些訊息指示引導人們做選擇，卻沒有代其決定⋯⋯試試只要潛意識廣告能達到我們希望的目的，我們就應該擁抱？公民營機構的這類操作手法應如何設限？一般人反對自由家長制以及某些推力的一個理由是唯恐手段太陰險——政府可操作人民朝一定方向走，同時提供公務員絕佳的操作工具。</p>
+<br>
+<p>哲學家羅爾斯（John Rawls）所說的公開原則（publicity principle, 2007）。簡而言之，一項政策若政府無法或不願對民眾公開辯護，則依據公開原則，政府不能採取該策略。</p>
+<ul>
+<li>政策本身或背後的邏輯被揭露，可能會引發讓人難堪甚至更糟糕的後果。</li>
+<li>若政府實施它無法公開辯護的政策，就等於不尊重人民，只是把人民當作操作的工具。</li>
+</ul>
+<p>理論上，潛意識廣告似乎與公開原則衝突⋯⋯但如果預先告知呢？如果政府公開宣佈要利用潛意識廣告打擊暴力犯罪、酗酒、逃漏稅呢？公開宣示是否就可以了？我們通常認為不可以——這類操作手法之所以無法讓人接受，正因為它看不見，也就無法監督。</p>
+<h3>中立</h3>
+<p>當面臨棘手的選擇、使用推力者掌握專業知識、個別的偏好差異不大或很容易評估時，我們比較可能提供有助益的推力。</p>
+<p>當然我們必須留意使用推力的人是否有能力不足或自利交易（self-dealing）的問題。</p>
+<h3>為什麼止於自由家長制</h3>
+<p>「不對稱家長制」（asymmetric paternalism）最主要的原則是：政策的設計應該要幫助社會上最不具判斷力的人，同時讓最具判斷力的人負擔的成本減至最低。</p>
+<br>
+<p>不對稱家長制也主張「冷卻期」的規定。理由是消費者在熱頭上往往做出考慮欠周或目光短淺的決定，基本上這是反映出對人類自制力的懷疑。（例如：買賣三天內反悔）</p>
+<ul>
+<li>人們不常做這種決定，因而欠缺經驗</li>
+<li>人們在做這種決定時往往情緒高昂</li>
+</ul>
+<br>
+<p>職業安全與健康方面的法律通常會比不對稱家長制更強烈——亦即法律直接禁止，但無疑會有些人因此受害。法律不會允許勞工放棄安全的工作環境已交換較高的薪水，即使具判斷力又有知識的人可能願意這麼做。</p>
+<h2>真正的第三條路</h2>
+<ul>
+<li>推力無所不在</li>
+<li>自由家長制並非矛盾詞</li>
+</ul>
+<br>
+<br>15:T76b7,
+## 一般人與經濟人
+
+- 偏見與謬誤
+- 如何抗拒誘惑？
+- 從眾心理
+- 我們何時需要推力？
+- 選擇設計
+
+## 金錢——投資、儲蓄與借貸
+
+- 「明日存更多」計畫
+- 天真的投資人
+- 信用市場
+
+## 推力如何讓社會更美好
+
+- 社會安全制度應該民營化嗎？——以瑞典為例
+- 問題重重的處方藥計畫
+- 如何提高器官捐贈率？
+- 拯救地球
+- 婚姻民營化
+
+## 延伸運用與反對意見
+
+- 12種推力
+- 反對意見
+- 真正的第三條路
+
+<br>
+
+<br>
+
+## 偏見與謬誤
+
+### 我們思考的方式——兩種系統
+
+專家認為人類的思考方式主要可分為兩種：一種是直覺、不假思索的，另一種是思考、理性的。第一種為自動系統（Automatic System），第二種稱為省思系統（Reflective System）。
+
+<br>
+
+本書的一個主要目的是探討如何讓世上眾多的荷馬．辛普森（以及潛藏在我們心中荷馬）過得更愉快、更安全。如果人們可以倚賴自動系統而不致惹上嚴重的麻煩，一定可以活得更輕鬆、更愉快、更長壽。
+
+<br>
+
+### 經驗法則
+
+經驗法則可以很有用，但也可能引發一貫的偏見。
+
+<br>
+
+⋯⋯三種捷思法（Heuristics）或經驗法則——定錨（anchoring）、可得性（availability）、代表性（representativeness）——及其相關的偏見。
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">定錨</mark>**
+
+你先找出一個定錨——役及你之到的數字，然後朝你認為適當的方向調整。聽起來似乎沒什麼問題，會發生偏差通常是因為調整的幅度不夠。
+
+定錨具有輕推的功能，在特定情況下，我們可以用非常不明確的方式提議你從某個點開始思考，從而影響你選擇的數字。
+
+<br>
+
+<mark style="background:rgba(223,22,0,0.094);color:inherit">**可得性**</mark>
+
+地震剛發生時經常能帶動地震保單熱賣，但隨著記憶逐漸消退，熱潮也穩定下降。
+
+<br>
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">代表性</mark>**
+
+範例：
+
+- 琳達關切社會正義，因此猜測「積極參加女性運動的銀行員」機率高於「銀行員」。
+- 多數籃球迷相信，一個球員若剛進一球（進許多球更好），再進球的機率較大（hot hand）。
+- 德軍轟炸飛彈落點，並非沒打中的地方因此是德國間諜的藏身之處。
+
+<br>
+
+### 樂觀與過度自信
+
+不實際的樂觀是普遍的人性，多數社會類屬（social categories）的多數人都有此特性。
+
+只要提醒人們注意負面的事件，他們就不會那麼樂觀了。
+
+<br>
+
+### 得與失
+
+失去A的痛苦大約比得到A的快樂高出一倍。
+
+嫌惡損失的心裡會讓人產生惰性，亦即強烈地想要保有目前擁有的東西⋯⋯促使我們維持現狀，即使狀況改變才真正對我們有利。
+
+### 維持現狀的偏見
+
+造成維持現狀偏見的一個原因是心不在焉。很多人會採取「無所謂」捷思法，一個很好的例子是看電視的延續習慣⋯⋯人們既有嫌惡損失心理的特性，又常未加深思做出選擇，這表示某亦選項若被設定為「預設值」，很容易就能強占市場大餅。**預設選項因此成為很強大的推力。**
+
+<br>
+
+### 框架
+
+「如果你不使用節能方法，每年會損失350美元」比「省下」角度更能有效促進節能。
+
+剛進入危險彎曲路段時，駕駛人會看到路面出現降低速度的警語，接著是一連串的白色條紋。該條文並未提供多少觸覺上資訊（那不是減速丘），只是傳遞視覺的訊息。剛開始條紋的距離很平均，到了最危險的路段時，條紋變得密集起來。
+
+<br>
+
+<br>
+
+## 如何抗拒誘惑？
+
+### 誘惑
+
+要瞭解自制的問題，我們可以想像一個人的內在同時包含兩個半自主的我：一個審慎有遠見的「計畫者」，一個是短視的「行動者」。你可以把計畫者想成省思系統的代言人，或隱藏在內心的史巴克；行動者則深受自動系統的影響，或者說是每個人心中的荷馬．辛普森。
+
+<br>
+
+### 不用心的選擇
+
+大盤子與大包裝就是會讓人吃下更多，這是一種選擇設計，也是一種推力。
+
+<br>
+
+當自制的問題與無心的選擇加在一起，結果就是一連串負面的結果。數百萬美國人明知抽菸有害身體健康還是繼續抽菸，很重要的一點是，絕大多數癮君子都表示想戒菸⋯⋯很多人一直沒有參加公司的退休計畫。
+
+<br>
+
+### 自制策略
+
+日光節約時間是比較有趣的例子（很多地方稱為夏令時間）。調查顯示很多人支持這個措施，覺得白天「多出」一小時很不錯。當然，每一天的白晝時間是固定的，將時鐘往前撥一個小時根本不會讓白晝真的延長，只不過是將時間的名稱改變了——將「六點」稱為「七點」——如此卻可發揮推力讓我們提早一個小時醒來。
+
+<br>
+
+曾風行一時的一種獨特金融服務——聖誕儲蓄俱樂部（Christmas savings club）——就是一個有趣的例子。俱樂部的典型運作方式是這樣的：11月時（感恩節前後），客戶到銀行開戶，同意一年內每週存入固定金額（如10美元），中間不可以領出來，期滿領出時正好趕上聖誕節購物季。這類帳戶利息通常接近零。
+
+<br>
+
+### 心理帳戶
+
+人們獲得意外之財時比較可能衝動大買奢侈品，但若是慢慢存下來的錢則往往捨不得花，縱使那些存下來的錢完全閒置著。
+
+<br>
+
+⋯⋯將這些錢指定為「娛樂費」。他可以用這筆錢買時髦的新腳踏車或一箱上好的美酒，但絕對不能拿來修屋頂。<br>
+
+<br>
+
+## 從眾心理
+
+### 和別人一樣
+
+⋯⋯不難明白為什麼有很多團體會落入「集體保守主義」（collective conservatism）的窠臼：即使時移勢轉，需要新的做法才能適應，人們往往還是會堅持既有的模式。一種做法（如打領帶）一旦變成習慣變很可能延續下去，即使已經沒有存在的理由。有些傳統可以延續很久，獲得許多人的支持或至少默認，其實最初只是一小撮人甚至一個人稍微輕推的結果。當然，如果可以證明某種做法會造成嚴重的問題，人們還是可能改變；但若無法確知有害，人們可能就會繼續原來的做法。
+
+<br>
+
+<br>
+
+別人不像你想的那麼注意你。
+
+<br>
+
+### 文化變遷、政治變遷與不可預測性
+
+多數歌曲紅不紅與最早下載者的選擇很有關係。
+
+⋯⋯目前當紅的歌手，可能與數十名甚至數百名名不見經傳但同樣有才華的人難分軒輊。我們還可以繼續推斷下去。目前在職的多數州長，可能與數十名甚至數百名仕途不順的政治人物不相上下。
+
+<br>
+
+### 利用社會推力進行選擇設計
+
+<mark style="background:rgba(223,22,0,0.094);color:inherit">**從眾與納稅**</mark>
+
+明尼蘇達州政府的一項實驗變很有效地促成了行為的改變。他們提供四種資訊給四組納稅人：第一組被告知他們的稅金用於教育、警政、消防等有益的事；第二組被威脅若不繳稅要如何處罰；第三組被告知對報稅有任何不清楚的地方如何求助；<mark style="color:rgba(207,81,72,1);background:none">**第四組被告知超過九成的明尼蘇達人已依法報稅。**</mark>
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">維護化石木</mark>**
+
+「請不要將公園裡的化石木帶回家，共同維護公園的自然狀態。」
+
+<mark style="background:rgba(223,22,0,0.094);color:inherit">**微笑、皺眉與節能**</mark>
+
+每一戶都被告知他們前幾週的能源使用量，另外還有居住地區的家戶平均用量。這些訊息對居民的行為產生了驚人的影響，其後數週，用量高於平均值的人明顯減少用量，用量低於平均值的人則明顯增加用量。後者稱為反彈效果（boomerang effect）⋯⋯**如果你要輕推人們朝社會認可的方向發展，絕對不要透露他們目前的行為優於社會規範**。
+
+<br>
+
+高用戶若拿到不開心的表情符號，下次減量幅度會更大⋯⋯低用量戶拿到開心的表情符號時，反彈效果便完全消失了！如果他們只是被告知用量低於平均值，他們會覺得還有增加用量的「空間」。
+
+<br>
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">促發</mark>**
+
+當人們被問到是否準備去做某事時，最後的行為表現很可能與其回答一致。（mere-measurement effect）。
+
+<br>
+
+人們對陌生人的判斷，會因為自己正在喝冰咖啡或熱咖啡而不同！喝冰咖啡的人比喝熱咖啡的人更容易覺得別人自私、不合群、冷漠。這種影響同樣是在意識層之下進行的。
+
+<br>
+
+<br>
+
+## 我們何時需要推力？
+
+### 棘手的選擇
+
+<mark style="background:rgba(223,22,0,0.094);color:inherit">**先享受後付代價**</mark>
+
+自制力最可能受到考驗的情況是做了選擇之後要隔一段時間才能看到後果。
+
+一種極端的例子或可稱為「投資財」（investment goods），如運動、使用牙線、節食等。
+
+另一個極端的例子可稱為「罪惡財」（sinful goods）：抽菸、喝酒、超大巧克力甜甜圈等。
+
+<mark style="background:rgba(223,22,0,0.094);color:inherit">**困難度**</mark>
+
+選對貸款恐怕比選對吐司更需要旁人的協助
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">頻率</mark>**
+
+少見、艱難的選擇很適合運用推力
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">反饋</mark>**
+
+一個人除非特別去做實驗，否則可能永遠無法知道走一條不熟悉的路會通往哪裡。費時較久的事物也很少提供反饋。
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">瞭解你的喜惡</mark>**
+
+如果人們無法將面對的選擇轉化為即將發生的體驗，就比較難做出明確的決定。
+
+### 市場機制——毀譽參半
+
+假設一支手機售價200美元，第一年免費保固。但業者提供一個條件：付20美元可以多保固一年。兩年後消費者也差不多要計畫買新手機了。假設手機第二年損壞的機率是1%，那麼平均而言，這個延長保固的條件帶改消費者的利益是2美元。但業者提出的價格卻是20美元——這筆錢包含給保險公司的正常利潤，以及給銷售員的抽頭（呃，應該說佣金）。
+
+<br>
+
+<br>
+
+## 選擇設計
+
+NUDGES(i<mark style="background:rgba(223,22,0,0.094);color:inherit">N</mark>centives(誘因), <mark style="background:rgba(223,22,0,0.094);color:inherit">U</mark>nderstand mappings(了解對應關係), <mark style="background:rgba(223,22,0,0.094);color:inherit">D</mark>efault(預設值), <mark style="background:rgba(223,22,0,0.094);color:inherit">G</mark>ive feedback(提供反饋), <mark style="background:rgba(223,22,0,0.094);color:inherit">E</mark>xpect error(預期錯誤), <mark style="background:rgba(223,22,0,0.094);color:inherit">S</mark>tructure complex choices(安排複雜的選擇))
+
+**預設值——鋪一條阻力最小的路**
+
+多數軟體在安裝上都採用提供協助的預設值
+
+**預期錯誤**
+
+「完成後的錯誤」（postcompletion error）：當你完成主要任務後，經常會忘了與先前的步驟相關的事。
+
+你必須取回提款卡才能拿到現金（forcing function）
+
+柴油的油管比較大
+
+倫敦市政府在很多轉角處的人行道設立「看右邊！」的標示。
+
+**提供反饋**
+
+快門聲
+
+**了解「對應」關係——從選擇到結果**
+
+店家提供的是大家都很熟悉的口味，像是香草、巧克力、草莓，多數人大概都可以準確預測選擇之後能獲得怎樣的消費經驗。我們稱這種選擇與效益的關係為「對應」。
+
+**複雜的選擇**
+
+「消去化」（elimination by aspects），先決定哪一項特點最重要，建立一個門檻，將未達標準的一律去除
+
+**誘因**
+
+立即顯示成本的恆溫器又必然比（溫和）調高電價更有助於減少用電量。
+
+<br>
+
+<br>
+
+## 「明日存更多」計畫
+
+確定給付制（defined-benefit）：都在同一家公司的人
+
+確定提撥制（defined contribution plan）：換工作帶著走
+
+<br>
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">加入與否——輕推人們加入</mark>**
+
+英國有些確定給付計畫根本不需要員工出錢，全部由雇主提撥，只不過員工必須主動去加入。我們分析25種確定給付計畫發現，符合資格的員工只有半數（51%）登記！這等於是公司開支票給你，而你卻沒有去兌現。
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">自動儲蓄</mark>**
+
+改自動加入制⋯⋯不想加入的人必須以文字說明。事實證明這個方法能有效提高美國確定提撥制的登記率。
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">強制選擇與簡化措施</mark>**
+
+除了自動加入制之外，另一種做法是要求每個員工都必須決定是否要加入。當勞工就業取得資格時，可要求他必須在加入或不加入擇一打勾才能領薪水。
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">選擇提撥率</mark>**
+
+員工要參與退休計畫時，通常要選定提撥薪資的某個百分比。
+
+另一個常見的原則是提撥到足以獲得雇主完全相對提撥的程度。例如員工若提撥6%，可獲得雇主完全相對提撥，很多員工便選擇6%。如果員工有這種現象，雇主要鼓勵員工儲蓄，不妨改變相對提撥的規定。例如從6%以內相對提撥50%，改為10%以內相對提撥30%。
+
+**<mark style="background:rgba(223,22,0,0.094);color:inherit">「明日存更多」</mark>**
+
+有些人厭惡看到薪水縮水，因此改成「每次加薪時，將儲蓄率提高3%」，而非直接調高5%&gt;
+
+<br>
+
+<br>
+
+## 天真的投資人
+
+一種計畫提供的股票基金越多，人們投資在股票的資金比重越高
+
+<br>
+
+⋯⋯例如有一種計畫提供三種生活型態基金以及另外六種基金（指數型、成長型、債券型），研究發現參與者的行為很有趣，選擇保守型生活型態基金的人只投入31%的基金，其餘的分散到其他基金。但因為其他基金以投資股票為主，總計它放在股票的比重高達77%。這當然應該稱為積極型而非保守行，但這些投資人可能不自知。
+
+<br>
+
+<br>
+
+## 信用市場
+
+RECAP(Record, Evaluate, Compare Alternative Prices)
+
+<br>
+
+<br>
+
+## 社會安全制度應該民營化嗎？—以瑞典為例
+
+關於預設基金有兩點值得探討。第一，投資組合應該包含哪些標的？第二，政府的立場為何——是鼓勵民中選擇，或希望民眾不要選擇，或其他？以下列出其中幾種可能的選擇：
+
+- 參與者沒有選擇：唯一的選擇就是預設基金 （不符合自由家長制）
+- 提供預設基金，但希望民眾不要選擇
+- **提供預設基金，且鼓勵民眾選擇（自選後來逐漸降低，廣告少）**
+- 提供預設基金。但未鼓勵民眾選擇，也沒有希望民眾不要選擇
+- 強制選擇。沒有提供預設基金；參與者必須自選，否則等於棄權（太嚴苛了吧！）
+
+<br>
+
+自選組合的報酬率，一部份是選擇國內股票占比高（home bias）而較預設基金偏低。
+
+<br>
+
+<br>
+
+## 問題重重的處方藥計畫
+
+### 處方藥保險的設計
+
+1. 處方藥保險是自發參加的計畫，加入之後才能受益。先前納入醫療補助計畫（Medicaid）的人必須從另外的次級民間計畫中做選擇，這些都是符合一定門檻的最便宜、最基本的計畫（2007, 5~20個不等）。任何人若未積極做選擇，就會被隨機納入其中一個計畫。
+1. 合乎資格的老人如果沒有加入，也沒有參加其他民間計畫，延遲的每個月都會被扣款。
+1. 每一州提供的計畫個不相同，多數州提供50至60種之間。自法律實施以來，持續增加中。
+1. 第一次加入吉安，政府推出4億美元的宣傳活動，鼓勵民眾選擇適合自己的計畫⋯⋯許多公司也自己打廣告。
+1. 給付範圍始於患者需要的第一種處方藥，當患者用掉一定金額後便停止，等回復另一個低點之後再重新開始。媒體通常將這個空檔戲稱為「甜甜圈洞」。
+
+**老人必須從太多複雜的計畫裡做選擇，也難怪他們無法提供業者正確的訊號**
+
+<br>
+
+<br>
+
+### 極弱勢者的隨機預設選項
+
+這麼低的轉換率有兩種可能的解釋。擁護這套計畫的人最喜歡的是第一種選擇——因未大家都沒有問題，因此不必轉換，我們有各式各樣的計畫可以處理不同的健康狀況，老年人也都選擇了最符合需求的計畫⋯⋯如果參與者是一般人，則第二種解釋比較說得通：很少人轉換計畫是惰性與維持現狀的偏見使然。
+
+一個方法是比較自選計畫與政府隨機為其指派計畫的人，我們當然不能假定後者被指派的就是最適合的計畫。事實是，這兩種的轉換率都很低，足證第二種解釋才對。
+
+### 對使用者不夠友善
+
+藥物名稱難記
+
+處方藥計畫不斷在更新藥價
+
+<br>
+
+### 民眾的選擇能力堪慮
+
+經濟學家麥法登曾做過這方面的評估實驗，研究團提供合理的機會讓老年人可以做出明確的選擇，老年人不須擔憂個人用藥在哪些藥局才買得到或事先授權的問題⋯⋯為了讓選擇工作更簡化，他們設置不必考量個人的經濟狀況，因為四種計畫的給付金額都一樣，唯一的差別是用要支出增加時提供不同程度的保障⋯⋯**研究發現，近三分之二的人未能選出個人支出最少的計畫。**
+
+<br>
+
+### 可能的推力
+
+- 智慧型指派緬因州依據當事人三個月內的處方藥使用紀錄，評選出達到政府給付標準的十種計畫。凡是目前所採取的計畫給付用藥不到80%的人自動移轉（但當事人仍保有取消移轉的權利）。另一群參與者則是以信件告知有更適合他們的計畫，建議與相關單位洽詢詳情。
+- RECAP
+
+<br>
+
+<br>
+
+## 如何提高器官捐贈率？
+
+### 明確同意制
+
+民眾必須採取具體行動表明願意捐贈。顯然有很多有意願的人沒有採取這些行動。
+
+### 認定同意制
+
+自由家長制的基本精神是讓人們在實現自由意志時只需付出極低的代價；可能的話，最好不用付出任何代價。從某種意義來說，認定同意似與明確同意相反，但兩者其實有個很重要的共同點——不任同捐贈者都必需登記才能選擇退出。
+
+明確同意（預設不同意）？認定同意（預設同意）？中立模式？
+
+認定同意與中立模式遠高於明確同意方式。
+
+<br>
+
+<br>
+
+## 拯救地球
+
+### 更好的誘因
+
+- 課徵溫室氣體排放稅
+- 總量控制與交易制度（cap-and-trade）
+
+### 反饋與資訊
+
+除了提供適當的價格機制（或等待政治人物鼓起勇氣提高價格），還應採取其他推力，以政治上較容易被接受的方式解決問題。
+
+一個很重要且非常符合自由意志主義的方法是：透過資訊的揭露改善消費者獲得反饋的方式。這種做法不但能讓市場與政府的效率提高，所費的成本也比議會偏好的命令與控制更低。
+
+一個很成功的資訊揭露法案，是緊急計畫及公眾資訊法（Emergency Planning and Community Right to Know Act），於1986年烏克蘭發生車諾比（Chernobyl）核子反應爐事故之後通過。這原本是溫和不具爭議的方案，設計的目的並不是要達到任何環保的效果，而是作為一種紀錄的方法，協助環保局掌握情勢。⋯⋯其中的資訊揭露規定——毒物排放資料庫（Toxic Release Inventory）的建立——可能是所有環境法規中明顯最成功的例子。
+
+⋯⋯法規規定企業或個人必須向政府報告他們儲存或是出了多少潛在危險的化學物質。
+
+⋯⋯這向法案並未強制要求任何行為改變，卻發揮了極大的效果，促使全美毒物排放大量減少。
+
+<br>
+
+<br>
+
+## 婚姻民營化
+
+從歷史發展來看，官方婚姻制的一個主要功能並非限制人們進入婚姻，而是管控離開婚姻——讓人很難放棄對彼此的承諾。
+
+⋯⋯婚姻的民營化很值得推行——亦即應容許宗教或其他民間機自辦，但要遵循預設規則，也不得違背法律。我們主張政府應廢除現有的「婚姻制」，改而仰賴公民伴侶制。如果宗教組織要將「婚姻」限制在異性戀者之間，當然沒有問題；如果他們要對離婚（即「婚姻」終止）設限，也悉聽尊便。這麼做的優點是可促進各種實驗——增近個人與宗教組織的自由，同時減少當前許多不必要，甚至不堪的激烈爭辯。
+
+<br>
+
+<br>
+
+## 12種推力
+
+1. 「明日捐更多」計畫人們的省思系統想要捐錢，但自動系統卻沒有去做。基本概念是詢問人們是否願意在不久後開始小額捐款給選定的慈善機構，然後承諾每年增加捐款（若將增加的幅度與加薪幅度連結恐怕不太實際）。
+1. 慈善簽帳卡與捐款抵稅由銀行發行的特殊簽帳卡，只能付給慈善機構。有了慈善機構，所有捐款都可以從一般帳戶扣帳⋯⋯這份對帳單甚至可以直接寄給國稅局，政府就可以自動替你扣稅。
+1. 自動報稅（Automatic Tax Return）任何人只要未使用列舉扣除，且沒有任何未報稅的收入（如小費），就會收到一份已填好的報稅單。納稅人只要簽名後寄出，就完成報稅（更理想的狀況是上國稅局的安全網站，簽名後按鍵送出）。
+1. Stikk.com若未能達成目標，那筆錢變捐給慈善機構。另一個作法是加入團體金錢約定，大家拿錢出來，最後平分給達成目標的人。（比較強硬、不懷好意但可能更有效的方法，是將錢指定給當事人最討厭的組織——如反對的正黨，或敵對的球迷俱樂部）
+1. 自然戒菸將買菸的錢存入。半年後，客戶驗尿以證明最近確實沒有抽菸。試驗通過便可將錢領回，否則銀河會關閉帳戶，將錢捐給慈善機構。
+1. 機車安全帽⋯⋯一派強硬的家長制擁護者強調這種行為很危險，應該禁止；另一派大力擁護自由放任主義（laissez-faire），堅持政府應該讓人民自己決定。專欄作家提爾尼提出一種類似推力的建議（2006），既可保障安全又不妨礙自由。其基本概念是不想戴安全帽的人必須取得特出的駕照，他必須額外上課才能取得此駕照，另外還要提供保險證明。
+1. 自發戒賭過去十年來，已有幾個州（包括伊利諾、印第安納、密蘇里）立法讓賭徒自願列入黑名單⋯⋯基本概念是認為自制力薄弱的人很清楚自己的問題，希望別人能幫助他的省思系統控制自動系統。
+1. 注定健康計畫只要你在某一週到健身房運動，或是讓你的孩子參加足球隊，或接受血壓檢查且結果正常，都可以獲得「健康幣」，健康幣可以用來購買飛機票、訂飯店、訂雜誌、買電子產品，透過這種方式將推力融入健康保險，鼓勵人們追求健康的生活。
+1. 一天一元未成年懷孕是一個嚴重的問題，且生下一個孩子之後，往往會在一、兩年內再度懷孕。現在有幾個城市進行「一天一元」的實驗，讓已經育有一子的少女，在沒有懷孕的每一天都可以得到一美元。
+1. 空調過濾器：實用的警示紅燈在顯著的地方安裝警示紅燈，提醒人們該更換了。
+1. 防咬指甲油和二硫龍有人希望改掉咬指甲的壞習慣，便可購買Mavala Stop或Orly No Bite苦味指甲油。另一個極端的例子是二硫龍（Disulfiram），專治酒鬼，也是運用同樣的概念。二硫龍讓人才開始喝酒就吐，還會感到宿醉，對於一些慢性酗酒的人，將二硫龍列入治療計畫能達到強大的效果。
+1. 禮貌守門員一種禮貌守門員系統，可精準判斷你將寄出的電郵是否充滿怒氣，並提醒你：「警告：這似乎是一封不太禮貌的信，你真的確定要寄出嗎？」
+
+## 反對意見
+
+### 滑坡理論
+
+滑坡理論有避重就輕之嫌，因為這種論點並未正面回答我們的建議本身是否值得採行⋯⋯如果我們的政策不高明，直接提出批評才比較有建設性，而非訴諸假設性的滑坡理論。如果我們的建議有價值，那就讓我們攜手前進，盡力在滑溜的坡道撒上止滑的沙子吧（如果真的很擔憂的話）。
+
+我們的自由意志主義立場，要求的是低成本的選擇退出制（opt-out），應該可以讓看似滑溜的坡道不至於太陡峭。只要有心自主行動的人能輕易避開家長制的干預，反對家長制的人所批評的風險就不會太高。
+
+很多時候某種形式的推力無法避免，要求政府袖手不管根本沒有意義。正如建築物必然是某種設計的結果，任何選擇也必然不脫選擇的背景。不論公私領域的選擇設計師總要做點什麼⋯⋯人生常會出現讓人意想不到的問題——包括投資、租車、信用卡合約、抵押貸款、能源的使用等等，公司機構都需要一套規則來決定問題出現時如何處理。有時候你以為沒有規則，那是因為規則不言自明，以致不被任何人視為規則，單其實還是存在的。當然這個社會上也有不太合理的規則。
+
+<br>
+
+⋯⋯滑坡論者的說法彷彿政府可以不存在——彷彿所有作為基礎的預設值都是天上掉下來的，這是很大的謬誤。當然，目前存在的預設值或許最能促進人們的整體利益，但這必須禁得起質疑，不能假設一定是如此。
+
+### 有心人士與不當的推力
+
+《經濟學人》（*Economist*）的編輯在一篇文章中對自由家長制基本上抱持同情的態度，他們提出下列忠告：「談自由總有過猶不及的危險，我們也就有謹慎的理由。畢竟政治人物都很擅長利用公眾的選擇，操弄公眾的決定，已達到所屬政黨的目的。我們如何譨避免利益良善的計劃被遊說團體、只圖私利者，以及各式各樣的好事者狹持？」
+
+美國最高法院法官布蘭迪斯（Louos Brandeis）鼓吹：「陽光是最佳的殺菌劑。」民主政府和威權體制一樣都應該讓陽光普照。
+
+### 犯錯的權利
+
+針對判斷力不足的民眾，在過程中設置一些警告標示應該沒有害處。就好比滑雪場會對新手與中級滑雪者提出警告：「如果你不是專家，絕對不要嘗試這條路徑。」
+
+### 論處罰、再分配與選擇
+
+真正熱情的自由意志主義派還有一把寶劍尚未出鞘——他們關切的是自由與選擇權而不是社會福利，因此他們認為強制選擇優於提供推力。他們至多可以認同提供必要的資訊幫助人們做出明智的選擇，但最後還是要讓人們自己去選擇：絕不能運用推力！（瑞典要民眾自行投資組合、器官捐贈不提供預設選項）。
+
+⋯⋯當人們（自由且自願）抗拒選擇時，鼓吹自由的人士實在沒有理由強迫人們做選擇。假設你請服務生推薦是佐餐的酒，但他請你自己選擇，你恐怕不會太高興吧！
+
+⋯⋯強迫人們做出選擇未必明智，想要保持客觀也未必都能做到。
+
+### 設定界線與公開原則
+
+潛意識廣告（subliminal advertising）可視為一種自由家長制嗎？畢竟這些訊息指示引導人們做選擇，卻沒有代其決定⋯⋯試試只要潛意識廣告能達到我們希望的目的，我們就應該擁抱？公民營機構的這類操作手法應如何設限？一般人反對自由家長制以及某些推力的一個理由是唯恐手段太陰險——政府可操作人民朝一定方向走，同時提供公務員絕佳的操作工具。
+
+<br>
+
+哲學家羅爾斯（John Rawls）所說的公開原則（publicity principle, 2007）。簡而言之，一項政策若政府無法或不願對民眾公開辯護，則依據公開原則，政府不能採取該策略。
+
+- 政策本身或背後的邏輯被揭露，可能會引發讓人難堪甚至更糟糕的後果。
+- 若政府實施它無法公開辯護的政策，就等於不尊重人民，只是把人民當作操作的工具。
+
+理論上，潛意識廣告似乎與公開原則衝突⋯⋯但如果預先告知呢？如果政府公開宣佈要利用潛意識廣告打擊暴力犯罪、酗酒、逃漏稅呢？公開宣示是否就可以了？我們通常認為不可以——這類操作手法之所以無法讓人接受，正因為它看不見，也就無法監督。
+
+### 中立
+
+當面臨棘手的選擇、使用推力者掌握專業知識、個別的偏好差異不大或很容易評估時，我們比較可能提供有助益的推力。
+
+當然我們必須留意使用推力的人是否有能力不足或自利交易（self-dealing）的問題。
+
+### 為什麼止於自由家長制
+
+「不對稱家長制」（asymmetric paternalism）最主要的原則是：政策的設計應該要幫助社會上最不具判斷力的人，同時讓最具判斷力的人負擔的成本減至最低。
+
+<br>
+
+不對稱家長制也主張「冷卻期」的規定。理由是消費者在熱頭上往往做出考慮欠周或目光短淺的決定，基本上這是反映出對人類自制力的懷疑。（例如：買賣三天內反悔）
+
+- 人們不常做這種決定，因而欠缺經驗
+- 人們在做這種決定時往往情緒高昂
+
+<br>
+
+職業安全與健康方面的法律通常會比不對稱家長制更強烈——亦即法律直接禁止，但無疑會有些人因此受害。法律不會允許勞工放棄安全的工作環境已交換較高的薪水，即使具判斷力又有知識的人可能願意這麼做。
+
+## 真正的第三條路
+
+- 推力無所不在
+- 自由家長制並非矛盾詞
+
+<br>
+
+<br>
+16:T9f20,LS0tCnRpdGxlOiAi5o6o5YqbIgpkYXRlOiAyMDI0LTA5LTExVDIwOjQ2OjAwCnRhZ3M6IFtib29rLCBiZWhhdmlvcmFsLWVjb25vbWljcywgcHN5Y2hvbG9neV0KZGVzY3JpcHRpb246ICLoroDjgIrmjqjlipvjgIvnmoTnq6Dnr4DnrYboqJjoiIfph43pu57mkZjpjITjgIIiCi0tLQoKIyMg5LiA6Iis5Lq66IiH57aT5r+f5Lq6CgotIOWBj+imi+iIh+isrOiqpAotIOWmguS9leaKl+aLkuiqmOaDke+8nwotIOW+nuecvuW/g+eQhgotIOaIkeWAkeS9leaZgumcgOimgeaOqOWKm++8nwotIOmBuOaTh+ioreioiAoKIyMg6YeR6Yyi4oCU4oCU5oqV6LOH44CB5YSy6JOE6IiH5YCf6LK4CgotIOOAjOaYjuaXpeWtmOabtOWkmuOAjeioiOeVqwotIOWkqeecn+eahOaKleizh+S6ugotIOS/oeeUqOW4guWgtAoKIyMg5o6o5Yqb5aaC5L2V6K6T56S+5pyD5pu0576O5aW9CgotIOekvuacg+WuieWFqOWItuW6puaHieipsuawkeeHn+WMluWXju+8n+KAlOKAlOS7peeRnuWFuOeCuuS+iwotIOWVj+mhjOmHjemHjeeahOiZleaWueiXpeioiOeVqwotIOWmguS9leaPkOmrmOWZqOWumOaNkOi0iOeOh++8nwotIOaLr+aVkeWcsOeQgwotIOWpmuWnu+awkeeHn+WMlgoKIyMg5bu25Ly46YGL55So6IiH5Y+N5bCN5oSP6KaLCgotIDEy56iu5o6o5YqbCi0g5Y+N5bCN5oSP6KaLCi0g55yf5q2j55qE56ys5LiJ5qKd6LevCgo8YnI+Cgo8YnI+CgojIyDlgY/opovoiIforKzoqqQKCiMjIyDmiJHlgJHmgJ3ogIPnmoTmlrnlvI/igJTigJTlhannqK7ns7vntbEKCuWwiOWutuiqjeeCuuS6uumhnueahOaAneiAg+aWueW8j+S4u+imgeWPr+WIhueCuuWFqeeoru+8muS4gOeoruaYr+ebtOimuuOAgeS4jeWBh+aAnee0oueahO+8jOWPpuS4gOeoruaYr+aAneiAg+OAgeeQhuaAp+eahOOAguesrOS4gOeorueCuuiHquWLleezu+e1se+8iEF1dG9tYXRpYyBTeXN0ZW3vvInvvIznrKzkuoznqK7nqLHngrrnnIHmgJ3ns7vntbHvvIhSZWZsZWN0aXZlIFN5c3Rlbe+8ieOAggoKPGJyPgoK5pys5pu455qE5LiA5YCL5Li76KaB55uu55qE5piv5o6i6KiO5aaC5L2V6K6T5LiW5LiK55y+5aSa55qE6I236aas77yO6L6b5pmu5qOu77yI5Lul5Y+K5r2b6JeP5Zyo5oiR5YCR5b+D5Lit6I236aas77yJ6YGO5b6X5pu05oSJ5b+r44CB5pu05a6J5YWo44CC5aaC5p6c5Lq65YCR5Y+v5Lul5YCa6LO06Ieq5YuV57O757Wx6ICM5LiN6Ie05oO55LiK5Zq06YeN55qE6bq754Wp77yM5LiA5a6a5Y+v5Lul5rS75b6X5pu06LyV6ayG44CB5pu05oSJ5b+r44CB5pu06ZW35aO944CCCgo8YnI+CgojIyMg57aT6amX5rOV5YmHCgrntpPpqZfms5XliYflj6/ku6XlvojmnInnlKjvvIzkvYbkuZ/lj6/og73lvJXnmbzkuIDosqvnmoTlgY/opovjgIIKCjxicj4KCuKLr+KLr+S4ieeoruaNt+aAneazle+8iEhldXJpc3RpY3PvvInmiJbntpPpqZfms5XliYfigJTigJTlrprpjKjvvIhhbmNob3JpbmfvvInjgIHlj6/lvpfmgKfvvIhhdmFpbGFiaWxpdHnvvInjgIHku6PooajmgKfvvIhyZXByZXNlbnRhdGl2ZW5lc3PvvInigJTigJTlj4rlhbbnm7jpl5znmoTlgY/opovjgIIKCioqPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+5a6a6YyoPC9tYXJrPioqCgrkvaDlhYjmib7lh7rkuIDlgIvlrprpjKjigJTigJTlvbnlj4rkvaDkuYvliLDnmoTmlbjlrZfvvIznhLblvozmnJ3kvaDoqo3ngrrpgannlbbnmoTmlrnlkJHoqr/mlbTjgILogb3otbfkvobkvLzkuY7mspLku4DpurzllY/poYzvvIzmnIPnmbznlJ/lgY/lt67pgJrluLjmmK/lm6Dngrroqr/mlbTnmoTluYXluqbkuI3lpKDjgIIKCuWumumMqOWFt+aciei8leaOqOeahOWKn+iDve+8jOWcqOeJueWumuaDheazgeS4i++8jOaIkeWAkeWPr+S7peeUqOmdnuW4uOS4jeaYjueiuueahOaWueW8j+aPkOitsOS9oOW+nuafkOWAi+m7numWi+Wni+aAneiAg++8jOW+nuiAjOW9semfv+S9oOmBuOaTh+eahOaVuOWtl+OAggoKPGJyPgoKPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+Kirlj6/lvpfmgKcqKjwvbWFyaz4KCuWcsOmch+WJm+eZvOeUn+aZgue2k+W4uOiDveW4tuWLleWcsOmch+S/neWWrueGseizo++8jOS9humaqOiRl+iomOaGtumAkOa8uOa2iOmAgO+8jOeGsea9ruS5n+epqeWumuS4i+mZjeOAggoKPGJyPgoKKio8bWFyayBzdHlsZT0iYmFja2dyb3VuZDpyZ2JhKDIyMywyMiwwLDAuMDk0KTtjb2xvcjppbmhlcml0Ij7ku6PooajmgKc8L21hcms+KioKCuevhOS+i++8mgoKLSDnkLPpgZTpl5zliIfnpL7mnIPmraPnvqnvvIzlm6DmraTnjJzmuKzjgIznqY3mpbXlj4PliqDlpbPmgKfpgYvli5XnmoTpioDooYzlk6HjgI3mqZ/njofpq5jmlrzjgIzpioDooYzlk6HjgI3jgIIKLSDlpJrmlbjnsYPnkIPov7fnm7jkv6HvvIzkuIDlgIvnkIPlk6Hoi6XliZvpgLLkuIDnkIPvvIjpgLLoqLHlpJrnkIPmm7Tlpb3vvInvvIzlho3pgLLnkIPnmoTmqZ/njofovIPlpKfvvIhob3QgaGFuZO+8ieOAggotIOW+t+i7jei9n+eCuOmjm+W9iOiQvem7nu+8jOS4pumdnuaykuaJk+S4reeahOWcsOaWueWboOatpOaYr+W+t+Wci+mWk+irnOeahOiXj+i6q+S5i+iZleOAggoKPGJyPgoKIyMjIOaoguingOiIh+mBjuW6puiHquS/oQoK5LiN5a+m6Zqb55qE5qiC6KeA5piv5pmu6YGN55qE5Lq65oCn77yM5aSa5pW456S+5pyD6aGe5bGs77yIc29jaWFsIGNhdGVnb3JpZXPvvInnmoTlpJrmlbjkurrpg73mnInmraTnibnmgKfjgIIKCuWPquimgeaPkOmGkuS6uuWAkeazqOaEj+iyoOmdoueahOS6i+S7tu+8jOS7luWAkeWwseS4jeacg+mCo+m6vOaoguingOS6huOAggoKPGJyPgoKIyMjIOW+l+iIh+WksQoK5aSx5Y67QeeahOeXm+iLpuWkp+e0hOavlOW+l+WIsEHnmoTlv6vmqILpq5jlh7rkuIDlgI3jgIIKCuWrjOaDoeaQjeWkseeahOW/g+ijoeacg+iuk+S6uueUoueUn+aDsOaAp++8jOS6puWNs+W8t+eDiOWcsOaDs+imgeS/neacieebruWJjeaTgeacieeahOadseilv+KLr+KLr+S/g+S9v+aIkeWAkee2reaMgeePvueLgO+8jOWNs+S9v+eLgOazgeaUueiuiuaJjeecn+ato+WwjeaIkeWAkeacieWIqeOAggoKIyMjIOe2reaMgeePvueLgOeahOWBj+imiwoK6YCg5oiQ57at5oyB54++54uA5YGP6KaL55qE5LiA5YCL5Y6f5Zug5piv5b+D5LiN5Zyo54SJ44CC5b6I5aSa5Lq65pyD5o6h5Y+W44CM54Sh5omA6KyC44CN5o235oCd5rOV77yM5LiA5YCL5b6I5aW955qE5L6L5a2Q5piv55yL6Zu76KaW55qE5bu257qM57+S5oWj4ouv4ouv5Lq65YCR5pei5pyJ5auM5oOh5pCN5aSx5b+D55CG55qE54m55oCn77yM5Y+I5bi45pyq5Yqg5rex5oCd5YGa5Ye66YG45pOH77yM6YCZ6KGo56S65p+Q5Lqm6YG46aCF6Iul6KKr6Kit5a6a54K644CM6aCQ6Kit5YC844CN77yM5b6I5a655piT5bCx6IO95by35Y2g5biC5aC05aSn6aSF44CCKirpoJDoqK3pgbjpoIXlm6DmraTmiJDngrrlvojlvLflpKfnmoTmjqjlipvjgIIqKgoKPGJyPgoKIyMjIOahhuaetgoK44CM5aaC5p6c5L2g5LiN5L2/55So56+A6IO95pa55rOV77yM5q+P5bm05pyD5pCN5aSxMzUw576O5YWD44CN5q+U44CM55yB5LiL44CN6KeS5bqm5pu06IO95pyJ5pWI5L+D6YCy56+A6IO944CCCgrliZvpgLLlhaXljbHpmqrlvY7mm7Lot6/mrrXmmYLvvIzpp5Xpp5vkurrmnIPnnIvliLDot6/pnaLlh7rnj77pmY3kvY7pgJ/luqbnmoToraboqp7vvIzmjqXokZfmmK/kuIDpgKPkuLLnmoTnmb3oibLmop3ntIvjgILoqbLmop3mlofkuKbmnKrmj5DkvpvlpJrlsJHop7joprrkuIros4foqIrvvIjpgqPkuI3mmK/muJvpgJ/kuJjvvInvvIzlj6rmmK/lgrPpgZ7oppboprrnmoToqIrmga/jgILliZvplovlp4vmop3ntIvnmoTot53pm6LlvojlubPlnYfvvIzliLDkuobmnIDljbHpmqrnmoTot6/mrrXmmYLvvIzmop3ntIvororlvpflr4bpm4botbfkvobjgIIKCjxicj4KCjxicj4KCiMjIOWmguS9leaKl+aLkuiqmOaDke+8nwoKIyMjIOiqmOaDkQoK6KaB556t6Kej6Ieq5Yi255qE5ZWP6aGM77yM5oiR5YCR5Y+v5Lul5oOz5YOP5LiA5YCL5Lq655qE5YWn5Zyo5ZCM5pmC5YyF5ZCr5YWp5YCL5Y2K6Ieq5Li755qE5oiR77ya5LiA5YCL5a+p5oWO5pyJ6YGg6KaL55qE44CM6KiI55Wr6ICF44CN77yM5LiA5YCL5piv55+t6KaW55qE44CM6KGM5YuV6ICF44CN44CC5L2g5Y+v5Lul5oqK6KiI55Wr6ICF5oOz5oiQ55yB5oCd57O757Wx55qE5Luj6KiA5Lq677yM5oiW6Zqx6JeP5Zyo5YWn5b+D55qE5Y+y5be05YWL77yb6KGM5YuV6ICF5YmH5rex5Y+X6Ieq5YuV57O757Wx55qE5b2x6Z+/77yM5oiW6ICF6Kqq5piv5q+P5YCL5Lq65b+D5Lit55qE6I236aas77yO6L6b5pmu5qOu44CCCgo8YnI+CgojIyMg5LiN55So5b+D55qE6YG45pOHCgrlpKfnm6TlrZDoiIflpKfljIXoo53lsLHmmK/mnIPorpPkurrlkIPkuIvmm7TlpJrvvIzpgJnmmK/kuIDnqK7pgbjmk4foqK3oqIjvvIzkuZ/mmK/kuIDnqK7mjqjlipvjgIIKCjxicj4KCueVtuiHquWItueahOWVj+mhjOiIh+eEoeW/g+eahOmBuOaTh+WKoOWcqOS4gOi1t++8jOe1kOaenOWwseaYr+S4gOmAo+S4suiyoOmdoueahOe1kOaenOOAguaVuOeZvuiQrOe+juWci+S6uuaYjuefpeaKveiPuOacieWus+i6q+mrlOWBpeW6t+mChOaYr+e5vOe6jOaKveiPuO+8jOW+iOmHjeimgeeahOS4gOm7nuaYr++8jOe1leWkp+WkmuaVuOeZruWQm+WtkOmDveihqOekuuaDs+aIkuiPuOKLr+KLr+W+iOWkmuS6uuS4gOebtOaykuacieWPg+WKoOWFrOWPuOeahOmAgOS8keioiOeVq+OAggoKPGJyPgoKIyMjIOiHquWItuetlueVpQoK5pel5YWJ56+A57SE5pmC6ZaT5piv5q+U6LyD5pyJ6Laj55qE5L6L5a2Q77yI5b6I5aSa5Zyw5pa556ix54K65aSP5Luk5pmC6ZaT77yJ44CC6Kq/5p+l6aGv56S65b6I5aSa5Lq65pSv5oyB6YCZ5YCL5o6q5pa977yM6Ka65b6X55m95aSp44CM5aSa5Ye644CN5LiA5bCP5pmC5b6I5LiN6Yyv44CC55W254S277yM5q+P5LiA5aSp55qE55m95pmd5pmC6ZaT5piv5Zu65a6a55qE77yM5bCH5pmC6ZCY5b6A5YmN5pKl5LiA5YCL5bCP5pmC5qC55pys5LiN5pyD6K6T55m95pmd55yf55qE5bu26ZW377yM5Y+q5LiN6YGO5piv5bCH5pmC6ZaT55qE5ZCN56ix5pS56K6K5LqG4oCU4oCU5bCH44CM5YWt6bue44CN56ix54K644CM5LiD6bue44CN4oCU4oCU5aaC5q2k5Y275Y+v55m85o+u5o6o5Yqb6K6T5oiR5YCR5o+Q5pep5LiA5YCL5bCP5pmC6YaS5L6G44CCCgo8YnI+Cgrmm77poqjooYzkuIDmmYLnmoTkuIDnqK7njajnibnph5Hono3mnI3li5nigJTigJTogZboqpXlhLLok4Tkv7HmqILpg6jvvIhDaHJpc3RtYXMgc2F2aW5ncyBjbHVi77yJ4oCU4oCU5bCx5piv5LiA5YCL5pyJ6Laj55qE5L6L5a2Q44CC5L+x5qiC6YOo55qE5YW45Z6L6YGL5L2c5pa55byP5piv6YCZ5qij55qE77yaMTHmnIjmmYLvvIjmhJ/mgannr4DliY3lvozvvInvvIzlrqLmiLbliLDpioDooYzplovmiLbvvIzlkIzmhI/kuIDlubTlhafmr4/pgLHlrZjlhaXlm7rlrprph5HpoY3vvIjlpoIxMOe+juWFg++8ie+8jOS4remWk+S4jeWPr+S7pemgmOWHuuS+hu+8jOacn+a7v+mgmOWHuuaZguato+Wlvei2leS4iuiBluiqleevgOizvOeJqeWto+OAgumAmemhnuW4s+aItuWIqeaBr+mAmuW4uOaOpei/kembtuOAggoKPGJyPgoKIyMjIOW/g+eQhuW4s+aItgoK5Lq65YCR542y5b6X5oSP5aSW5LmL6LKh5pmC5q+U6LyD5Y+v6IO96KGd5YuV5aSn6LK35aWi5L6I5ZOB77yM5L2G6Iul5piv5oWi5oWi5a2Y5LiL5L6G55qE6Yyi5YmH5b6A5b6A5o2o5LiN5b6X6Iqx77yM57ix5L2/6YKj5Lqb5a2Y5LiL5L6G55qE6Yyi5a6M5YWo6ZaS572u6JGX44CCCgo8YnI+Cgrii6/ii6/lsIfpgJnkupvpjKLmjIflrprngrrjgIzlqJvmqILosrvjgI3jgILku5blj6/ku6XnlKjpgJnnrYbpjKLosrfmmYLpq6bnmoTmlrDohbPouI/ou4rmiJbkuIDnrrHkuIrlpb3nmoTnvo7phZLvvIzkvYbntZXlsI3kuI3og73mi7/kvobkv67lsYvpoILjgII8YnI+Cgo8YnI+CgojIyDlvp7nnL7lv4PnkIYKCiMjIyDlkozliKXkurrkuIDmqKMKCuKLr+KLr+S4jembo+aYjueZveeCuuS7gOm6vOacieW+iOWkmuWcmOmrlOacg+iQveWFpeOAjOmbhumrlOS/neWuiOS4u+e+qeOAje+8iGNvbGxlY3RpdmUgY29uc2VydmF0aXNt77yJ55qE56qg6Ie877ya5Y2z5L2/5pmC56e75Yui6L2J77yM6ZyA6KaB5paw55qE5YGa5rOV5omN6IO96YGp5oeJ77yM5Lq65YCR5b6A5b6A6YKE5piv5pyD5aCF5oyB5pei5pyJ55qE5qih5byP44CC5LiA56iu5YGa5rOV77yI5aaC5omT6aCY5bi277yJ5LiA5pem6K6K5oiQ57+S5oWj6K6K5b6I5Y+v6IO95bu257qM5LiL5Y6777yM5Y2z5L2/5bey57aT5rKS5pyJ5a2Y5Zyo55qE55CG55Sx44CC5pyJ5Lqb5YKz57Wx5Y+v5Lul5bu257qM5b6I5LmF77yM542y5b6X6Kix5aSa5Lq655qE5pSv5oyB5oiW6Iez5bCR6buY6KqN77yM5YW25a+m5pyA5Yid5Y+q5piv5LiA5bCP5pKu5Lq655Sa6Iez5LiA5YCL5Lq656iN5b6u6LyV5o6o55qE57WQ5p6c44CC55W254S277yM5aaC5p6c5Y+v5Lul6K2J5piO5p+Q56iu5YGa5rOV5pyD6YCg5oiQ5Zq06YeN55qE5ZWP6aGM77yM5Lq65YCR6YKE5piv5Y+v6IO95pS56K6K77yb5L2G6Iul54Sh5rOV56K655+l5pyJ5a6z77yM5Lq65YCR5Y+v6IO95bCx5pyD57m857qM5Y6f5L6G55qE5YGa5rOV44CCCgo8YnI+Cgo8YnI+CgrliKXkurrkuI3lg4/kvaDmg7PnmoTpgqPpurzms6jmhI/kvaDjgIIKCjxicj4KCiMjIyDmlofljJbororpgbfjgIHmlL/msrvororpgbfoiIfkuI3lj6/poJDmuKzmgKcKCuWkmuaVuOatjOabsue0heS4jee0heiIh+acgOaXqeS4i+i8ieiAheeahOmBuOaTh+W+iOaciemXnOS/guOAggoK4ouv4ouv55uu5YmN55W257SF55qE5q2M5omL77yM5Y+v6IO96IiH5pW45Y2B5ZCN55Sa6Iez5pW455m+5ZCN5ZCN5LiN6KaL57aT5YKz5L2G5ZCM5qij5pyJ5omN6I+v55qE5Lq66Zuj5YiG6LuS6LyK44CC5oiR5YCR6YKE5Y+v5Lul57m857qM5o6o5pa35LiL5Y6744CC55uu5YmN5Zyo6IG355qE5aSa5pW45bee6ZW377yM5Y+v6IO96IiH5pW45Y2B5ZCN55Sa6Iez5pW455m+5ZCN5LuV6YCU5LiN6aCG55qE5pS/5rK75Lq654mp5LiN55u45LiK5LiL44CCCgo8YnI+CgojIyMg5Yip55So56S+5pyD5o6o5Yqb6YCy6KGM6YG45pOH6Kit6KiICgo8bWFyayBzdHlsZT0iYmFja2dyb3VuZDpyZ2JhKDIyMywyMiwwLDAuMDk0KTtjb2xvcjppbmhlcml0Ij4qKuW+nuecvuiIh+e0jeeohSoqPC9tYXJrPgoK5piO5bC86JiH6YGU5bee5pS/5bqc55qE5LiA6aCF5a+m6amX6K6K5b6I5pyJ5pWI5Zyw5L+D5oiQ5LqG6KGM54K655qE5pS56K6K44CC5LuW5YCR5o+Q5L6b5Zub56iu6LOH6KiK57Wm5Zub57WE57SN56iF5Lq677ya56ys5LiA57WE6KKr5ZGK55+l5LuW5YCR55qE56iF6YeR55So5pa85pWZ6IKy44CB6K2m5pS/44CB5raI6Ziy562J5pyJ55uK55qE5LqL77yb56ys5LqM57WE6KKr5aiB6ISF6Iul5LiN57mz56iF6KaB5aaC5L2V6JmV572w77yb56ys5LiJ57WE6KKr5ZGK55+l5bCN5aCx56iF5pyJ5Lu75L2V5LiN5riF5qWa55qE5Zyw5pa55aaC5L2V5rGC5Yqp77ybPG1hcmsgc3R5bGU9ImNvbG9yOnJnYmEoMjA3LDgxLDcyLDEpO2JhY2tncm91bmQ6bm9uZSI+KirnrKzlm5vntYTooqvlkYrnn6XotoXpgY7kuZ3miJDnmoTmmI7lsLzomIfpgZTkurrlt7Lkvp3ms5XloLHnqIXjgIIqKjwvbWFyaz4KCioqPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+57at6K235YyW55+z5pyoPC9tYXJrPioqCgrjgIzoq4vkuI3opoHlsIflhazlnJLoo6HnmoTljJbnn7PmnKjluLblm57lrrbvvIzlhbHlkIzntq3orbflhazlnJLnmoToh6rnhLbni4DmhYvjgILjgI0KCjxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPioq5b6u56yR44CB55q655yJ6IiH56+A6IO9Kio8L21hcms+Cgrmr4/kuIDmiLbpg73ooqvlkYrnn6Xku5blgJHliY3lub7pgLHnmoTog73mupDkvb/nlKjph4/vvIzlj6blpJbpgoTmnInlsYXkvY/lnLDljYDnmoTlrrbmiLblubPlnYfnlKjph4/jgILpgJnkupvoqIrmga/lsI3lsYXmsJHnmoTooYzngrrnlKLnlJ/kuobpqZrkurrnmoTlvbHpn7/vvIzlhbblvozmlbjpgLHvvIznlKjph4/pq5jmlrzlubPlnYflgLznmoTkurrmmI7poa/muJvlsJHnlKjph4/vvIznlKjph4/kvY7mlrzlubPlnYflgLznmoTkurrliYfmmI7poa/lop7liqDnlKjph4/jgILlvozogIXnqLHngrrlj43lvYjmlYjmnpzvvIhib29tZXJhbmcgZWZmZWN077yJ4ouv4ouvKirlpoLmnpzkvaDopoHovJXmjqjkurrlgJHmnJ3npL7mnIPoqo3lj6/nmoTmlrnlkJHnmbzlsZXvvIzntZXlsI3kuI3opoHpgI/pnLLku5blgJHnm67liY3nmoTooYzngrrlhKrmlrznpL7mnIPopo/nr4QqKuOAggoKPGJyPgoK6auY55So5oi26Iul5ou/5Yiw5LiN6ZaL5b+D55qE6KGo5oOF56ym6Jmf77yM5LiL5qyh5rib6YeP5bmF5bqm5pyD5pu05aSn4ouv4ouv5L2O55So6YeP5oi25ou/5Yiw6ZaL5b+D55qE6KGo5oOF56ym6Jmf5pmC77yM5Y+N5b2I5pWI5p6c5L6/5a6M5YWo5raI5aSx5LqG77yB5aaC5p6c5LuW5YCR5Y+q5piv6KKr5ZGK55+l55So6YeP5L2O5pa85bmz5Z2H5YC877yM5LuW5YCR5pyD6Ka65b6X6YKE5pyJ5aKe5Yqg55So6YeP55qE44CM56m66ZaT44CN44CCCgo8YnI+CgoqKjxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPuS/g+eZvDwvbWFyaz4qKgoK55W25Lq65YCR6KKr5ZWP5Yiw5piv5ZCm5rqW5YKZ5Y675YGa5p+Q5LqL5pmC77yM5pyA5b6M55qE6KGM54K66KGo54++5b6I5Y+v6IO96IiH5YW25Zue562U5LiA6Ie044CC77yIbWVyZS1tZWFzdXJlbWVudCBlZmZlY3TvvInjgIIKCjxicj4KCuS6uuWAkeWwjemZjOeUn+S6uueahOWIpOaWt++8jOacg+WboOeCuuiHquW3seato+WcqOWWneWGsOWSluWVoeaIlueGseWSluWVoeiAjOS4jeWQjO+8geWWneWGsOWSluWVoeeahOS6uuavlOWWneeGseWSluWVoeeahOS6uuabtOWuueaYk+imuuW+l+WIpeS6uuiHquengeOAgeS4jeWQiOe+pOOAgeWGt+a8oOOAgumAmeeoruW9semfv+WQjOaoo+aYr+WcqOaEj+itmOWxpOS5i+S4i+mAsuihjOeahOOAggoKPGJyPgoKPGJyPgoKIyMg5oiR5YCR5L2V5pmC6ZyA6KaB5o6o5Yqb77yfCgojIyMg5qOY5omL55qE6YG45pOHCgo8bWFyayBzdHlsZT0iYmFja2dyb3VuZDpyZ2JhKDIyMywyMiwwLDAuMDk0KTtjb2xvcjppbmhlcml0Ij4qKuWFiOS6q+WPl+W+jOS7mOS7o+WDuSoqPC9tYXJrPgoK6Ieq5Yi25Yqb5pyA5Y+v6IO95Y+X5Yiw6ICD6amX55qE5oOF5rOB5piv5YGa5LqG6YG45pOH5LmL5b6M6KaB6ZqU5LiA5q615pmC6ZaT5omN6IO955yL5Yiw5b6M5p6c44CCCgrkuIDnqK7mpbXnq6/nmoTkvovlrZDmiJblj6/nqLHngrrjgIzmipXos4fosqHjgI3vvIhpbnZlc3RtZW50IGdvb2Rz77yJ77yM5aaC6YGL5YuV44CB5L2/55So54mZ57ea44CB56+A6aOf562J44CCCgrlj6bkuIDlgIvmpbXnq6/nmoTkvovlrZDlj6/nqLHngrrjgIznvarmg6HosqHjgI3vvIhzaW5mdWwgZ29vZHPvvInvvJrmir3oj7jjgIHllp3phZLjgIHotoXlpKflt6flhYvlipvnlJznlJzlnIjnrYnjgIIKCjxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPioq5Zuw6Zuj5bqmKio8L21hcms+CgrpgbjlsI3osrjmrL7mgZDmgJXmr5TpgbjlsI3lkJDlj7jmm7TpnIDopoHml4HkurrnmoTljZTliqkKCioqPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+6aC7546HPC9tYXJrPioqCgrlsJHopovjgIHoibHpm6PnmoTpgbjmk4flvojpganlkIjpgYvnlKjmjqjlipsKCioqPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+5Y+N6aWLPC9tYXJrPioqCgrkuIDlgIvkurrpmaTpnZ7nibnliKXljrvlgZrlr6bpqZfvvIzlkKbliYflj6/og73msLjpgaDnhKHms5Xnn6XpgZPotbDkuIDmop3kuI3nhp/mgonnmoTot6/mnIPpgJrlvoDlk6roo6HjgILosrvmmYLovIPkuYXnmoTkuovniankuZ/lvojlsJHmj5Dkvpvlj43ppYvjgIIKCioqPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+556t6Kej5L2g55qE5Zac5oOhPC9tYXJrPioqCgrlpoLmnpzkurrlgJHnhKHms5XlsIfpnaLlsI3nmoTpgbjmk4fovYnljJbngrrljbPlsIfnmbznlJ/nmoTpq5TpqZfvvIzlsLHmr5TovIPpm6PlgZrlh7rmmI7norrnmoTmsbrlrprjgIIKCiMjIyDluILloLTmqZ/liLbigJTigJTmr4Dorb3lj4PljYoKCuWBh+ioreS4gOaUr+aJi+apn+WUruWDuTIwMOe+juWFg++8jOesrOS4gOW5tOWFjeiyu+S/neWbuuOAguS9hualreiAheaPkOS+m+S4gOWAi+aineS7tu+8muS7mDIw576O5YWD5Y+v5Lul5aSa5L+d5Zu65LiA5bm044CC5YWp5bm05b6M5raI6LK76ICF5Lmf5beu5LiN5aSa6KaB6KiI55Wr6LK35paw5omL5qmf5LqG44CC5YGH6Kit5omL5qmf56ys5LqM5bm05pCN5aOe55qE5qmf546H5pivMSXvvIzpgqPpurzlubPlnYfogIzoqIDvvIzpgJnlgIvlu7bplbfkv53lm7rnmoTmop3ku7bluLbmlLnmtojosrvogIXnmoTliKnnm4rmmK8y576O5YWD44CC5L2G5qWt6ICF5o+Q5Ye655qE5YO55qC85Y275pivMjDnvo7lhYPigJTigJTpgJnnrYbpjKLljIXlkKvntabkv53pmqrlhazlj7jnmoTmraPluLjliKnmvaTvvIzku6Xlj4rntabpirfllK7lk6HnmoTmir3poK3vvIjlkYPvvIzmh4noqbLoqqrkvaPph5HvvInjgIIKCjxicj4KCjxicj4KCiMjIOmBuOaTh+ioreioiAoKTlVER0VTKGk8bWFyayBzdHlsZT0iYmFja2dyb3VuZDpyZ2JhKDIyMywyMiwwLDAuMDk0KTtjb2xvcjppbmhlcml0Ij5OPC9tYXJrPmNlbnRpdmVzKOiqmOWboCksIDxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPlU8L21hcms+bmRlcnN0YW5kIG1hcHBpbmdzKOS6huino+WwjeaHiemXnOS/giksIDxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPkQ8L21hcms+ZWZhdWx0KOmgkOioreWAvCksIDxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPkc8L21hcms+aXZlIGZlZWRiYWNrKOaPkOS+m+WPjemliyksIDxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPkU8L21hcms+eHBlY3QgZXJyb3Io6aCQ5pyf6Yyv6KqkKSwgPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+UzwvbWFyaz50cnVjdHVyZSBjb21wbGV4IGNob2ljZXMo5a6J5o6S6KSH6Zuc55qE6YG45pOHKSkKCioq6aCQ6Kit5YC84oCU4oCU6Yuq5LiA5qKd6Zi75Yqb5pyA5bCP55qE6LevKioKCuWkmuaVuOi7n+mrlOWcqOWuieijneS4iumDveaOoeeUqOaPkOS+m+WNlOWKqeeahOmgkOioreWAvAoKKirpoJDmnJ/pjK/oqqQqKgoK44CM5a6M5oiQ5b6M55qE6Yyv6Kqk44CN77yIcG9zdGNvbXBsZXRpb24gZXJyb3LvvInvvJrnlbbkvaDlrozmiJDkuLvopoHku7vli5nlvozvvIzntpPluLjmnIPlv5jkuoboiIflhYjliY3nmoTmraXpqZ/nm7jpl5znmoTkuovjgIIKCuS9oOW/hemgiOWPluWbnuaPkOasvuWNoeaJjeiDveaLv+WIsOePvumHke+8iGZvcmNpbmcgZnVuY3Rpb27vvIkKCuaftOayueeahOayueeuoeavlOi8g+WkpwoK5YCr5pWm5biC5pS/5bqc5Zyo5b6I5aSa6L2J6KeS6JmV55qE5Lq66KGM6YGT6Kit56uL44CM55yL5Y+z6YKK77yB44CN55qE5qiZ56S644CCCgoqKuaPkOS+m+WPjemliyoqCgrlv6vploDogbIKCioq5LqG6Kej44CM5bCN5oeJ44CN6Zec5L+C4oCU4oCU5b6e6YG45pOH5Yiw57WQ5p6cKioKCuW6l+WutuaPkOS+m+eahOaYr+Wkp+WutumDveW+iOeGn+aCieeahOWPo+WRs++8jOWDj+aYr+mmmeiNieOAgeW3p+WFi+WKm+OAgeiNieiOk++8jOWkmuaVuOS6uuWkp+amgumDveWPr+S7pea6lueiuumgkOa4rOmBuOaTh+S5i+W+jOiDveeNsuW+l+aAjuaoo+eahOa2iOiyu+e2k+mpl+OAguaIkeWAkeeosemAmeeorumBuOaTh+iIh+aViOebiueahOmXnOS/gueCuuOAjOWwjeaHieOAjeOAggoKKiropIfpm5znmoTpgbjmk4cqKgoK44CM5raI5Y675YyW44CN77yIZWxpbWluYXRpb24gYnkgYXNwZWN0c++8ie+8jOWFiOaxuuWumuWTquS4gOmgheeJuem7nuacgOmHjeimge+8jOW7uueri+S4gOWAi+mWgOaqu++8jOWwh+acqumBlOaomea6lueahOS4gOW+i+WOu+mZpAoKKiroqpjlm6AqKgoK56uL5Y2z6aGv56S65oiQ5pys55qE5oGG5rqr5Zmo5Y+I5b+F54S25q+U77yI5rqr5ZKM77yJ6Kq/6auY6Zu75YO55pu05pyJ5Yqp5pa85rib5bCR55So6Zu76YeP44CCCgo8YnI+Cgo8YnI+CgojIyDjgIzmmI7ml6XlrZjmm7TlpJrjgI3oqIjnlasKCueiuuWumue1puS7mOWItu+8iGRlZmluZWQtYmVuZWZpdO+8ie+8mumDveWcqOWQjOS4gOWutuWFrOWPuOeahOS6ugoK56K65a6a5o+Q5pKl5Yi277yIZGVmaW5lZCBjb250cmlidXRpb24gcGxhbu+8ie+8muaPm+W3peS9nOW4tuiRl+i1sAoKPGJyPgoKKio8bWFyayBzdHlsZT0iYmFja2dyb3VuZDpyZ2JhKDIyMywyMiwwLDAuMDk0KTtjb2xvcjppbmhlcml0Ij7liqDlhaXoiIflkKbigJTigJTovJXmjqjkurrlgJHliqDlhaU8L21hcms+KioKCuiLseWci+acieS6m+eiuuWumue1puS7mOioiOeVq+agueacrOS4jemcgOimgeWToeW3peWHuumMou+8jOWFqOmDqOeUsembh+S4u+aPkOaSpe+8jOWPquS4jemBjuWToeW3peW/hemgiOS4u+WLleWOu+WKoOWFpeOAguaIkeWAkeWIhuaekDI156iu56K65a6a57Wm5LuY6KiI55Wr55m854++77yM56ym5ZCI6LOH5qC855qE5ZOh5bel5Y+q5pyJ5Y2K5pW477yINTEl77yJ55m76KiY77yB6YCZ562J5pa85piv5YWs5Y+46ZaL5pSv56Wo57Wm5L2g77yM6ICM5L2g5Y275rKS5pyJ5Y675YWM54++44CCCgoqKjxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPuiHquWLleWEsuiThDwvbWFyaz4qKgoK5pS56Ieq5YuV5Yqg5YWl5Yi24ouv4ouv5LiN5oOz5Yqg5YWl55qE5Lq65b+F6aCI5Lul5paH5a2X6Kqq5piO44CC5LqL5a+m6K2J5piO6YCZ5YCL5pa55rOV6IO95pyJ5pWI5o+Q6auY576O5ZyL56K65a6a5o+Q5pKl5Yi255qE55m76KiY546H44CCCgoqKjxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPuW8t+WItumBuOaTh+iIh+ewoeWMluaOquaWvTwvbWFyaz4qKgoK6Zmk5LqG6Ieq5YuV5Yqg5YWl5Yi25LmL5aSW77yM5Y+m5LiA56iu5YGa5rOV5piv6KaB5rGC5q+P5YCL5ZOh5bel6YO95b+F6aCI5rG65a6a5piv5ZCm6KaB5Yqg5YWl44CC55W25Yue5bel5bCx5qWt5Y+W5b6X6LOH5qC85pmC77yM5Y+v6KaB5rGC5LuW5b+F6aCI5Zyo5Yqg5YWl5oiW5LiN5Yqg5YWl5pOH5LiA5omT5Yu+5omN6IO96aCY6Jaq5rC044CCCgoqKjxtYXJrIHN0eWxlPSJiYWNrZ3JvdW5kOnJnYmEoMjIzLDIyLDAsMC4wOTQpO2NvbG9yOmluaGVyaXQiPumBuOaTh+aPkOaSpeeOhzwvbWFyaz4qKgoK5ZOh5bel6KaB5Y+D6IiH6YCA5LyR6KiI55Wr5pmC77yM6YCa5bi46KaB6YG45a6a5o+Q5pKl6Jaq6LOH55qE5p+Q5YCL55m+5YiG5q+U44CCCgrlj6bkuIDlgIvluLjopovnmoTljp/liYfmmK/mj5DmkqXliLDotrPku6XnjbLlvpfpm4fkuLvlrozlhajnm7jlsI3mj5DmkqXnmoTnqIvluqbjgILkvovlpoLlk6Hlt6Xoi6Xmj5DmkqU2Je+8jOWPr+eNsuW+l+mbh+S4u+WujOWFqOebuOWwjeaPkOaSpe+8jOW+iOWkmuWToeW3peS+v+mBuOaThzYl44CC5aaC5p6c5ZOh5bel5pyJ6YCZ56iu54++6LGh77yM6ZuH5Li76KaB6byT5Yu15ZOh5bel5YSy6JOE77yM5LiN5aao5pS56K6K55u45bCN5o+Q5pKl55qE6KaP5a6a44CC5L6L5aaC5b6eNiXku6Xlhafnm7jlsI3mj5DmkqU1MCXvvIzmlLnngroxMCXku6Xlhafnm7jlsI3mj5DmkqUzMCXjgIIKCioqPG1hcmsgc3R5bGU9ImJhY2tncm91bmQ6cmdiYSgyMjMsMjIsMCwwLjA5NCk7Y29sb3I6aW5oZXJpdCI+44CM5piO5pel5a2Y5pu05aSa44CNPC9tYXJrPioqCgrmnInkupvkurrljq3mg6HnnIvliLDolqrmsLTnuK7msLTvvIzlm6DmraTmlLnmiJDjgIzmr4/mrKHliqDolqrmmYLvvIzlsIflhLLok4Tnjofmj5Dpq5gzJeOAje+8jOiAjOmdnuebtOaOpeiqv+mrmDUlJmd0OwoKPGJyPgoKPGJyPgoKIyMg5aSp55yf55qE5oqV6LOH5Lq6CgrkuIDnqK7oqIjnlavmj5DkvpvnmoTogqHnpajln7rph5HotorlpJrvvIzkurrlgJHmipXos4flnKjogqHnpajnmoTos4fph5Hmr5Tph43otorpq5gKCjxicj4KCuKLr+KLr+S+i+WmguacieS4gOeoruioiOeVq+aPkOS+m+S4ieeorueUn+a0u+Wei+aFi+WfuumHkeS7peWPiuWPpuWkluWFreeoruWfuumHke+8iOaMh+aVuOWei+OAgeaIkOmVt+Wei+OAgeWCteWIuOWei++8ie+8jOeglOeptueZvOePvuWPg+iIh+iAheeahOihjOeCuuW+iOaciei2o++8jOmBuOaTh+S/neWuiOWei+eUn+a0u+Wei+aFi+WfuumHkeeahOS6uuWPquaKleWFpTMxJeeahOWfuumHke+8jOWFtumkmOeahOWIhuaVo+WIsOWFtuS7luWfuumHkeOAguS9huWboOeCuuWFtuS7luWfuumHkeS7peaKleizh+iCoeelqOeCuuS4u++8jOe4veioiOWug+aUvuWcqOiCoeelqOeahOavlOmHjemrmOmBlDc3JeOAgumAmeeVtueEtuaHieipsueoseeCuuepjealteWei+iAjOmdnuS/neWuiOihjO+8jOS9humAmeS6m+aKleizh+S6uuWPr+iDveS4jeiHquefpeOAggoKPGJyPgoKPGJyPgoKIyMg5L+h55So5biC5aC0CgpSRUNBUChSZWNvcmQsIEV2YWx1YXRlLCBDb21wYXJlIEFsdGVybmF0aXZlIFByaWNlcykKCjxicj4KCjxicj4KCiMjIOekvuacg+WuieWFqOWItuW6puaHieipsuawkeeHn+WMluWXju+8n+KAlOS7peeRnuWFuOeCuuS+iwoK6Zec5pa86aCQ6Kit5Z+66YeR5pyJ5YWp6bue5YC85b6X5o6i6KiO44CC56ys5LiA77yM5oqV6LOH57WE5ZCI5oeJ6Kmy5YyF5ZCr5ZOq5Lqb5qiZ55qE77yf56ys5LqM77yM5pS/5bqc55qE56uL5aC054K65L2V4oCU4oCU5piv6byT5Yu15rCR5Lit6YG45pOH77yM5oiW5biM5pyb5rCR55y+5LiN6KaB6YG45pOH77yM5oiW5YW25LuW77yf5Lul5LiL5YiX5Ye65YW25Lit5bm+56iu5Y+v6IO955qE6YG45pOH77yaCgotIOWPg+iIh+iAheaykuaciemBuOaTh++8muWUr+S4gOeahOmBuOaTh+WwseaYr+mgkOioreWfuumHkSDvvIjkuI3nrKblkIjoh6rnlLHlrrbplbfliLbvvIkKLSDmj5DkvpvpoJDoqK3ln7rph5HvvIzkvYbluIzmnJvmsJHnnL7kuI3opoHpgbjmk4cKLSAqKuaPkOS+m+mgkOioreWfuumHke+8jOS4lOm8k+WLteawkeecvumBuOaTh++8iOiHqumBuOW+jOS+humAkOa8uOmZjeS9ju+8jOW7o+WRiuWwke+8iSoqCi0g5o+Q5L6b6aCQ6Kit5Z+66YeR44CC5L2G5pyq6byT5Yu15rCR55y+6YG45pOH77yM5Lmf5rKS5pyJ5biM5pyb5rCR55y+5LiN6KaB6YG45pOHCi0g5by35Yi26YG45pOH44CC5rKS5pyJ5o+Q5L6b6aCQ6Kit5Z+66YeR77yb5Y+D6IiH6ICF5b+F6aCI6Ieq6YG477yM5ZCm5YmH562J5pa85qOE5qyK77yI5aSq5Zq06Iub5LqG5ZCn77yB77yJCgo8YnI+Cgroh6rpgbjntYTlkIjnmoTloLHphaznjofvvIzkuIDpg6jku73mmK/pgbjmk4flnIvlhafogqHnpajljaDmr5Tpq5jvvIhob21lIGJpYXPvvInogIzovIPpoJDoqK3ln7rph5HlgY/kvY7jgIIKCjxicj4KCjxicj4KCiMjIOWVj+mhjOmHjemHjeeahOiZleaWueiXpeioiOeVqwoKIyMjIOiZleaWueiXpeS/nemaqueahOioreioiAoKMS4g6JmV5pa56Jel5L+d6Zqq5piv6Ieq55m85Y+D5Yqg55qE6KiI55Wr77yM5Yqg5YWl5LmL5b6M5omN6IO95Y+X55uK44CC5YWI5YmN57SN5YWl6Yar55mC6KOc5Yqp6KiI55Wr77yITWVkaWNhaWTvvInnmoTkurrlv4XpoIjlvp7lj6blpJbnmoTmrKHntJrmsJHplpPoqIjnlavkuK3lgZrpgbjmk4fvvIzpgJnkupvpg73mmK/nrKblkIjkuIDlrprploDmqrvnmoTmnIDkvr/lrpzjgIHmnIDln7rmnKznmoToqIjnlavvvIgyMDA3LCA1fjIw5YCL5LiN562J77yJ44CC5Lu75L2V5Lq66Iul5pyq56mN5qW15YGa6YG45pOH77yM5bCx5pyD6KKr6Zqo5qmf57SN5YWl5YW25Lit5LiA5YCL6KiI55Wr44CCCjEuIOWQiOS5juizh+agvOeahOiAgeS6uuWmguaenOaykuacieWKoOWFpe+8jOS5n+aykuacieWPg+WKoOWFtuS7luawkemWk+ioiOeVq++8jOW7tumBsueahOavj+WAi+aciOmDveacg+iiq+aJo+asvuOAggoxLiDmr4/kuIDlt57mj5DkvpvnmoToqIjnlavlgIvkuI3nm7jlkIzvvIzlpJrmlbjlt57mj5Dkvps1MOiHszYw56iu5LmL6ZaT44CC6Ieq5rOV5b6L5a+m5pa95Lul5L6G77yM5oyB57qM5aKe5Yqg5Lit44CCCjEuIOesrOS4gOasoeWKoOWFpeWQieWuie+8jOaUv+W6nOaOqOWHujTlhITnvo7lhYPnmoTlrqPlgrPmtLvli5XvvIzpvJPli7XmsJHnnL7pgbjmk4fpganlkIjoh6rlt7HnmoToqIjnlavii6/ii6/oqLHlpJrlhazlj7jkuZ/oh6rlt7HmiZPlu6PlkYrjgIIKMS4g57Wm5LuY56+E5ZyN5aeL5pa85oKj6ICF6ZyA6KaB55qE56ys5LiA56iu6JmV5pa56Jel77yM55W25oKj6ICF55So5o6J5LiA5a6a6YeR6aGN5b6M5L6/5YGc5q2i77yM562J5Zue5b6p5Y+m5LiA5YCL5L2O6bue5LmL5b6M5YaN6YeN5paw6ZaL5aeL44CC5aqS6auU6YCa5bi45bCH6YCZ5YCL56m65qqU5oiy56ix54K644CM55Sc55Sc5ZyI5rSe44CN44CCCgoqKuiAgeS6uuW/hemgiOW+nuWkquWkmuikh+mbnOeahOioiOeVq+ijoeWBmumBuOaTh++8jOS5n+mbo+aAquS7luWAkeeEoeazleaPkOS+m+alreiAheato+eiuueahOioiuiZnyoqCgo8YnI+Cgo8YnI+CgojIyMg5qW15byx5Yui6ICF55qE6Zqo5qmf6aCQ6Kit6YG46aCFCgrpgJnpurzkvY7nmoTovYnmj5vnjofmnInlhannqK7lj6/og73nmoTop6Pph4vjgILmk4HorbfpgJnlpZfoqIjnlavnmoTkurrmnIDllpzmraHnmoTmmK/nrKzkuIDnqK7pgbjmk4figJTigJTlm6DmnKrlpKflrrbpg73mspLmnInllY/poYzvvIzlm6DmraTkuI3lv4XovYnmj5vvvIzmiJHlgJHmnInlkITlvI/lkITmqKPnmoToqIjnlavlj6/ku6XomZXnkIbkuI3lkIznmoTlgaXlurfni4Dms4HvvIzogIHlubTkurrkuZ/pg73pgbjmk4fkuobmnIDnrKblkIjpnIDmsYLnmoToqIjnlavii6/ii6/lpoLmnpzlj4PoiIfogIXmmK/kuIDoiKzkurrvvIzliYfnrKzkuoznqK7op6Pph4vmr5TovIPoqqrlvpfpgJrvvJrlvojlsJHkurrovYnmj5voqIjnlavmmK/mg7DmgKfoiIfntq3mjIHnj77ni4DnmoTlgY/opovkvb/nhLbjgIIKCuS4gOWAi+aWueazleaYr+avlOi8g+iHqumBuOioiOeVq+iIh+aUv+W6nOmaqOapn+eCuuWFtuaMh+a0vuioiOeVq+eahOS6uu+8jOaIkeWAkeeVtueEtuS4jeiDveWBh+WumuW+jOiAheiiq+aMh+a0vueahOWwseaYr+acgOmBqeWQiOeahOioiOeVq+OAguS6i+WvpuaYr++8jOmAmeWFqeeorueahOi9ieaPm+eOh+mDveW+iOS9ju+8jOi2s+itieesrOS6jOeoruino+mHi+aJjeWwjeOAggoKIyMjIOWwjeS9v+eUqOiAheS4jeWkoOWPi+WWhAoK6Jel54mp5ZCN56ix6Zuj6KiYCgromZXmlrnol6XoqIjnlavkuI3mlrflnKjmm7TmlrDol6Xlg7kKCjxicj4KCiMjIyDmsJHnnL7nmoTpgbjmk4fog73lipvloKrmha4KCue2k+a/n+WtuOWutum6peazleeZu+abvuWBmumBjumAmeaWuemdoueahOipleS8sOWvpumpl++8jOeglOeptuWcmOaPkOS+m+WQiOeQhueahOapn+acg+iuk+iAgeW5tOS6uuWPr+S7peWBmuWHuuaYjueiuueahOmBuOaTh++8jOiAgeW5tOS6uuS4jemgiOaTlOaGguWAi+S6uueUqOiXpeWcqOWTquS6m+iXpeWxgOaJjeiyt+W+l+WIsOaIluS6i+WFiOaOiOasiueahOWVj+mhjOKLr+KLr+eCuuS6huiuk+mBuOaTh+W3peS9nOabtOewoeWMlu+8jOS7luWAkeioree9ruS4jeW/heiAg+mHj+WAi+S6uueahOe2k+a/n+eLgOazge+8jOWboOeCuuWbm+eoruioiOeVq+eahOe1puS7mOmHkemhjemDveS4gOaoo++8jOWUr+S4gOeahOW3ruWIpeaYr+eUqOimgeaUr+WHuuWinuWKoOaZguaPkOS+m+S4jeWQjOeoi+W6pueahOS/nemanOKLr+KLryoq56CU56m255m854++77yM6L+R5LiJ5YiG5LmL5LqM55qE5Lq65pyq6IO96YG45Ye65YCL5Lq65pSv5Ye65pyA5bCR55qE6KiI55Wr44CCKioKCjxicj4KCiMjIyDlj6/og73nmoTmjqjlipsKCi0g5pm65oWn5Z6L5oyH5rS+57es5Zug5bee5L6d5pOa55W25LqL5Lq65LiJ5YCL5pyI5YWn55qE6JmV5pa56Jel5L2/55So57SA6YyE77yM6KmV6YG45Ye66YGU5Yiw5pS/5bqc57Wm5LuY5qiZ5rqW55qE5Y2B56iu6KiI55Wr44CC5Yeh5piv55uu5YmN5omA5o6h5Y+W55qE6KiI55Wr57Wm5LuY55So6Jel5LiN5YiwODAl55qE5Lq66Ieq5YuV56e76L2J77yI5L2G55W25LqL5Lq65LuN5L+d5pyJ5Y+W5raI56e76L2J55qE5qyK5Yip77yJ44CC5Y+m5LiA576k5Y+D6IiH6ICF5YmH5piv5Lul5L+h5Lu25ZGK55+l5pyJ5pu06YGp5ZCI5LuW5YCR55qE6KiI55Wr77yM5bu66K2w6IiH55u46Zec5Zau5L2N5rS96Kmi6Kmz5oOF44CCCi0gUkVDQVAKCjxicj4KCjxicj4KCiMjIOWmguS9leaPkOmrmOWZqOWumOaNkOi0iOeOh++8nwoKIyMjIOaYjueiuuWQjOaEj+WItgoK5rCR55y+5b+F6aCI5o6h5Y+W5YW36auU6KGM5YuV6KGo5piO6aGY5oSP5o2Q6LSI44CC6aGv54S25pyJ5b6I5aSa5pyJ5oSP6aGY55qE5Lq65rKS5pyJ5o6h5Y+W6YCZ5Lqb6KGM5YuV44CCCgojIyMg6KqN5a6a5ZCM5oSP5Yi2Cgroh6rnlLHlrrbplbfliLbnmoTln7rmnKznsr7npZ7mmK/orpPkurrlgJHlnKjlr6bnj77oh6rnlLHmhI/lv5fmmYLlj6rpnIDku5jlh7rmpbXkvY7nmoTku6Plg7nvvJvlj6/og73nmoToqbHvvIzmnIDlpb3kuI3nlKjku5jlh7rku7vkvZXku6Plg7njgILlvp7mn5DnqK7mhI/nvqnkvoboqqrvvIzoqo3lrprlkIzmhI/kvLzoiIfmmI7norrlkIzmhI/nm7jlj43vvIzkvYblhanogIXlhbblr6bmnInlgIvlvojph43opoHnmoTlhbHlkIzpu57igJTigJTkuI3ku7vlkIzmjZDotIjogIXpg73lv4XpnIDnmbvoqJjmiY3og73pgbjmk4fpgIDlh7rjgIIKCuaYjueiuuWQjOaEj++8iOmgkOioreS4jeWQjOaEj++8ie+8n+iqjeWumuWQjOaEj++8iOmgkOioreWQjOaEj++8ie+8n+S4reeri+aooeW8j++8nwoK6KqN5a6a5ZCM5oSP6IiH5Lit56uL5qih5byP6YGg6auY5pa85piO56K65ZCM5oSP5pa55byP44CCCgo8YnI+Cgo8YnI+CgojIyDmi6/mlZHlnLDnkIMKCiMjIyDmm7Tlpb3nmoToqpjlm6AKCi0g6Kqy5b615rqr5a6k5rCj6auU5o6S5pS+56iFCi0g57i96YeP5o6n5Yi26IiH5Lqk5piT5Yi25bqm77yIY2FwLWFuZC10cmFkZe+8iQoKIyMjIOWPjemli+iIh+izh+ioigoK6Zmk5LqG5o+Q5L6b6YGp55W255qE5YO55qC85qmf5Yi277yI5oiW562J5b6F5pS/5rK75Lq654mp6byT6LW35YuH5rCj5o+Q6auY5YO55qC877yJ77yM6YKE5oeJ5o6h5Y+W5YW25LuW5o6o5Yqb77yM5Lul5pS/5rK75LiK6LyD5a655piT6KKr5o6l5Y+X55qE5pa55byP6Kej5rG65ZWP6aGM44CCCgrkuIDlgIvlvojph43opoHkuJTpnZ7luLjnrKblkIjoh6rnlLHmhI/lv5fkuLvnvqnnmoTmlrnms5XmmK/vvJrpgI/pgY7os4foqIrnmoTmj63pnLLmlLnlloTmtojosrvogIXnjbLlvpflj43ppYvnmoTmlrnlvI/jgILpgJnnqK7lgZrms5XkuI3kvYbog73orpPluILloLToiIfmlL/lupznmoTmlYjnjofmj5Dpq5jvvIzmiYDosrvnmoTmiJDmnKzkuZ/mr5TorbDmnIPlgY/lpb3nmoTlkb3ku6ToiIfmjqfliLbmm7TkvY7jgIIKCuS4gOWAi+W+iOaIkOWKn+eahOizh+ioiuaPremcsuazleahiO+8jOaYr+e3iuaApeioiOeVq+WPiuWFrOecvuizh+ioiuazle+8iEVtZXJnZW5jeSBQbGFubmluZyBhbmQgQ29tbXVuaXR5IFJpZ2h0IHRvIEtub3cgQWN077yJ77yM5pa8MTk4NuW5tOeDj+WFi+iYreeZvOeUn+i7iuirvuavlO+8iENoZXJub2J5bO+8ieaguOWtkOWPjeaHieeIkOS6i+aVheS5i+W+jOmAmumBjuOAgumAmeWOn+acrOaYr+a6q+WSjOS4jeWFt+eIreitsOeahOaWueahiO+8jOioreioiOeahOebrueahOS4puS4jeaYr+imgemBlOWIsOS7u+S9leeSsOS/neeahOaViOaenO+8jOiAjOaYr+S9nOeCuuS4gOeorue0gOmMhOeahOaWueazle+8jOWNlOWKqeeSsOS/neWxgOaOjOaPoeaDheWLouOAguKLr+KLr+WFtuS4reeahOizh+ioiuaPremcsuimj+WumuKAlOKAlOavkueJqeaOkuaUvuizh+aWmeW6q++8iFRveGljIFJlbGVhc2UgSW52ZW50b3J577yJ55qE5bu656uL4oCU4oCU5Y+v6IO95piv5omA5pyJ55Kw5aKD5rOV6KaP5Lit5piO6aGv5pyA5oiQ5Yqf55qE5L6L5a2Q44CCCgrii6/ii6/ms5Xopo/opo/lrprkvIHmpa3miJblgIvkurrlv4XpoIjlkJHmlL/lupzloLHlkYrku5blgJHlhLLlrZjmiJbmmK/lh7rkuoblpJrlsJHmvZvlnKjljbHpmqrnmoTljJblrbjnianos6rjgIIKCuKLr+KLr+mAmeWQkeazleahiOS4puacquW8t+WItuimgeaxguS7u+S9leihjOeCuuaUueiuiu+8jOWNu+eZvOaPruS6hualteWkp+eahOaViOaenO+8jOS/g+S9v+WFqOe+juavkueJqeaOkuaUvuWkp+mHj+a4m+WwkeOAggoKPGJyPgoKPGJyPgoKIyMg5ama5ae75rCR54ef5YyWCgrlvp7mrbflj7LnmbzlsZXkvobnnIvvvIzlrpjmlrnlqZrlp7vliLbnmoTkuIDlgIvkuLvopoHlip/og73kuKbpnZ7pmZDliLbkurrlgJHpgLLlhaXlqZrlp7vvvIzogIzmmK/nrqHmjqfpm6LplovlqZrlp7vigJTigJTorpPkurrlvojpm6PmlL7mo4TlsI3lvbzmraTnmoTmib/oq77jgIIKCuKLr+KLr+WpmuWnu+eahOawkeeHn+WMluW+iOWAvOW+l+aOqOihjOKAlOKAlOS6puWNs+aHieWuueioseWul+aVmeaIluWFtuS7luawkemWk+apn+iHqui+pu+8jOS9huimgemBteW+qumgkOioreimj+WJh++8jOS5n+S4jeW+l+mBleiDjOazleW+i+OAguaIkeWAkeS4u+W8teaUv+W6nOaHieW7oumZpOePvuacieeahOOAjOWpmuWnu+WItuOAje+8jOaUueiAjOS7sOiztOWFrOawkeS8tOS+tuWItuOAguWmguaenOWul+aVmee1hOe5lOimgeWwh+OAjOWpmuWnu+OAjemZkOWItuWcqOeVsOaAp+aIgOiAheS5i+mWk++8jOeVtueEtuaykuacieWVj+mhjO+8m+WmguaenOS7luWAkeimgeWwjembouWpmu+8iOWNs+OAjOWpmuWnu+OAjee1guatou+8ieioremZkO+8jOS5n+aCieiBveWwiuS+v+OAgumAmem6vOWBmueahOWEqum7nuaYr+WPr+S/g+mAsuWQhOeoruWvpumpl+KAlOKAlOWinui/keWAi+S6uuiIh+Wul+aVmee1hOe5lOeahOiHqueUse+8jOWQjOaZgua4m+WwkeeVtuWJjeioseWkmuS4jeW/heimge+8jOeUmuiHs+S4jeWgqueahOa/gOeDiOeIrei+r+OAggoKPGJyPgoKPGJyPgoKIyMgMTLnqK7mjqjlipsKCjEuIOOAjOaYjuaXpeaNkOabtOWkmuOAjeioiOeVq+S6uuWAkeeahOecgeaAneezu+e1seaDs+imgeaNkOmMou+8jOS9huiHquWLleezu+e1seWNu+aykuacieWOu+WBmuOAguWfuuacrOamguW/teaYr+ipouWVj+S6uuWAkeaYr+WQpumhmOaEj+WcqOS4jeS5heW+jOmWi+Wni+Wwj+mhjeaNkOasvue1pumBuOWumueahOaFiOWWhOapn+ani++8jOeEtuW+jOaJv+irvuavj+W5tOWinuWKoOaNkOasvu+8iOiLpeWwh+WinuWKoOeahOW5heW6puiIh+WKoOiWquW5heW6pumAo+e1kOaBkOaAleS4jeWkquWvpumam++8ieOAggoxLiDmhYjlloTnsL3luLPljaHoiIfmjZDmrL7mirXnqIXnlLHpioDooYznmbzooYznmoTnibnmrornsL3luLPljaHvvIzlj6rog73ku5jntabmhYjlloTmqZ/mp4vjgILmnInkuobmhYjlloTmqZ/mp4vvvIzmiYDmnInmjZDmrL7pg73lj6/ku6Xlvp7kuIDoiKzluLPmiLbmiaPluLPii6/ii6/pgJnku73lsI3luLPllq7nlJroh7Plj6/ku6Xnm7TmjqXlr4TntablnIvnqIXlsYDvvIzmlL/lupzlsLHlj6/ku6Xoh6rli5Xmm7/kvaDmiaPnqIXjgIIKMS4g6Ieq5YuV5aCx56iF77yIQXV0b21hdGljIFRheCBSZXR1cm7vvInku7vkvZXkurrlj6ropoHmnKrkvb/nlKjliJfoiInmiaPpmaTvvIzkuJTmspLmnInku7vkvZXmnKrloLHnqIXnmoTmlLblhaXvvIjlpoLlsI/osrvvvInvvIzlsLHmnIPmlLbliLDkuIDku73lt7Lloavlpb3nmoTloLHnqIXllq7jgILntI3nqIXkurrlj6ropoHnsL3lkI3lvozlr4Tlh7rvvIzlsLHlrozmiJDloLHnqIXvvIjmm7TnkIbmg7PnmoTni4Dms4HmmK/kuIrlnIvnqIXlsYDnmoTlronlhajntrLnq5nvvIznsL3lkI3lvozmjInpjbXpgIHlh7rvvInjgIIKMS4gU3Rpa2suY29t6Iul5pyq6IO96YGU5oiQ55uu5qiZ77yM6YKj562G6Yyi6K6K5o2Q57Wm5oWI5ZaE5qmf5qeL44CC5Y+m5LiA5YCL5L2c5rOV5piv5Yqg5YWl5ZyY6auU6YeR6Yyi57SE5a6a77yM5aSn5a625ou/6Yyi5Ye65L6G77yM5pyA5b6M5bmz5YiG57Wm6YGU5oiQ55uu5qiZ55qE5Lq644CC77yI5q+U6LyD5by356Gs44CB5LiN5oe35aW95oSP5L2G5Y+v6IO95pu05pyJ5pWI55qE5pa55rOV77yM5piv5bCH6Yyi5oyH5a6a57Wm55W25LqL5Lq65pyA6KiO5Y6t55qE57WE57mU4oCU4oCU5aaC5Y+N5bCN55qE5q2j6buo77yM5oiW5pW15bCN55qE55CD6L+35L+x5qiC6YOo77yJCjEuIOiHqueEtuaIkuiPuOWwh+iyt+iPuOeahOmMouWtmOWFpeOAguWNiuW5tOW+jO+8jOWuouaItumpl+Wwv+S7peitieaYjuacgOi/keeiuuWvpuaykuacieaKveiPuOOAguippumpl+mAmumBjuS+v+WPr+Wwh+mMoumgmOWbnu+8jOWQpuWJh+mKgOays+acg+mXnOmWieW4s+aItu+8jOWwh+mMouaNkOe1puaFiOWWhOapn+ani+OAggoxLiDmqZ/ou4rlronlhajluL3ii6/ii6/kuIDmtL7lvLfnoaznmoTlrrbplbfliLbmk4HorbfogIXlvLfoqr/pgJnnqK7ooYzngrrlvojljbHpmqrvvIzmh4noqbLnpoHmraLvvJvlj6bkuIDmtL7lpKflipvmk4Horbfoh6rnlLHmlL7ku7vkuLvnvqnvvIhsYWlzc2V6LWZhaXJl77yJ77yM5aCF5oyB5pS/5bqc5oeJ6Kmy6K6T5Lq65rCR6Ieq5bex5rG65a6a44CC5bCI5qyE5L2c5a625o+Q54i+5bC85o+Q5Ye65LiA56iu6aGe5Ly85o6o5Yqb55qE5bu66K2w77yIMjAwNu+8ie+8jOaXouWPr+S/nemanOWuieWFqOWPiOS4jeWmqOekmeiHqueUseOAguWFtuWfuuacrOamguW/teaYr+S4jeaDs+aItOWuieWFqOW4veeahOS6uuW/hemgiOWPluW+l+eJueWHuueahOmnleeFp++8jOS7luW/hemgiOmhjeWkluS4iuiqsuaJjeiDveWPluW+l+atpOmnleeFp++8jOWPpuWklumChOimgeaPkOS+m+S/nemaquitieaYjuOAggoxLiDoh6rnmbzmiJLos63pgY7ljrvljYHlubTkvobvvIzlt7LmnInlub7lgIvlt57vvIjljIXmi6zkvIrliKnoq77jgIHljbDnrKzlronntI3jgIHlr4bomIfph4zvvInnq4vms5XorpPos63lvpLoh6rpoZjliJflhaXpu5HlkI3llq7ii6/ii6/ln7rmnKzmpoLlv7XmmK/oqo3ngrroh6rliLblipvoloTlvLHnmoTkurrlvojmuIXmpZroh6rlt7HnmoTllY/poYzvvIzluIzmnJvliKXkurrog73luavliqnku5bnmoTnnIHmgJ3ns7vntbHmjqfliLboh6rli5Xns7vntbHjgIIKMS4g5rOo5a6a5YGl5bq36KiI55Wr5Y+q6KaB5L2g5Zyo5p+Q5LiA6YCx5Yiw5YGl6Lqr5oi/6YGL5YuV77yM5oiW5piv6K6T5L2g55qE5a2p5a2Q5Y+D5Yqg6Laz55CD6ZqK77yM5oiW5o6l5Y+X6KGA5aOT5qqi5p+l5LiU57WQ5p6c5q2j5bi477yM6YO95Y+v5Lul542y5b6X44CM5YGl5bq35bmj44CN77yM5YGl5bq35bmj5Y+v5Lul55So5L6G6LO86LK36aOb5qmf56Wo44CB6KiC6aOv5bqX44CB6KiC6Zuc6KqM44CB6LK36Zu75a2Q55Si5ZOB77yM6YCP6YGO6YCZ56iu5pa55byP5bCH5o6o5Yqb6J6N5YWl5YGl5bq35L+d6Zqq77yM6byT5Yu15Lq65YCR6L+95rGC5YGl5bq355qE55Sf5rS744CCCjEuIOS4gOWkqeS4gOWFg+acquaIkOW5tOaHt+WtleaYr+S4gOWAi+WatOmHjeeahOWVj+mhjO+8jOS4lOeUn+S4i+S4gOWAi+WtqeWtkOS5i+W+jO+8jOW+gOW+gOacg+WcqOS4gOOAgeWFqeW5tOWFp+WGjeW6puaHt+WtleOAguePvuWcqOacieW5vuWAi+WfjuW4gumAsuihjOOAjOS4gOWkqeS4gOWFg+OAjeeahOWvpumpl++8jOiuk+W3sue2k+iCsuacieS4gOWtkOeahOWwkeWls++8jOWcqOaykuacieaHt+WtleeahOavj+S4gOWkqemDveWPr+S7peW+l+WIsOS4gOe+juWFg+OAggoxLiDnqbroqr/pgY7mv77lmajvvJrlr6bnlKjnmoTorabnpLrntIXnh4jlnKjpoa/okZfnmoTlnLDmlrnlronoo53orabnpLrntIXnh4jvvIzmj5DphpLkurrlgJHoqbLmm7Tmj5vkuobjgIIKMS4g6Ziy5ZKs5oyH55Sy5rK55ZKM5LqM56Gr6b6N5pyJ5Lq65biM5pyb5pS55o6J5ZKs5oyH55Sy55qE5aOe57+S5oWj77yM5L6/5Y+v6LO86LK3TWF2YWxhIFN0b3DmiJZPcmx5IE5vIEJpdGXoi6blkbPmjIfnlLLmsrnjgILlj6bkuIDlgIvmpbXnq6/nmoTkvovlrZDmmK/kuoznoavpvo3vvIhEaXN1bGZpcmFt77yJ77yM5bCI5rK76YWS6ay877yM5Lmf5piv6YGL55So5ZCM5qij55qE5qaC5b+144CC5LqM56Gr6b6N6K6T5Lq65omN6ZaL5aeL5Zad6YWS5bCx5ZCQ77yM6YKE5pyD5oSf5Yiw5a6/6YaJ77yM5bCN5pa85LiA5Lqb5oWi5oCn6YWX6YWS55qE5Lq677yM5bCH5LqM56Gr6b6N5YiX5YWl5rK755mC6KiI55Wr6IO96YGU5Yiw5by35aSn55qE5pWI5p6c44CCCjEuIOemruiyjOWuiOmWgOWToeS4gOeoruemruiyjOWuiOmWgOWToeezu+e1se+8jOWPr+eyvua6luWIpOaWt+S9oOWwh+WvhOWHuueahOmbu+mDteaYr+WQpuWFhea7v+aAkuawo++8jOS4puaPkOmGkuS9oO+8muOAjOitpuWRiu+8mumAmeS8vOS5juaYr+S4gOWwgeS4jeWkquemruiyjOeahOS/oe+8jOS9oOecn+eahOeiuuWumuimgeWvhOWHuuWXju+8n+OAjQoKIyMg5Y+N5bCN5oSP6KaLCgojIyMg5ruR5Z2h55CG6KuWCgrmu5HlnaHnkIboq5bmnInpgb/ph43lsLHovJXkuYvlq4zvvIzlm6DngrrpgJnnqK7oq5bpu57kuKbmnKrmraPpnaLlm57nrZTmiJHlgJHnmoTlu7rorbDmnKzouqvmmK/lkKblgLzlvpfmjqHooYzii6/ii6/lpoLmnpzmiJHlgJHnmoTmlL/nrZbkuI3pq5jmmI7vvIznm7TmjqXmj5Dlh7rmibnoqZXmiY3mr5TovIPmnInlu7roqK3mgKfvvIzogIzpnZ7oqLToq7jlgYfoqK3mgKfnmoTmu5HlnaHnkIboq5bjgILlpoLmnpzmiJHlgJHnmoTlu7rorbDmnInlg7nlgLzvvIzpgqPlsLHorpPmiJHlgJHmlJzmiYvliY3pgLLvvIznm6HlipvlnKjmu5HmupznmoTlnaHpgZPmkpLkuIrmraLmu5HnmoTmspnlrZDlkKfvvIjlpoLmnpznnJ/nmoTlvojmk5TmhoLnmoToqbHvvInjgIIKCuaIkeWAkeeahOiHqueUseaEj+W/l+S4u+e+qeeri+WgtO+8jOimgeaxgueahOaYr+S9juaIkOacrOeahOmBuOaTh+mAgOWHuuWItu+8iG9wdC1vdXTvvInvvIzmh4noqbLlj6/ku6XorpPnnIvkvLzmu5HmupznmoTlnaHpgZPkuI3oh7PmlrzlpKrpmaHls63jgILlj6ropoHmnInlv4Poh6rkuLvooYzli5XnmoTkurrog73ovJXmmJPpgb/plovlrrbplbfliLbnmoTlubLpoJDvvIzlj43lsI3lrrbplbfliLbnmoTkurrmiYDmibnoqZXnmoTpoqjpmqrlsLHkuI3mnIPlpKrpq5jjgIIKCuW+iOWkmuaZguWAmeafkOeoruW9ouW8j+eahOaOqOWKm+eEoeazlemBv+WFje+8jOimgeaxguaUv+W6nOiiluaJi+S4jeeuoeagueacrOaykuacieaEj+e+qeOAguato+WmguW7uuevieeJqeW/heeEtuaYr+afkOeoruioreioiOeahOe1kOaenO+8jOS7u+S9lemBuOaTh+S5n+W/heeEtuS4jeiEq+mBuOaTh+eahOiDjOaZr+OAguS4jeirluWFrOengemgmOWfn+eahOmBuOaTh+ioreioiOW4q+e4veimgeWBmum7nuS7gOm6vOKLr+KLr+S6uueUn+W4uOacg+WHuuePvuiuk+S6uuaEj+aDs+S4jeWIsOeahOWVj+mhjOKAlOKAlOWMheaLrOaKleizh+OAgeenn+i7iuOAgeS/oeeUqOWNoeWQiOe0hOOAgeaKteaKvOiyuOasvuOAgeiDvea6kOeahOS9v+eUqOetieetie+8jOWFrOWPuOapn+ani+mDvemcgOimgeS4gOWll+imj+WJh+S+huaxuuWumuWVj+mhjOWHuuePvuaZguWmguS9leiZleeQhuOAguacieaZguWAmeS9oOS7peeCuuaykuacieimj+WJh++8jOmCo+aYr+WboOeCuuimj+WJh+S4jeiogOiHquaYju+8jOS7peiHtOS4jeiiq+S7u+S9leS6uuimlueCuuimj+WJh++8jOWWruWFtuWvpumChOaYr+WtmOWcqOeahOOAgueVtueEtumAmeWAi+ekvuacg+S4iuS5n+acieS4jeWkquWQiOeQhueahOimj+WJh+OAggoKPGJyPgoK4ouv4ouv5ruR5Z2h6KuW6ICF55qE6Kqq5rOV5b235b2/5pS/5bqc5Y+v5Lul5LiN5a2Y5Zyo4oCU4oCU5b235b2/5omA5pyJ5L2c54K65Z+656SO55qE6aCQ6Kit5YC86YO95piv5aSp5LiK5o6J5LiL5L6G55qE77yM6YCZ5piv5b6I5aSn55qE6Kys6Kqk44CC55W254S277yM55uu5YmN5a2Y5Zyo55qE6aCQ6Kit5YC85oiW6Kix5pyA6IO95L+D6YCy5Lq65YCR55qE5pW06auU5Yip55uK77yM5L2G6YCZ5b+F6aCI56aB5b6X6LW36LOq55aR77yM5LiN6IO95YGH6Kit5LiA5a6a5piv5aaC5q2k44CCCgojIyMg5pyJ5b+D5Lq65aOr6IiH5LiN55W255qE5o6o5YqbCgrjgIrntpPmv5/lrbjkurrjgIvvvIgqRWNvbm9taXN0Ku+8ieeahOe3qOi8r+WcqOS4gOevh+aWh+eroOS4reWwjeiHqueUseWutumVt+WItuWfuuacrOS4iuaKseaMgeWQjOaDheeahOaFi+W6pu+8jOS7luWAkeaPkOWHuuS4i+WIl+W/oOWRiu+8muOAjOirh+iHqueUsee4veaciemBjueMtuS4jeWPiueahOWNsemaqu+8jOaIkeWAkeS5n+WwseacieisueaFjueahOeQhueUseOAgueVouern+aUv+ayu+S6uueJqemDveW+iOaThemVt+WIqeeUqOWFrOecvueahOmBuOaTh++8jOaTjeW8hOWFrOecvueahOaxuuWumu+8jOW3sumBlOWIsOaJgOWxrOaUv+m7qOeahOebrueahOOAguaIkeWAkeWmguS9leitqOmBv+WFjeWIqeebiuiJr+WWhOeahOioiOWKg+iiq+mBiuiqquWcmOmrlOOAgeWPquWcluengeWIqeiAhe+8jOS7peWPiuWQhOW8j+WQhOaoo+eahOWlveS6i+iAheeLueaMge+8n+OAjQoK576O5ZyL5pyA6auY5rOV6Zmi5rOV5a6Y5biD6Jit6L+q5pav77yITG91b3MgQnJhbmRlaXPvvInpvJPlkLnvvJrjgIzpmb3lhYnmmK/mnIDkvbPnmoTmrrroj4zlipHjgILjgI3msJHkuLvmlL/lupzlkozlqIHmrIrpq5TliLbkuIDmqKPpg73mh4noqbLorpPpmb3lhYnmma7nhafjgIIKCiMjIyDniq/pjK/nmoTmrIrliKkKCumHneWwjeWIpOaWt+WKm+S4jei2s+eahOawkeecvu+8jOWcqOmBjueoi+S4reioree9ruS4gOS6m+itpuWRiuaomeekuuaHieipsuaykuacieWus+iZleOAguWwseWlveavlOa7kembquWgtOacg+WwjeaWsOaJi+iIh+S4ree0mua7kembquiAheaPkOWHuuitpuWRiu+8muOAjOWmguaenOS9oOS4jeaYr+WwiOWutu+8jOe1leWwjeS4jeimgeWYl+ippumAmeainei3r+W+keOAguOAjQoKIyMjIOirluiZlee9sOOAgeWGjeWIhumFjeiIh+mBuOaThwoK55yf5q2j54ax5oOF55qE6Ieq55Sx5oSP5b+X5Li7576p5rS+6YKE5pyJ5LiA5oqK5a+25YqN5bCa5pyq5Ye66Z6Y4oCU4oCU5LuW5YCR6Zec5YiH55qE5piv6Ieq55Sx6IiH6YG45pOH5qyK6ICM5LiN5piv56S+5pyD56aP5Yip77yM5Zug5q2k5LuW5YCR6KqN54K65by35Yi26YG45pOH5YSq5pa85o+Q5L6b5o6o5Yqb44CC5LuW5YCR6Iez5aSa5Y+v5Lul6KqN5ZCM5o+Q5L6b5b+F6KaB55qE6LOH6KiK5bmr5Yqp5Lq65YCR5YGa5Ye65piO5pm655qE6YG45pOH77yM5L2G5pyA5b6M6YKE5piv6KaB6K6T5Lq65YCR6Ieq5bex5Y676YG45pOH77ya57WV5LiN6IO96YGL55So5o6o5Yqb77yB77yI55Ge5YW46KaB5rCR55y+6Ieq6KGM5oqV6LOH57WE5ZCI44CB5Zmo5a6Y5o2Q6LSI5LiN5o+Q5L6b6aCQ6Kit6YG46aCF77yJ44CCCgrii6/ii6/nlbbkurrlgJHvvIjoh6rnlLHkuJToh6rpoZjvvInmipfmi5Lpgbjmk4fmmYLvvIzpvJPlkLnoh6rnlLHnmoTkurrlo6vlr6blnKjmspLmnInnkIbnlLHlvLfov6vkurrlgJHlgZrpgbjmk4fjgILlgYfoqK3kvaDoq4vmnI3li5nnlJ/mjqjolqbmmK/kvZDppJDnmoTphZLvvIzkvYbku5boq4vkvaDoh6rlt7Hpgbjmk4fvvIzkvaDmgZDmgJXkuI3mnIPlpKrpq5joiIjlkKfvvIEKCuKLr+KLr+W8t+i/q+S6uuWAkeWBmuWHuumBuOaTh+acquW/heaYjuaZuu+8jOaDs+imgeS/neaMgeWuouingOS5n+acquW/hemDveiDveWBmuWIsOOAggoKIyMjIOioreWumueVjOe3muiIh+WFrOmWi+WOn+WJhwoK5r2b5oSP6K2Y5buj5ZGK77yIc3VibGltaW5hbCBhZHZlcnRpc2luZ++8ieWPr+imlueCuuS4gOeoruiHqueUseWutumVt+WItuWXju+8n+eVouern+mAmeS6m+ioiuaBr+aMh+ekuuW8leWwjuS6uuWAkeWBmumBuOaTh++8jOWNu+aykuacieS7o+WFtuaxuuWumuKLr+KLr+ippuippuWPquimgea9m+aEj+itmOW7o+WRiuiDvemBlOWIsOaIkeWAkeW4jOacm+eahOebrueahO+8jOaIkeWAkeWwseaHieipsuaTgeaKse+8n+WFrOawkeeHn+apn+ani+eahOmAmemhnuaTjeS9nOaJi+azleaHieWmguS9leioremZkO+8n+S4gOiIrOS6uuWPjeWwjeiHqueUseWutumVt+WItuS7peWPiuafkOS6m+aOqOWKm+eahOS4gOWAi+eQhueUseaYr+WUr+aBkOaJi+auteWkqumZsOmaquKAlOKAlOaUv+W6nOWPr+aTjeS9nOS6uuawkeacneS4gOWumuaWueWQkei1sO+8jOWQjOaZguaPkOS+m+WFrOWLmeWToee1leS9s+eahOaTjeS9nOW3peWFt+OAggoKPGJyPgoK5ZOy5a245a62576F54i+5pav77yISm9obiBSYXdsc++8ieaJgOiqqueahOWFrOmWi+WOn+WJh++8iHB1YmxpY2l0eSBwcmluY2lwbGUsIDIwMDfvvInjgILnsKHogIzoqIDkuYvvvIzkuIDpoIXmlL/nrZboi6XmlL/lupznhKHms5XmiJbkuI3poZjlsI3msJHnnL7lhazplovovq/orbfvvIzliYfkvp3mk5rlhazplovljp/liYfvvIzmlL/lupzkuI3og73mjqHlj5boqbLnrZbnlaXjgIIKCi0g5pS/562W5pys6Lqr5oiW6IOM5b6M55qE6YKP6Lyv6KKr5o+t6Zyy77yM5Y+v6IO95pyD5byV55m86K6T5Lq66Zuj5aCq55Sa6Iez5pu057Of57OV55qE5b6M5p6c44CCCi0g6Iul5pS/5bqc5a+m5pa95a6D54Sh5rOV5YWs6ZaL6L6v6K2355qE5pS/562W77yM5bCx562J5pa85LiN5bCK6YeN5Lq65rCR77yM5Y+q5piv5oqK5Lq65rCR55W25L2c5pON5L2c55qE5bel5YW344CCCgrnkIboq5bkuIrvvIzmvZvmhI/orZjlu6PlkYrkvLzkuY7oiIflhazplovljp/liYfooZ3nqoHii6/ii6/kvYblpoLmnpzpoJDlhYjlkYrnn6XlkaLvvJ/lpoLmnpzmlL/lupzlhazplovlrqPkvYjopoHliKnnlKjmvZvmhI/orZjlu6PlkYrmiZPmk4rmmrTlipvniq/nvarjgIHphZfphZLjgIHpgIPmvI/nqIXlkaLvvJ/lhazplovlrqPnpLrmmK/lkKblsLHlj6/ku6XkuobvvJ/miJHlgJHpgJrluLjoqo3ngrrkuI3lj6/ku6XigJTigJTpgJnpoZ7mk43kvZzmiYvms5XkuYvmiYDku6XnhKHms5XorpPkurrmjqXlj5fvvIzmraPlm6DngrrlroPnnIvkuI3opovvvIzkuZ/lsLHnhKHms5Xnm6PnnaPjgIIKCiMjIyDkuK3nq4sKCueVtumdouiHqOajmOaJi+eahOmBuOaTh+OAgeS9v+eUqOaOqOWKm+iAheaOjOaPoeWwiOalreefpeitmOOAgeWAi+WIpeeahOWBj+WlveW3rueVsOS4jeWkp+aIluW+iOWuueaYk+ipleS8sOaZgu+8jOaIkeWAkeavlOi8g+WPr+iDveaPkOS+m+acieWKqeebiueahOaOqOWKm+OAggoK55W254S25oiR5YCR5b+F6aCI55WZ5oSP5L2/55So5o6o5Yqb55qE5Lq65piv5ZCm5pyJ6IO95Yqb5LiN6Laz5oiW6Ieq5Yip5Lqk5piT77yIc2VsZi1kZWFsaW5n77yJ55qE5ZWP6aGM44CCCgojIyMg54K65LuA6bq85q2i5pa86Ieq55Sx5a626ZW35Yi2CgrjgIzkuI3lsI3nqLHlrrbplbfliLbjgI3vvIhhc3ltbWV0cmljIHBhdGVybmFsaXNt77yJ5pyA5Li76KaB55qE5Y6f5YmH5piv77ya5pS/562W55qE6Kit6KiI5oeJ6Kmy6KaB5bmr5Yqp56S+5pyD5LiK5pyA5LiN5YW35Yik5pa35Yqb55qE5Lq677yM5ZCM5pmC6K6T5pyA5YW35Yik5pa35Yqb55qE5Lq66LKg5pOU55qE5oiQ5pys5rib6Iez5pyA5L2O44CCCgo8YnI+CgrkuI3lsI3nqLHlrrbplbfliLbkuZ/kuLvlvLXjgIzlhrfljbvmnJ/jgI3nmoTopo/lrprjgILnkIbnlLHmmK/mtojosrvogIXlnKjnhrHpoK3kuIrlvoDlvoDlgZrlh7rogIPmha7mrKDlkajmiJbnm67lhYnnn63mt7rnmoTmsbrlrprvvIzln7rmnKzkuIrpgJnmmK/lj43mmKDlh7rlsI3kurrpoZ7oh6rliLblipvnmoTmh7fnlpHjgILvvIjkvovlpoLvvJrosrfos6PkuInlpKnlhaflj43mgpTvvIkKCi0g5Lq65YCR5LiN5bi45YGa6YCZ56iu5rG65a6a77yM5Zug6ICM5qyg57y657aT6amXCi0g5Lq65YCR5Zyo5YGa6YCZ56iu5rG65a6a5pmC5b6A5b6A5oOF57eS6auY5piCCgo8YnI+Cgrogbfmpa3lronlhajoiIflgaXlurfmlrnpnaLnmoTms5XlvovpgJrluLjmnIPmr5TkuI3lsI3nqLHlrrbplbfliLbmm7TlvLfng4jigJTigJTkuqbljbPms5Xlvovnm7TmjqXnpoHmraLvvIzkvYbnhKHnlpHmnIPmnInkupvkurrlm6DmraTlj5flrrPjgILms5XlvovkuI3mnIPlhYHoqLHli57lt6XmlL7mo4TlronlhajnmoTlt6XkvZznkrDlooPlt7LkuqTmj5vovIPpq5jnmoTolqrmsLTvvIzljbPkvb/lhbfliKTmlrflipvlj4jmnInnn6XorZjnmoTkurrlj6/og73poZjmhI/pgJnpurzlgZrjgIIKCiMjIOecn+ato+eahOesrOS4ieainei3rwoKLSDmjqjlipvnhKHmiYDkuI3lnKgKLSDoh6rnlLHlrrbplbfliLbkuKbpnZ7nn5vnm77oqZ4KCjxicj4KCjxicj4K8:["$","div",null,{"id":"root","children":["$","main",null,{"id":"main","className":"reading","children":["$","$L13",null,{"htmlContent":"$14","rawContent":"$15","base64Content":"$16","title":"推力","createdAt":"2024-09-11T20:46:00.000Z","updatedAt":"$undefined","tags":["book","behavioral-economics","psychology"],"altHtmlContent":"$undefined","altTitle":"$undefined","currentLang":"$undefined","altLang":"$undefined","canonicalPath":"$undefined"}]}]}]
+c:{"metadata":[["$","title","0",{"children":"推力  | jialinhuang"}],["$","meta","1",{"name":"description","content":"讀《推力》的章節筆記與重點摘錄。"}],["$","link","2",{"rel":"canonical","href":"/writing/nudge"}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"

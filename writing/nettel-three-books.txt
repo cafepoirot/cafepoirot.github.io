@@ -1,0 +1,307 @@
+1:"$Sreact.fragment"
+2:I[48245,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"ThemeProvider"]
+3:I[92233,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"default"]
+4:I[48350,[],""]
+5:I[11412,[],""]
+6:I[43714,["4345","static/chunks/app/not-found-d958f5a82c6bd60e.js"],"default"]
+7:I[74646,["6711","static/chunks/6711-28504c068f3cc299.js","3814","static/chunks/app/writing/layout-8a1925e3e456474e.js"],"default"]
+9:I[96727,[],"OutletBoundary"]
+b:I[14038,[],"AsyncMetadataOutlet"]
+d:I[96727,[],"ViewportBoundary"]
+f:I[96727,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[92950,[],""]
+:HL["/_next/static/media/86f65e8637cc94e3-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8760c4774489e4ba-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0dfb7953300d8ee7.css","style"]
+:HL["/_next/static/css/441434e0f4c0fbb1.css","style"]
+:HL["/_next/static/css/f18ff65194ef1f2e.css","style"]
+:HL["/_next/static/css/6a64424697caf6b1.css","style"]
+0:{"P":null,"b":"4VWLF_HAY5Z07gl6HEXR_","p":"","c":["","writing","nettel-three-books"],"i":false,"f":[[["",{"children":["writing",{"children":[["slug","nettel-three-books","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0dfb7953300d8ee7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/441434e0f4c0fbb1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"jialin's RSS Feed","href":"https://jialin00.com/rss.xml"}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/fav.svg"}],["$","link",null,{"rel":"apple-touch-icon","sizes":"180x180","href":"/apple-touch-icon-180x180.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href=\"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap\";document.head.appendChild(l)})()"}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap"}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org/\",\"@type\":\"WebSite\",\"name\":\"jialin00.com\",\"author\":{\"@type\":\"Person\",\"name\":\"JiaLin Huang\"},\"datePublished\":\"2022-05-17\",\"description\":\"Exploring web technologies, cloud computing, and AWS, while integrating philosophical perspectives. We examine technological advancements and their impact on human understanding, emphasizing the essential role of philosophy in tech-driven life.\",\"keywords\":\"cloud, cicd, Nextjs, philosophy, simplification\"}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]]}],{"children":["writing",["$","$1","c",{"children":[null,[["$","$L7",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]]}],{"children":[["slug","nettel-three-books","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f18ff65194ef1f2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6a64424697caf6b1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"}]]
+a:null
+13:I[40248,["7654","static/chunks/7654-ef8856d50fcf14da.js","5851","static/chunks/app/writing/%5Bslug%5D/page-1df004d5acc5af2c.js"],"MdDoc"]
+14:T465d,<p>三本書 2025 年 8 月由廣西師範大學出版社同時出簡體版。《真正的孤獨》原書是 2008 年的短篇集 <em>Pétalos y otras historias incómodas</em>，《紅魚之姻》是 2013 年的短篇集 <em>El matrimonio de los peces rojos</em>，《獨生女兒》是 2020 年的長篇 <em>La hija única</em>。</p>
+<p>這份筆記沒有讀中譯本。材料有：</p>
+<ul>
+<li><a href="https://www.anagrama-ed.es/noticias/empieza-a-leer/empieza-a-leer-la-hija-unica-de-guadalupe-nettel-538?empiezaLeer=true">Anagrama 的《La hija única》試讀</a></li>
+<li><a href="https://paginasdeespuma.com/imagenes/extracto_nettel_guadalupe_el_matrimonio_de_los_peces_rojos.pdf">Páginas de Espuma 的《El matrimonio de los peces rojos》試讀</a></li>
+<li><a href="https://es.wikipedia.org/wiki/El_matrimonio_de_los_peces_rojos">西文維基的《El matrimonio de los peces rojos》條目</a></li>
+<li>西班牙、墨西哥、阿根廷報刊的西文書評，連結在下面引用的地方</li>
+</ul>
+<p>內特爾 1973 年生於墨西哥城，在巴黎的社會科學高等研究院（EHESS）拿了博士。2014 年以長篇《冬日之後》（<em>Después del invierno</em>）得到西班牙的 Herralde 小說獎。</p>
+<h2>《真正的孤獨》Pétalos y otras historias incómodas</h2>
+<p>原書六篇，Anagrama 2008 年出版，144 頁。西文書名直譯是「花瓣及其他令人不舒服的故事」，簡體版改用其中一篇裡的「真正的孤獨」當書名。</p>
+<h3>垂瞼（Ptosis）</h3>
+<p>原書的第一篇。敘事者是巴黎一間眼瞼整形診所的攝影師，工作是替病人拍手術前、手術後的眼皮。他走在路上，也會看路人的眼皮，就像別人看風景、看櫥窗。後來他拍到一位長髮的女病人，眼皮讓他著迷，他愛上了她。</p>
+<p>No creo que haya mucha diferencia entre un aleteo y un batir de pestañas.</p>
+<blockquote>
+<p>我不覺得翅膀拍一下跟睫毛眨一下，有多大的差別。</p>
+</blockquote>
+<p>他跟她在手術前一起散了一次步，這一次散步就是他全部的幸福。</p>
+<p>De haber llevado la cámara tendría ahora alguna prueba, no sólo de la mujer ideal sino también del día más alegre de mi vida.</p>
+<blockquote>
+<p>要是那天我帶了相機，現在就會有一點證據，證明那個理想的女人，也證明我一生中最快樂的那一天。</p>
+</blockquote>
+<p><a href="https://cms.anagrama-ed.es/view/10822/Petalos,%20El%20Mundo.pdf">《El Cultural》2008 年的書評</a>說，這篇的敘事者會去質疑什麼才算畸形（qué sea lo monstruoso）。他的工作是幫醫生把「不正常」的眼皮修好，他愛上的卻是那個還沒被修好的眼皮。</p>
+<h3>百葉窗後（Transpersiana）</h3>
+<p>一個女人從窗戶看對面大樓，看到一個男人，那個男人也許是她以前的情人，也許是她丈夫，正跟一個腿細、胸大的女人在一起。那個女人沒有脫下灰絲襪跟黑洋裝，因為男人最後走進廚房自慰。<a href="https://cms.anagrama-ed.es/view/10820/Petalos-Culturas,%20La%20Vanguardia.pdf">J. A. Masoliver Ródenas 在《La Vanguardia》Culturas 副刊的書評</a>說這篇沒有嫉妒，只有一種沒有情緒、沒有對話的偷窺；《El Cultural》說結尾留下一個謎，到底誰在看誰，兩個人事先又知道對方的什麼。</p>
+<h3>盆栽（Bonsái）</h3>
+<p>全書最長的一篇，在東京，雖然書裡從來沒寫出「東京」兩個字。敘事者岡田每個星期去青山的植物園溫室，跟一個叫村上的園丁聊天。他越來越喜歡仙人掌，慢慢發現自己是一株仙人掌，而妻子 Midori 是一株爬藤植物，兩個人最後分開了。Masoliver Ródenas 的書評說，對岡田來說，發現那座植物園跟那個園丁是一種詛咒（una maldición）。</p>
+<h3>碼頭那邊（Al otro lado del muelle）</h3>
+<p>一個少女到聖赫勒拿島（Santa Helena）上過暑假，那是一座漁村小島。她跟著一對年輕、熱情、有點嬉皮的長輩親戚（tíos），他們買了一棟老房子，整個夏天忙著修屋頂。她想暫時逃開爸媽的爭吵、逃開墨西哥城那間「骯髒的中學」（sórdida secundaria），也逃開自己對身體的自卑。</p>
+<p>中文書名就出自這一篇。她嚮往一種叫「真正的孤獨」（la Verdadera Soledad）的狀態。Masoliver Ródenas 說，這篇有一段剛開始的關係最後沒有成形，而「真正的孤獨」也只是一個到不了的地方，成了一座「不受歡迎的天堂」（indeseable paraíso）。</p>
+<h3>胃石（Bezoar）</h3>
+<p>一個模特兒住進戒癮診所，寫下自己每天的紀錄。她從小就有拔頭髮的強迫症，藏了很多年。篇名 bezoar 是醫學名詞，指吞下的頭髮或纖維在胃裡結成的硬塊。這篇的結論，Masoliver Ródenas 引了一句：</p>
+<p>en este mundo no caben dos personas iguales</p>
+<blockquote>
+<p>這個世界容不下兩個一樣的人</p>
+</blockquote>
+<h3>花瓣（Pétalos）</h3>
+<p>原書的書名篇。一個男人專門鑽進女廁，靠著一個女人留下的尿跡跟氣味想跟她建立關係。Masoliver Ródenas 叫它「一間廁所的故事」（la historia de un retrete），說這是全書最大膽、最怪的一篇；《El Cultural》說全書讓人不安的程度在這篇最高，甚至到了反感。簡體版有沒有收這一篇、改了什麼名字，我沒有查到。</p>
+<h2>《紅魚之姻》El matrimonio de los peces rojos</h2>
+<p>原書五篇，2013 年 4 月由西班牙的 Páginas de Espuma 出版，得到第三屆 Ribera del Duero 短篇小說國際獎。每篇都有一種動物或生物。西文維基引作者的話，這本書的主題是「人的動物性」（la animalidad de los seres humanos）。書前兩則題詞：</p>
+<p>Todos los animales saben lo que necesitan, excepto el hombre.（Plinio el Viejo）</p>
+<blockquote>
+<p>所有動物都知道自己需要什麼，除了人。（老普林尼）</p>
+</blockquote>
+<p>El hombre pertenece a esas especies animales que, cuando están heridas, pueden volverse particularmente feroces.（Gao Xingjian）</p>
+<blockquote>
+<p>人屬於那種受了傷就會變得特別凶猛的動物。（高行健）</p>
+</blockquote>
+<p>下面的中文篇名，除了書名篇，都是我照西文譯的，簡體版用的篇名我沒有查到。</p>
+<h3>紅魚之姻</h3>
+<p>故事在巴黎。開頭是「昨天下午，Oblomov 死了，我們最後一條紅魚」。敘事者是一個年輕的律師，請假準備生第一胎，她跟丈夫 Vincent 收到一對鬥魚（betta）當禮物。鬥魚的天性是彼此靠近就會攻擊，她看著魚缸裡兩條魚開始打架，也看著自己的婚姻慢慢出現裂縫。</p>
+<p>En general, se aprende mucho de los animales con los que convivimos, incluidos los peces.</p>
+<blockquote>
+<p>一般來說，跟我們一起生活的動物能教我們很多事，魚也一樣。</p>
+</blockquote>
+<p><a href="https://www.izquierdadiario.es/El-matrimonio-de-los-peces-rojos-de-Guadalupe-Nettel-95041">Ana Mirabal 2018 年在《La Izquierda Diario》的書評</a>引了另一句：</p>
+<p>Los peces son quizás los únicos animales domésticos que no hacen ruido. Pero estos me enseñaron que los gritos también pueden ser silenciosos.</p>
+<blockquote>
+<p>魚大概是唯一不出聲的寵物。可是這兩條魚讓我知道，吼叫也可以是無聲的。</p>
+</blockquote>
+<p>Mirabal 說，這一對鬥魚的天性讓牠們沒辦法不傷害對方就相處，對應的就是一段陷入危機的異性婚姻。</p>
+<h3>貓（Felina）</h3>
+<p>敘事者是大學生，養了一公一母兩隻貓，Greta 跟 Milton，跟牠們很親。西文維基的摘要寫，一個短暫的室友讓她意外懷孕，眼看要毀掉她讀博士的計畫，同一段時間 Greta 也懷孕、生了小貓。Mirabal 說這篇碰到意外懷孕、墮胎跟母職。</p>
+<h3>垃圾桶的戰爭（Guerra en los basureros）</h3>
+<p>敘事者長大後是大學的生物學教授，回想小時候。父母離婚、沒辦法照顧他，他被送去阿姨家住，那個家正在鬧蟑螂。僕人們對蟑螂展開一場滅絕戰。Mirabal 引了敘事者的話：</p>
+<p>la única compañía que tuve en ese momento fue la de una cucaracha muy pequeña que permaneció toda la noche junto al buró de la esquina</p>
+<blockquote>
+<p>那時候我唯一的同伴，是一隻很小的蟑螂，牠整晚都待在角落的床頭櫃旁邊。</p>
+</blockquote>
+<p>阿姨家的階級，西文維基寫上層階級，Mirabal 寫中產階級，兩邊不一樣。</p>
+<h3>黴菌（Hongos）</h3>
+<p>敘事者是一個音樂老師，跟一個有名的樂團指揮搞遠距離外遇，兩個人都各自結了婚，住在不同的國家。熱度退下來之後，兩人共有的生殖器黴菌感染，成了他們之間僅剩的聯繫。</p>
+<h3>北京的蛇（La serpiente de Beijín）</h3>
+<p>全書最後一篇。敘事者的父親是中國劇作家，小時候被法國家庭收養。父親第一次去中國回來以後變了一個人，在巴黎家裡的屋頂上蓋起一座像佛塔的小屋，又買了一條蛇養在上面。敘事者跟母親後來發現，父親在中國有過一段激情，那段回憶把他啃成了一個活死人。Mirabal 說這條孤單的毒蛇是喚醒這個活死人感覺的催化劑，這篇寫的是孤獨、悔恨跟不忠。</p>
+<h2>《獨生女兒》La hija única</h2>
+<p>2020 年 Anagrama 出版。英譯本 <em>Still Born</em>，Rosalind Harvey 譯。</p>
+<p>書的題獻寫給 Amelia Hinojosa，「她很慷慨地讓我講她故事的細節，也給了我必要時虛構的自由」。內特爾在 <a href="https://cms.anagrama-ed.es/view/23950/Nettel%20NH%20652%20-%20The%20Objective%20-%20Further.pdf">Ariana Basciani 2020 年為 The Objective 做的訪談</a>裡說，Alina 的故事是她一位很親的朋友的真實經歷。</p>
+<h3>第一部</h3>
+<p>小說開頭是一段序，敘事者 Laura 看著一個嬰兒睡覺。</p>
+<p>«Nada te sucederá mientras yo esté contigo», le prometo, aun sabiendo que miento, pues en el fondo soy tan impotente y vulnerable como él.</p>
+<blockquote>
+<p>「只要我在你身邊，你什麼事都不會有。」我這樣答應他，明知道自己在說謊，因為說到底，我跟他一樣無能為力、一樣脆弱。</p>
+</blockquote>
+<p>第一節從隔壁搬來的新鄰居講起。那家的小男孩每天下午放學回家，一進門就大吼大叫、摔門、丟東西。Laura 從來沒見過他，只聽得到聲音。她接著說自己跟小孩一直處不來。</p>
+<p>Durante años traté de convencer a mis amigas de que reproducirse constituía un error irreparable.</p>
+<blockquote>
+<p>好幾年的時間，我一直想說服我的朋友們，生小孩是一個無法挽回的錯。</p>
+</blockquote>
+<p>她的理由是懷孕九個月、餵奶六個月、整個童年的熬夜、整個青春期的擔心，而且社會就是設計成由女人、不是男人來顧小孩，女人往往要犧牲工作、獨處、情慾，有時還有伴侶。</p>
+<p>第二節倒回她二十幾歲在巴黎念文學博士的時候。她認識了 Alina，兩個人都很討厭她們私下叫做「人類的腳鐐」（el grillete humano）的東西。Alina 薪水比她高一倍，但要寄一大半回墨西哥，因為爸爸病了很多年，媽媽中風還在復健。一個派對結束的深夜，Laura 替 Alina 算塔羅牌，翻出了皇后、寶劍六、死神跟吊人。她看到的是一場會改變 Alina 一生的悲劇，卻笑著換了一個說法。</p>
+<p>– Aquí dice que serás madre y que tu vida se volverá un claustro.</p>
+<blockquote>
+<p>「這裡說你會當媽媽，你的人生會變成一座修道院。」</p>
+</blockquote>
+<p>Alina 搖頭大笑，以為她在開玩笑。後來 Alina 回墨西哥，在畫廊找到工作，認識了 Aurelio；Laura 去南亞旅行，在佛寺裡看那些剃了頭、放棄家庭生活的尼姑。試讀到這裡為止。</p>
+<p>接下來的情節來自西文書評。Laura 決定不生，去做了輸卵管結紮。Alina 過了三十歲想要小孩，跟 Aurelio 一起計畫。懷孕八個月時，醫生告訴她胎兒的腦沒有正常長大，<a href="https://cms.anagrama-ed.es/view/23907/Nettel%20NH%20652%20-%20El%20Pa%C3%ADs%20-%20Babelia.pdf">Anna Caballé 2020 年在《El País》Babelia 的書評</a>寫的病名是 microlisencefalia（小頭無腦迴症），孩子撐不過出生。<a href="https://cms.anagrama-ed.es/view/24318/Nettel%20NH%20652%20-%20laizquierdadiario.com,%2021%20de%20dic..pdf">Uliana Vera Ibáñez 2020 年在《La Izquierda Diario》阿根廷版的書評</a>引了小說裡的一段：醫生從頭到尾沒有提議中止妊娠，墨西哥的法律禁止懷孕四個月以後墮胎，不過在這種情況下有些醫生會接受。Alina 在孩子出生前替她取名 Inés。</p>
+<p>同一段時間，Laura 開始跟隔壁那對母子來往。媽媽 Doris 是寡婦，丈夫在一場車禍裡死了，兒子 Nicolás 從那之後會失控發飆。Laura 照顧了 Nicolás 幾天。<a href="https://cms.anagrama-ed.es/view/23831/Nettel%20NH%20652%20-%20La%20Vanguardia%20%282%29.pdf">J. A. Masoliver Ródenas 2020 年在《La Vanguardia》的書評</a>引了 Doris 的說法，她丈夫死後「忘了怎麼開心」，覺得當初不生這個孩子比較好。Laura 跟自己母親的關係也不好。</p>
+<p>Laura 的陽台上還有一窩鴿子。孵出來的雛鳥長得一點都不像鴿子，是另一種鳥把蛋下在鴿子的巢裡，鴿子把別人的孩子當寶貝養大。Masoliver Ródenas 說這是巢寄生（parasitismo）。他也提到小說裡有一個叫 La Colmena（蜂巢）的女性主義團體。</p>
+<h3>第二部</h3>
+<p>Caballé 說這本書分成兩部，因為胎兒走完出生那三十公分以後，個人跟家庭的一切都變了。<a href="https://cms.anagrama-ed.es/view/24278/Nettel%20NH%20652%20-%20Solidaridad%20Digital%20-%20E.pdf">Esther Peñas 2020 年在 Solidaridad Digital 的訪談</a>問到 Inés 最愛的歌（Hit the Road, Jack 跟 El Noa, Noa），所以 Inés 出生後活了下來，英文書名 <em>Still Born</em> 的雙關也在這裡：stillborn 是死產，still born 是「還是生下來了」。第二部的情節細節跟結局，我讀到的書評都沒有寫。</p>
+<p>Caballé 這樣描述三個女人的位置：不想當母親的人（Laura）自然地當起了母親，已經是母親的人（Doris）躲回自己裡面，而母親當不成的人（Alina）挑起了另一個人的重擔。</p>
+<h2>版本</h2>
+<p>三本簡體版都是 2025 年 8 月，同一套「瓜達盧佩·內特爾作品系列」，野 spring 出品。譯者：《真正的孤獨》周妤婕，《紅魚之姻》周園、周妤婕，《獨生女兒》童亞星。《獨生女兒》頁數博客來寫 295 頁，豆瓣寫 304 頁。博客來上架的是簡體進口版，我沒有查到繁中版。</p>
+<p>英譯本有三本：《真正的孤獨》收在 <em>Bezoar &#x26; Other Unsettling Stories</em>（2020），《紅魚之姻》是 <em>Natural Histories</em>，《獨生女兒》是 <em>Still Born</em>。</p>
+<p>這篇的西文引文都出自原文：《獨生女兒》的來自 Anagrama 試讀，《紅魚之姻》書名篇那句來自 Páginas de Espuma 試讀，其他是西文書評引的句子。中文都是我譯的，沒有拿中譯本核對。這篇筆記沒有一本是讀完全書寫的：《真正的孤獨》六篇都有書評可以對，《紅魚之姻》只拿到每篇的設定，《獨生女兒》讀了原文前兩節跟幾篇書評，第二部的細節跟結局沒有材料。</p>
+<h2>書評</h2>
+<ul>
+<li><a href="https://cms.anagrama-ed.es/view/10820/Petalos-Culturas,%20La%20Vanguardia.pdf">J. A. Masoliver Ródenas 在《La Vanguardia》Culturas 副刊評《Pétalos》</a>（2008，Anagrama 存檔的剪報沒有印日期）：說這本書唯一的毛病是書名，這些故事是讓人「不安」（inquietantes），不是讓人「不舒服」（incómodas）。他把〈百葉窗後〉叫做 Cortázar 式的故事，把〈盆栽〉跟 Cortázar 的〈美西螈〉（Axolotl）並列，又說內特爾的寫法更接近墨西哥的 Mario Bellatín。</li>
+<li><a href="https://cms.anagrama-ed.es/view/10822/Petalos,%20El%20Mundo.pdf">《El Cultural》評《Pétalos》</a>（2008 年 9 月 11 日，剪報上沒有署名）：說〈盆栽〉是全書最長、最用心的一篇，〈碼頭那邊〉才是「這本集子的珠寶」（la joya de la colección）。</li>
+<li><a href="https://elcultural.com/el-matrimonio-de-los-peces-rojos">Ricardo Senabre 2013 年在《El Cultural》評《El matrimonio de los peces rojos》</a>：照西文維基的摘要，他稱讚書名篇、〈貓〉跟〈黴菌〉，批評〈垃圾桶的戰爭〉跟〈北京的蛇〉塞了太多不必要的細節。這篇我沒有讀到原文。</li>
+<li><a href="https://www.izquierdadiario.es/El-matrimonio-de-los-peces-rojos-de-Guadalupe-Nettel-95041">Ana Mirabal 2018 年在《La Izquierda Diario》評《El matrimonio de los peces rojos》</a>：說動物在每一篇裡都像一面鏡子，主角從牠們身上看見自己的痛苦。</li>
+<li><a href="https://cms.anagrama-ed.es/view/23907/Nettel%20NH%20652%20-%20El%20Pa%C3%ADs%20-%20Babelia.pdf">Anna Caballé 2020 年在《El País》Babelia 評《La hija única》</a>：說它結構完整、處處平衡，連鴿子窩都放得剛好，並把 Alina 的故事拿來跟 William Kotzwinkle 的《The Swimmer in the Secret Sea》（1975）對照，說內特爾寫的是那本書的反面。</li>
+<li><a href="https://cms.anagrama-ed.es/view/23831/Nettel%20NH%20652%20-%20La%20Vanguardia%20%282%29.pdf">J. A. Masoliver Ródenas 2020 年在《La Vanguardia》評《La hija única》</a>：說短章節讓小說讀起來很直接，文字清楚，可是書裡滿是曖昧跟矛盾，很容易被簡化。</li>
+</ul>15:T423d,
+三本書 2025 年 8 月由廣西師範大學出版社同時出簡體版。《真正的孤獨》原書是 2008 年的短篇集 *Pétalos y otras historias incómodas*，《紅魚之姻》是 2013 年的短篇集 *El matrimonio de los peces rojos*，《獨生女兒》是 2020 年的長篇 *La hija única*。
+
+這份筆記沒有讀中譯本。材料有：
+
+- [Anagrama 的《La hija única》試讀](https://www.anagrama-ed.es/noticias/empieza-a-leer/empieza-a-leer-la-hija-unica-de-guadalupe-nettel-538?empiezaLeer=true)
+- [Páginas de Espuma 的《El matrimonio de los peces rojos》試讀](https://paginasdeespuma.com/imagenes/extracto_nettel_guadalupe_el_matrimonio_de_los_peces_rojos.pdf)
+- [西文維基的《El matrimonio de los peces rojos》條目](https://es.wikipedia.org/wiki/El_matrimonio_de_los_peces_rojos)
+- 西班牙、墨西哥、阿根廷報刊的西文書評，連結在下面引用的地方
+
+內特爾 1973 年生於墨西哥城，在巴黎的社會科學高等研究院（EHESS）拿了博士。2014 年以長篇《冬日之後》（*Después del invierno*）得到西班牙的 Herralde 小說獎。
+
+## 《真正的孤獨》Pétalos y otras historias incómodas
+
+原書六篇，Anagrama 2008 年出版，144 頁。西文書名直譯是「花瓣及其他令人不舒服的故事」，簡體版改用其中一篇裡的「真正的孤獨」當書名。
+
+### 垂瞼（Ptosis）
+
+原書的第一篇。敘事者是巴黎一間眼瞼整形診所的攝影師，工作是替病人拍手術前、手術後的眼皮。他走在路上，也會看路人的眼皮，就像別人看風景、看櫥窗。後來他拍到一位長髮的女病人，眼皮讓他著迷，他愛上了她。
+
+No creo que haya mucha diferencia entre un aleteo y un batir de pestañas.
+
+> 我不覺得翅膀拍一下跟睫毛眨一下，有多大的差別。
+
+他跟她在手術前一起散了一次步，這一次散步就是他全部的幸福。
+
+De haber llevado la cámara tendría ahora alguna prueba, no sólo de la mujer ideal sino también del día más alegre de mi vida.
+
+> 要是那天我帶了相機，現在就會有一點證據，證明那個理想的女人，也證明我一生中最快樂的那一天。
+
+[《El Cultural》2008 年的書評](https://cms.anagrama-ed.es/view/10822/Petalos,%20El%20Mundo.pdf)說，這篇的敘事者會去質疑什麼才算畸形（qué sea lo monstruoso）。他的工作是幫醫生把「不正常」的眼皮修好，他愛上的卻是那個還沒被修好的眼皮。
+
+### 百葉窗後（Transpersiana）
+
+一個女人從窗戶看對面大樓，看到一個男人，那個男人也許是她以前的情人，也許是她丈夫，正跟一個腿細、胸大的女人在一起。那個女人沒有脫下灰絲襪跟黑洋裝，因為男人最後走進廚房自慰。[J. A. Masoliver Ródenas 在《La Vanguardia》Culturas 副刊的書評](https://cms.anagrama-ed.es/view/10820/Petalos-Culturas,%20La%20Vanguardia.pdf)說這篇沒有嫉妒，只有一種沒有情緒、沒有對話的偷窺；《El Cultural》說結尾留下一個謎，到底誰在看誰，兩個人事先又知道對方的什麼。
+
+### 盆栽（Bonsái）
+
+全書最長的一篇，在東京，雖然書裡從來沒寫出「東京」兩個字。敘事者岡田每個星期去青山的植物園溫室，跟一個叫村上的園丁聊天。他越來越喜歡仙人掌，慢慢發現自己是一株仙人掌，而妻子 Midori 是一株爬藤植物，兩個人最後分開了。Masoliver Ródenas 的書評說，對岡田來說，發現那座植物園跟那個園丁是一種詛咒（una maldición）。
+
+### 碼頭那邊（Al otro lado del muelle）
+
+一個少女到聖赫勒拿島（Santa Helena）上過暑假，那是一座漁村小島。她跟著一對年輕、熱情、有點嬉皮的長輩親戚（tíos），他們買了一棟老房子，整個夏天忙著修屋頂。她想暫時逃開爸媽的爭吵、逃開墨西哥城那間「骯髒的中學」（sórdida secundaria），也逃開自己對身體的自卑。
+
+中文書名就出自這一篇。她嚮往一種叫「真正的孤獨」（la Verdadera Soledad）的狀態。Masoliver Ródenas 說，這篇有一段剛開始的關係最後沒有成形，而「真正的孤獨」也只是一個到不了的地方，成了一座「不受歡迎的天堂」（indeseable paraíso）。
+
+### 胃石（Bezoar）
+
+一個模特兒住進戒癮診所，寫下自己每天的紀錄。她從小就有拔頭髮的強迫症，藏了很多年。篇名 bezoar 是醫學名詞，指吞下的頭髮或纖維在胃裡結成的硬塊。這篇的結論，Masoliver Ródenas 引了一句：
+
+en este mundo no caben dos personas iguales
+
+> 這個世界容不下兩個一樣的人
+
+### 花瓣（Pétalos）
+
+原書的書名篇。一個男人專門鑽進女廁，靠著一個女人留下的尿跡跟氣味想跟她建立關係。Masoliver Ródenas 叫它「一間廁所的故事」（la historia de un retrete），說這是全書最大膽、最怪的一篇；《El Cultural》說全書讓人不安的程度在這篇最高，甚至到了反感。簡體版有沒有收這一篇、改了什麼名字，我沒有查到。
+
+## 《紅魚之姻》El matrimonio de los peces rojos
+
+原書五篇，2013 年 4 月由西班牙的 Páginas de Espuma 出版，得到第三屆 Ribera del Duero 短篇小說國際獎。每篇都有一種動物或生物。西文維基引作者的話，這本書的主題是「人的動物性」（la animalidad de los seres humanos）。書前兩則題詞：
+
+Todos los animales saben lo que necesitan, excepto el hombre.（Plinio el Viejo）
+
+> 所有動物都知道自己需要什麼，除了人。（老普林尼）
+
+El hombre pertenece a esas especies animales que, cuando están heridas, pueden volverse particularmente feroces.（Gao Xingjian）
+
+> 人屬於那種受了傷就會變得特別凶猛的動物。（高行健）
+
+下面的中文篇名，除了書名篇，都是我照西文譯的，簡體版用的篇名我沒有查到。
+
+### 紅魚之姻
+
+故事在巴黎。開頭是「昨天下午，Oblomov 死了，我們最後一條紅魚」。敘事者是一個年輕的律師，請假準備生第一胎，她跟丈夫 Vincent 收到一對鬥魚（betta）當禮物。鬥魚的天性是彼此靠近就會攻擊，她看著魚缸裡兩條魚開始打架，也看著自己的婚姻慢慢出現裂縫。
+
+En general, se aprende mucho de los animales con los que convivimos, incluidos los peces.
+
+> 一般來說，跟我們一起生活的動物能教我們很多事，魚也一樣。
+
+[Ana Mirabal 2018 年在《La Izquierda Diario》的書評](https://www.izquierdadiario.es/El-matrimonio-de-los-peces-rojos-de-Guadalupe-Nettel-95041)引了另一句：
+
+Los peces son quizás los únicos animales domésticos que no hacen ruido. Pero estos me enseñaron que los gritos también pueden ser silenciosos.
+
+> 魚大概是唯一不出聲的寵物。可是這兩條魚讓我知道，吼叫也可以是無聲的。
+
+Mirabal 說，這一對鬥魚的天性讓牠們沒辦法不傷害對方就相處，對應的就是一段陷入危機的異性婚姻。
+
+### 貓（Felina）
+
+敘事者是大學生，養了一公一母兩隻貓，Greta 跟 Milton，跟牠們很親。西文維基的摘要寫，一個短暫的室友讓她意外懷孕，眼看要毀掉她讀博士的計畫，同一段時間 Greta 也懷孕、生了小貓。Mirabal 說這篇碰到意外懷孕、墮胎跟母職。
+
+### 垃圾桶的戰爭（Guerra en los basureros）
+
+敘事者長大後是大學的生物學教授，回想小時候。父母離婚、沒辦法照顧他，他被送去阿姨家住，那個家正在鬧蟑螂。僕人們對蟑螂展開一場滅絕戰。Mirabal 引了敘事者的話：
+
+la única compañía que tuve en ese momento fue la de una cucaracha muy pequeña que permaneció toda la noche junto al buró de la esquina
+
+> 那時候我唯一的同伴，是一隻很小的蟑螂，牠整晚都待在角落的床頭櫃旁邊。
+
+阿姨家的階級，西文維基寫上層階級，Mirabal 寫中產階級，兩邊不一樣。
+
+### 黴菌（Hongos）
+
+敘事者是一個音樂老師，跟一個有名的樂團指揮搞遠距離外遇，兩個人都各自結了婚，住在不同的國家。熱度退下來之後，兩人共有的生殖器黴菌感染，成了他們之間僅剩的聯繫。
+
+### 北京的蛇（La serpiente de Beijín）
+
+全書最後一篇。敘事者的父親是中國劇作家，小時候被法國家庭收養。父親第一次去中國回來以後變了一個人，在巴黎家裡的屋頂上蓋起一座像佛塔的小屋，又買了一條蛇養在上面。敘事者跟母親後來發現，父親在中國有過一段激情，那段回憶把他啃成了一個活死人。Mirabal 說這條孤單的毒蛇是喚醒這個活死人感覺的催化劑，這篇寫的是孤獨、悔恨跟不忠。
+
+## 《獨生女兒》La hija única
+
+2020 年 Anagrama 出版。英譯本 *Still Born*，Rosalind Harvey 譯。
+
+書的題獻寫給 Amelia Hinojosa，「她很慷慨地讓我講她故事的細節，也給了我必要時虛構的自由」。內特爾在 [Ariana Basciani 2020 年為 The Objective 做的訪談](https://cms.anagrama-ed.es/view/23950/Nettel%20NH%20652%20-%20The%20Objective%20-%20Further.pdf)裡說，Alina 的故事是她一位很親的朋友的真實經歷。
+
+### 第一部
+
+小說開頭是一段序，敘事者 Laura 看著一個嬰兒睡覺。
+
+«Nada te sucederá mientras yo esté contigo», le prometo, aun sabiendo que miento, pues en el fondo soy tan impotente y vulnerable como él.
+
+> 「只要我在你身邊，你什麼事都不會有。」我這樣答應他，明知道自己在說謊，因為說到底，我跟他一樣無能為力、一樣脆弱。
+
+第一節從隔壁搬來的新鄰居講起。那家的小男孩每天下午放學回家，一進門就大吼大叫、摔門、丟東西。Laura 從來沒見過他，只聽得到聲音。她接著說自己跟小孩一直處不來。
+
+Durante años traté de convencer a mis amigas de que reproducirse constituía un error irreparable.
+
+> 好幾年的時間，我一直想說服我的朋友們，生小孩是一個無法挽回的錯。
+
+她的理由是懷孕九個月、餵奶六個月、整個童年的熬夜、整個青春期的擔心，而且社會就是設計成由女人、不是男人來顧小孩，女人往往要犧牲工作、獨處、情慾，有時還有伴侶。
+
+第二節倒回她二十幾歲在巴黎念文學博士的時候。她認識了 Alina，兩個人都很討厭她們私下叫做「人類的腳鐐」（el grillete humano）的東西。Alina 薪水比她高一倍，但要寄一大半回墨西哥，因為爸爸病了很多年，媽媽中風還在復健。一個派對結束的深夜，Laura 替 Alina 算塔羅牌，翻出了皇后、寶劍六、死神跟吊人。她看到的是一場會改變 Alina 一生的悲劇，卻笑著換了一個說法。
+
+– Aquí dice que serás madre y que tu vida se volverá un claustro.
+
+> 「這裡說你會當媽媽，你的人生會變成一座修道院。」
+
+Alina 搖頭大笑，以為她在開玩笑。後來 Alina 回墨西哥，在畫廊找到工作，認識了 Aurelio；Laura 去南亞旅行，在佛寺裡看那些剃了頭、放棄家庭生活的尼姑。試讀到這裡為止。
+
+接下來的情節來自西文書評。Laura 決定不生，去做了輸卵管結紮。Alina 過了三十歲想要小孩，跟 Aurelio 一起計畫。懷孕八個月時，醫生告訴她胎兒的腦沒有正常長大，[Anna Caballé 2020 年在《El País》Babelia 的書評](https://cms.anagrama-ed.es/view/23907/Nettel%20NH%20652%20-%20El%20Pa%C3%ADs%20-%20Babelia.pdf)寫的病名是 microlisencefalia（小頭無腦迴症），孩子撐不過出生。[Uliana Vera Ibáñez 2020 年在《La Izquierda Diario》阿根廷版的書評](https://cms.anagrama-ed.es/view/24318/Nettel%20NH%20652%20-%20laizquierdadiario.com,%2021%20de%20dic..pdf)引了小說裡的一段：醫生從頭到尾沒有提議中止妊娠，墨西哥的法律禁止懷孕四個月以後墮胎，不過在這種情況下有些醫生會接受。Alina 在孩子出生前替她取名 Inés。
+
+同一段時間，Laura 開始跟隔壁那對母子來往。媽媽 Doris 是寡婦，丈夫在一場車禍裡死了，兒子 Nicolás 從那之後會失控發飆。Laura 照顧了 Nicolás 幾天。[J. A. Masoliver Ródenas 2020 年在《La Vanguardia》的書評](https://cms.anagrama-ed.es/view/23831/Nettel%20NH%20652%20-%20La%20Vanguardia%20%282%29.pdf)引了 Doris 的說法，她丈夫死後「忘了怎麼開心」，覺得當初不生這個孩子比較好。Laura 跟自己母親的關係也不好。
+
+Laura 的陽台上還有一窩鴿子。孵出來的雛鳥長得一點都不像鴿子，是另一種鳥把蛋下在鴿子的巢裡，鴿子把別人的孩子當寶貝養大。Masoliver Ródenas 說這是巢寄生（parasitismo）。他也提到小說裡有一個叫 La Colmena（蜂巢）的女性主義團體。
+
+### 第二部
+
+Caballé 說這本書分成兩部，因為胎兒走完出生那三十公分以後，個人跟家庭的一切都變了。[Esther Peñas 2020 年在 Solidaridad Digital 的訪談](https://cms.anagrama-ed.es/view/24278/Nettel%20NH%20652%20-%20Solidaridad%20Digital%20-%20E.pdf)問到 Inés 最愛的歌（Hit the Road, Jack 跟 El Noa, Noa），所以 Inés 出生後活了下來，英文書名 *Still Born* 的雙關也在這裡：stillborn 是死產，still born 是「還是生下來了」。第二部的情節細節跟結局，我讀到的書評都沒有寫。
+
+Caballé 這樣描述三個女人的位置：不想當母親的人（Laura）自然地當起了母親，已經是母親的人（Doris）躲回自己裡面，而母親當不成的人（Alina）挑起了另一個人的重擔。
+
+## 版本
+
+三本簡體版都是 2025 年 8 月，同一套「瓜達盧佩·內特爾作品系列」，野 spring 出品。譯者：《真正的孤獨》周妤婕，《紅魚之姻》周園、周妤婕，《獨生女兒》童亞星。《獨生女兒》頁數博客來寫 295 頁，豆瓣寫 304 頁。博客來上架的是簡體進口版，我沒有查到繁中版。
+
+英譯本有三本：《真正的孤獨》收在 *Bezoar & Other Unsettling Stories*（2020），《紅魚之姻》是 *Natural Histories*，《獨生女兒》是 *Still Born*。
+
+這篇的西文引文都出自原文：《獨生女兒》的來自 Anagrama 試讀，《紅魚之姻》書名篇那句來自 Páginas de Espuma 試讀，其他是西文書評引的句子。中文都是我譯的，沒有拿中譯本核對。這篇筆記沒有一本是讀完全書寫的：《真正的孤獨》六篇都有書評可以對，《紅魚之姻》只拿到每篇的設定，《獨生女兒》讀了原文前兩節跟幾篇書評，第二部的細節跟結局沒有材料。
+
+## 書評
+
+- [J. A. Masoliver Ródenas 在《La Vanguardia》Culturas 副刊評《Pétalos》](https://cms.anagrama-ed.es/view/10820/Petalos-Culturas,%20La%20Vanguardia.pdf)（2008，Anagrama 存檔的剪報沒有印日期）：說這本書唯一的毛病是書名，這些故事是讓人「不安」（inquietantes），不是讓人「不舒服」（incómodas）。他把〈百葉窗後〉叫做 Cortázar 式的故事，把〈盆栽〉跟 Cortázar 的〈美西螈〉（Axolotl）並列，又說內特爾的寫法更接近墨西哥的 Mario Bellatín。
+- [《El Cultural》評《Pétalos》](https://cms.anagrama-ed.es/view/10822/Petalos,%20El%20Mundo.pdf)（2008 年 9 月 11 日，剪報上沒有署名）：說〈盆栽〉是全書最長、最用心的一篇，〈碼頭那邊〉才是「這本集子的珠寶」（la joya de la colección）。
+- [Ricardo Senabre 2013 年在《El Cultural》評《El matrimonio de los peces rojos》](https://elcultural.com/el-matrimonio-de-los-peces-rojos)：照西文維基的摘要，他稱讚書名篇、〈貓〉跟〈黴菌〉，批評〈垃圾桶的戰爭〉跟〈北京的蛇〉塞了太多不必要的細節。這篇我沒有讀到原文。
+- [Ana Mirabal 2018 年在《La Izquierda Diario》評《El matrimonio de los peces rojos》](https://www.izquierdadiario.es/El-matrimonio-de-los-peces-rojos-de-Guadalupe-Nettel-95041)：說動物在每一篇裡都像一面鏡子，主角從牠們身上看見自己的痛苦。
+- [Anna Caballé 2020 年在《El País》Babelia 評《La hija única》](https://cms.anagrama-ed.es/view/23907/Nettel%20NH%20652%20-%20El%20Pa%C3%ADs%20-%20Babelia.pdf)：說它結構完整、處處平衡，連鴿子窩都放得剛好，並把 Alina 的故事拿來跟 William Kotzwinkle 的《The Swimmer in the Secret Sea》（1975）對照，說內特爾寫的是那本書的反面。
+- [J. A. Masoliver Ródenas 2020 年在《La Vanguardia》評《La hija única》](https://cms.anagrama-ed.es/view/23831/Nettel%20NH%20652%20-%20La%20Vanguardia%20%282%29.pdf)：說短章節讓小說讀起來很直接，文字清楚，可是書裡滿是曖昧跟矛盾，很容易被簡化。
+16:T5a18,LS0tCnRpdGxlOiAi55Oc6YGU55un5L2pwrflhafnibnniL7nmoTkuInmnKzmm7ggR3VhZGFsdXBlIE5ldHRlbCIKZGF0ZTogMjAyNi0xMi0xN1QxNTo0MzoxMgp0YWdzOiBbYm9vaywgbGl0ZXJhdHVyZSwgbmV0dGVsXQpkZXNjcmlwdGlvbjogIuWiqOilv+WTpeS9nOWutuWFp+eJueeIvuaKiuS6uuaUvuWcqOS4gOWwjemspemtmuOAgeS4gOebhuS7meS6uuaOjOOAgeS4gOeqqem0v+WtkOaXgemCiu+8jOWvq+S6uui3n+S6uuS5i+mWk+malOiRl+S7gOm6vOOAguOAiuecn+ato+eahOWtpOeNqOOAi+OAiue0hemtmuS5i+Wnu+OAi+OAiueNqOeUn+Wls+WFkuOAi+mAkOevh+aRmOimgeOAgiIKLS0tCgrkuInmnKzmm7ggMjAyNSDlubQgOCDmnIjnlLHlu6Popb/luKvnr4TlpKflrbjlh7rniYjnpL7lkIzmmYLlh7rnsKHpq5TniYjjgILjgIrnnJ/mraPnmoTlraTnjajjgIvljp/mm7jmmK8gMjAwOCDlubTnmoTnn63nr4fpm4YgKlDDqXRhbG9zIHkgb3RyYXMgaGlzdG9yaWFzIGluY8OzbW9kYXMq77yM44CK57SF6a2a5LmL5ae744CL5pivIDIwMTMg5bm055qE55+t56+H6ZuGICpFbCBtYXRyaW1vbmlvIGRlIGxvcyBwZWNlcyByb2pvcyrvvIzjgIrnjajnlJ/lpbPlhZLjgIvmmK8gMjAyMCDlubTnmoTplbfnr4cgKkxhIGhpamEgw7puaWNhKuOAggoK6YCZ5Lu9562G6KiY5rKS5pyJ6K6A5Lit6K2v5pys44CC5p2Q5paZ5pyJ77yaCgotIFtBbmFncmFtYSDnmoTjgIpMYSBoaWphIMO6bmljYeOAi+ippuiugF0oaHR0cHM6Ly93d3cuYW5hZ3JhbWEtZWQuZXMvbm90aWNpYXMvZW1waWV6YS1hLWxlZXIvZW1waWV6YS1hLWxlZXItbGEtaGlqYS11bmljYS1kZS1ndWFkYWx1cGUtbmV0dGVsLTUzOD9lbXBpZXphTGVlcj10cnVlKQotIFtQw6FnaW5hcyBkZSBFc3B1bWEg55qE44CKRWwgbWF0cmltb25pbyBkZSBsb3MgcGVjZXMgcm9qb3PjgIvoqaboroBdKGh0dHBzOi8vcGFnaW5hc2RlZXNwdW1hLmNvbS9pbWFnZW5lcy9leHRyYWN0b19uZXR0ZWxfZ3VhZGFsdXBlX2VsX21hdHJpbW9uaW9fZGVfbG9zX3BlY2VzX3Jvam9zLnBkZikKLSBb6KW/5paH57at5Z+655qE44CKRWwgbWF0cmltb25pbyBkZSBsb3MgcGVjZXMgcm9qb3PjgIvmop3nm65dKGh0dHBzOi8vZXMud2lraXBlZGlhLm9yZy93aWtpL0VsX21hdHJpbW9uaW9fZGVfbG9zX3BlY2VzX3Jvam9zKQotIOilv+ePreeJmeOAgeWiqOilv+WTpeOAgemYv+agueW7t+WgseWIiueahOilv+aWh+abuOiple+8jOmAo+e1kOWcqOS4i+mdouW8leeUqOeahOWcsOaWuQoK5YWn54m554i+IDE5NzMg5bm055Sf5pa85aKo6KW/5ZOl5Z+O77yM5Zyo5be06buO55qE56S+5pyD56eR5a246auY562J56CU56m26Zmi77yIRUhFU1PvvInmi7/kuobljZrlo6vjgIIyMDE0IOW5tOS7pemVt+evh+OAiuWGrOaXpeS5i+W+jOOAi++8iCpEZXNwdcOpcyBkZWwgaW52aWVybm8q77yJ5b6X5Yiw6KW/54+t54mZ55qEIEhlcnJhbGRlIOWwj+iqqueNjuOAggoKIyMg44CK55yf5q2j55qE5a2k542o44CLUMOpdGFsb3MgeSBvdHJhcyBoaXN0b3JpYXMgaW5jw7Ntb2RhcwoK5Y6f5pu45YWt56+H77yMQW5hZ3JhbWEgMjAwOCDlubTlh7rniYjvvIwxNDQg6aCB44CC6KW/5paH5pu45ZCN55u06K2v5piv44CM6Iqx55Oj5Y+K5YW25LuW5Luk5Lq65LiN6IiS5pyN55qE5pWF5LqL44CN77yM57Ch6auU54mI5pS555So5YW25Lit5LiA56+H6KOh55qE44CM55yf5q2j55qE5a2k542o44CN55W25pu45ZCN44CCCgojIyMg5Z6C556877yIUHRvc2lz77yJCgrljp/mm7jnmoTnrKzkuIDnr4fjgILmlZjkuovogIXmmK/lt7Tpu47kuIDplpPnnLznnrzmlbTlvaLoqLrmiYDnmoTmlJ3lvbHluKvvvIzlt6XkvZzmmK/mm7/nl4Xkurrmi43miYvooZPliY3jgIHmiYvooZPlvoznmoTnnLznmq7jgILku5botbDlnKjot6/kuIrvvIzkuZ/mnIPnnIvot6/kurrnmoTnnLznmq7vvIzlsLHlg4/liKXkurrnnIvpoqjmma/jgIHnnIvmq6XnqpfjgILlvozkvobku5bmi43liLDkuIDkvY3plbfpq67nmoTlpbPnl4XkurrvvIznnLznmq7orpPku5bokZfov7fvvIzku5bmhJvkuIrkuoblpbnjgIIKCk5vIGNyZW8gcXVlIGhheWEgbXVjaGEgZGlmZXJlbmNpYSBlbnRyZSB1biBhbGV0ZW8geSB1biBiYXRpciBkZSBwZXN0YcOxYXMuCgo+IOaIkeS4jeimuuW+l+e/heiGgOaLjeS4gOS4i+i3n+edq+avm+ecqOS4gOS4i++8jOacieWkmuWkp+eahOW3ruWIpeOAggoK5LuW6Lef5aW55Zyo5omL6KGT5YmN5LiA6LW35pWj5LqG5LiA5qyh5q2l77yM6YCZ5LiA5qyh5pWj5q2l5bCx5piv5LuW5YWo6YOo55qE5bm456aP44CCCgpEZSBoYWJlciBsbGV2YWRvIGxhIGPDoW1hcmEgdGVuZHLDrWEgYWhvcmEgYWxndW5hIHBydWViYSwgbm8gc8OzbG8gZGUgbGEgbXVqZXIgaWRlYWwgc2lubyB0YW1iacOpbiBkZWwgZMOtYSBtw6FzIGFsZWdyZSBkZSBtaSB2aWRhLgoKPiDopoHmmK/pgqPlpKnmiJHluLbkuobnm7jmqZ/vvIznj77lnKjlsLHmnIPmnInkuIDpu57orYnmk5rvvIzorYnmmI7pgqPlgIvnkIbmg7PnmoTlpbPkurrvvIzkuZ/orYnmmI7miJHkuIDnlJ/kuK3mnIDlv6vmqILnmoTpgqPkuIDlpKnjgIIKClvjgIpFbCBDdWx0dXJhbOOAizIwMDgg5bm055qE5pu46KmVXShodHRwczovL2Ntcy5hbmFncmFtYS1lZC5lcy92aWV3LzEwODIyL1BldGFsb3MsJTIwRWwlMjBNdW5kby5wZGYp6Kqq77yM6YCZ56+H55qE5pWY5LqL6ICF5pyD5Y676LOq55aR5LuA6bq85omN566X55W45b2i77yIcXXDqSBzZWEgbG8gbW9uc3RydW9zb++8ieOAguS7lueahOW3peS9nOaYr+W5q+mGq+eUn+aKiuOAjOS4jeato+W4uOOAjeeahOecvOearuS/ruWlve+8jOS7luaEm+S4iueahOWNu+aYr+mCo+WAi+mChOaykuiiq+S/ruWlveeahOecvOearuOAggoKIyMjIOeZvuiRieeql+W+jO+8iFRyYW5zcGVyc2lhbmHvvIkKCuS4gOWAi+Wls+S6uuW+nueql+aItueci+WwjemdouWkp+aok++8jOeci+WIsOS4gOWAi+eUt+S6uu+8jOmCo+WAi+eUt+S6uuS5n+ioseaYr+WlueS7peWJjeeahOaDheS6uu+8jOS5n+ioseaYr+WlueS4iOWkq++8jOato+i3n+S4gOWAi+iFv+e0sOOAgeiDuOWkp+eahOWls+S6uuWcqOS4gOi1t+OAgumCo+WAi+Wls+S6uuaykuacieiEq+S4i+eBsOe1suilqui3n+m7kea0i+ijne+8jOWboOeCuueUt+S6uuacgOW+jOi1sOmAsuW7muaIv+iHquaFsOOAgltKLiBBLiBNYXNvbGl2ZXIgUsOzZGVuYXMg5Zyo44CKTGEgVmFuZ3VhcmRpYeOAi0N1bHR1cmFzIOWJr+WIiueahOabuOiplV0oaHR0cHM6Ly9jbXMuYW5hZ3JhbWEtZWQuZXMvdmlldy8xMDgyMC9QZXRhbG9zLUN1bHR1cmFzLCUyMExhJTIwVmFuZ3VhcmRpYS5wZGYp6Kqq6YCZ56+H5rKS5pyJ5auJ5aaS77yM5Y+q5pyJ5LiA56iu5rKS5pyJ5oOF57eS44CB5rKS5pyJ5bCN6Kmx55qE5YG356q677yb44CKRWwgQ3VsdHVyYWzjgIvoqqrntZDlsL7nlZnkuIvkuIDlgIvorI7vvIzliLDlupXoqrDlnKjnnIvoqrDvvIzlhanlgIvkurrkuovlhYjlj4jnn6XpgZPlsI3mlrnnmoTku4DpurzjgIIKCiMjIyDnm4bmoL3vvIhCb25zw6Fp77yJCgrlhajmm7jmnIDplbfnmoTkuIDnr4fvvIzlnKjmnbHkuqzvvIzpm5bnhLbmm7joo6Hlvp7kvobmspLlr6vlh7rjgIzmnbHkuqzjgI3lhanlgIvlrZfjgILmlZjkuovogIXlsqHnlLDmr4/lgIvmmJ/mnJ/ljrvpnZLlsbHnmoTmpI3nianlnJLmuqvlrqTvvIzot5/kuIDlgIvlj6vmnZHkuIrnmoTlnJLkuIHogYrlpKnjgILku5botorkvobotorllpzmraHku5nkurrmjozvvIzmhaLmhaLnmbznj77oh6rlt7HmmK/kuIDmoKrku5nkurrmjozvvIzogIzlprvlrZAgTWlkb3JpIOaYr+S4gOagqueIrOiXpOakjeeJqe+8jOWFqeWAi+S6uuacgOW+jOWIhumWi+S6huOAgk1hc29saXZlciBSw7NkZW5hcyDnmoTmm7joqZXoqqrvvIzlsI3lsqHnlLDkvoboqqrvvIznmbznj77pgqPluqfmpI3nianlnJLot5/pgqPlgIvlnJLkuIHmmK/kuIDnqK7oqZvlkpLvvIh1bmEgbWFsZGljacOzbu+8ieOAggoKIyMjIOeivOmgremCo+mCiu+8iEFsIG90cm8gbGFkbyBkZWwgbXVlbGxl77yJCgrkuIDlgIvlsJHlpbPliLDogZbotavli5Lmi7/ls7bvvIhTYW50YSBIZWxlbmHvvInkuIrpgY7mmpHlgYfvvIzpgqPmmK/kuIDluqfmvIHmnZHlsI/ls7bjgILlpbnot5/okZfkuIDlsI3lubTovJXjgIHnhrHmg4XjgIHmnInpu57lrInnmq7nmoTplbfovKnopqrmiJrvvIh0w61vc++8ie+8jOS7luWAkeiyt+S6huS4gOajn+iAgeaIv+WtkO+8jOaVtOWAi+Wkj+WkqeW/meiRl+S/ruWxi+mgguOAguWlueaDs+aaq+aZgumAg+mWi+eIuOWqveeahOeIreWQteOAgemAg+mWi+WiqOilv+WTpeWfjumCo+mWk+OAjOmqr+mrkueahOS4reWtuOOAje+8iHPDs3JkaWRhIHNlY3VuZGFyaWHvvInvvIzkuZ/pgIPplovoh6rlt7HlsI3ouqvpq5TnmoToh6rljZHjgIIKCuS4reaWh+abuOWQjeWwseWHuuiHqumAmeS4gOevh+OAguWlueWaruW+gOS4gOeoruWPq+OAjOecn+ato+eahOWtpOeNqOOAje+8iGxhIFZlcmRhZGVyYSBTb2xlZGFk77yJ55qE54uA5oWL44CCTWFzb2xpdmVyIFLDs2RlbmFzIOiqqu+8jOmAmeevh+acieS4gOauteWJm+mWi+Wni+eahOmXnOS/guacgOW+jOaykuacieaIkOW9ou+8jOiAjOOAjOecn+ato+eahOWtpOeNqOOAjeS5n+WPquaYr+S4gOWAi+WIsOS4jeS6hueahOWcsOaWue+8jOaIkOS6huS4gOW6p+OAjOS4jeWPl+atoei/jueahOWkqeWgguOAje+8iGluZGVzZWFibGUgcGFyYcOtc2/vvInjgIIKCiMjIyDog4Pnn7PvvIhCZXpvYXLvvIkKCuS4gOWAi+aooeeJueWFkuS9j+mAsuaIkueZruiouuaJgO+8jOWvq+S4i+iHquW3seavj+WkqeeahOe0gOmMhOOAguWlueW+nuWwj+WwseacieaLlOmgremrrueahOW8t+i/q+eXh++8jOiXj+S6huW+iOWkmuW5tOOAguevh+WQjSBiZXpvYXIg5piv6Yar5a245ZCN6Kme77yM5oyH5ZCe5LiL55qE6aCt6auu5oiW57qW57at5Zyo6IOD6KOh57WQ5oiQ55qE56Gs5aGK44CC6YCZ56+H55qE57WQ6KuW77yMTWFzb2xpdmVyIFLDs2RlbmFzIOW8leS6huS4gOWPpe+8mgoKZW4gZXN0ZSBtdW5kbyBubyBjYWJlbiBkb3MgcGVyc29uYXMgaWd1YWxlcwoKPiDpgJnlgIvkuJbnlYzlrrnkuI3kuIvlhanlgIvkuIDmqKPnmoTkuroKCiMjIyDoirHnk6PvvIhQw6l0YWxvc++8iQoK5Y6f5pu455qE5pu45ZCN56+H44CC5LiA5YCL55S35Lq65bCI6ZaA6ZG96YCy5aWz5buB77yM6Z2g6JGX5LiA5YCL5aWz5Lq655WZ5LiL55qE5bC/6Leh6Lef5rCj5ZGz5oOz6Lef5aW55bu656uL6Zec5L+C44CCTWFzb2xpdmVyIFLDs2RlbmFzIOWPq+Wug+OAjOS4gOmWk+W7geaJgOeahOaVheS6i+OAje+8iGxhIGhpc3RvcmlhIGRlIHVuIHJldHJldGXvvInvvIzoqqrpgJnmmK/lhajmm7jmnIDlpKfohr3jgIHmnIDmgKrnmoTkuIDnr4fvvJvjgIpFbCBDdWx0dXJhbOOAi+iqquWFqOabuOiuk+S6uuS4jeWuieeahOeoi+W6puWcqOmAmeevh+acgOmrmO+8jOeUmuiHs+WIsOS6huWPjeaEn+OAguewoemrlOeJiOacieaykuacieaUtumAmeS4gOevh+OAgeaUueS6huS7gOm6vOWQjeWtl++8jOaIkeaykuacieafpeWIsOOAggoKIyMg44CK57SF6a2a5LmL5ae744CLRWwgbWF0cmltb25pbyBkZSBsb3MgcGVjZXMgcm9qb3MKCuWOn+abuOS6lOevh++8jDIwMTMg5bm0IDQg5pyI55Sx6KW/54+t54mZ55qEIFDDoWdpbmFzIGRlIEVzcHVtYSDlh7rniYjvvIzlvpfliLDnrKzkuInlsYYgUmliZXJhIGRlbCBEdWVybyDnn63nr4flsI/oqqrlnIvpmpvnjY7jgILmr4/nr4fpg73mnInkuIDnqK7li5XnianmiJbnlJ/nianjgILopb/mlofntq3ln7rlvJXkvZzogIXnmoToqbHvvIzpgJnmnKzmm7jnmoTkuLvpoYzmmK/jgIzkurrnmoTli5XnianmgKfjgI3vvIhsYSBhbmltYWxpZGFkIGRlIGxvcyBzZXJlcyBodW1hbm9z77yJ44CC5pu45YmN5YWp5YmH6aGM6Kme77yaCgpUb2RvcyBsb3MgYW5pbWFsZXMgc2FiZW4gbG8gcXVlIG5lY2VzaXRhbiwgZXhjZXB0byBlbCBob21icmUu77yIUGxpbmlvIGVsIFZpZWpv77yJCgo+IOaJgOacieWLleeJqemDveefpemBk+iHquW3semcgOimgeS7gOm6vO+8jOmZpOS6huS6uuOAgu+8iOiAgeaZruael+WwvO+8iQoKRWwgaG9tYnJlIHBlcnRlbmVjZSBhIGVzYXMgZXNwZWNpZXMgYW5pbWFsZXMgcXVlLCBjdWFuZG8gZXN0w6FuIGhlcmlkYXMsIHB1ZWRlbiB2b2x2ZXJzZSBwYXJ0aWN1bGFybWVudGUgZmVyb2Nlcy7vvIhHYW8gWGluZ2ppYW7vvIkKCj4g5Lq65bGs5pa86YKj56iu5Y+X5LqG5YK35bCx5pyD6K6K5b6X54m55Yil5Ye254yb55qE5YuV54mp44CC77yI6auY6KGM5YGl77yJCgrkuIvpnaLnmoTkuK3mlofnr4flkI3vvIzpmaTkuobmm7jlkI3nr4fvvIzpg73mmK/miJHnhafopb/mlofora/nmoTvvIznsKHpq5TniYjnlKjnmoTnr4flkI3miJHmspLmnInmn6XliLDjgIIKCiMjIyDntIXprZrkuYvlp7sKCuaVheS6i+WcqOW3tOm7juOAgumWi+mgreaYr+OAjOaYqOWkqeS4i+WNiO+8jE9ibG9tb3Yg5q275LqG77yM5oiR5YCR5pyA5b6M5LiA5qKd57SF6a2a44CN44CC5pWY5LqL6ICF5piv5LiA5YCL5bm06LyV55qE5b6L5bir77yM6KuL5YGH5rqW5YKZ55Sf56ys5LiA6IOO77yM5aW56Lef5LiI5aSrIFZpbmNlbnQg5pS25Yiw5LiA5bCN6ayl6a2a77yIYmV0dGHvvInnlbbnpq7nianjgILprKXprZrnmoTlpKnmgKfmmK/lvbzmraTpnaDov5HlsLHmnIPmlLvmk4rvvIzlpbnnnIvokZfprZrnvLjoo6Hlhanmop3prZrplovlp4vmiZPmnrbvvIzkuZ/nnIvokZfoh6rlt7HnmoTlqZrlp7vmhaLmhaLlh7rnj77oo4LnuKvjgIIKCkVuIGdlbmVyYWwsIHNlIGFwcmVuZGUgbXVjaG8gZGUgbG9zIGFuaW1hbGVzIGNvbiBsb3MgcXVlIGNvbnZpdmltb3MsIGluY2x1aWRvcyBsb3MgcGVjZXMuCgo+IOS4gOiIrOS+huiqqu+8jOi3n+aIkeWAkeS4gOi1t+eUn+a0u+eahOWLleeJqeiDveaVmeaIkeWAkeW+iOWkmuS6i++8jOmtmuS5n+S4gOaoo+OAggoKW0FuYSBNaXJhYmFsIDIwMTgg5bm05Zyo44CKTGEgSXpxdWllcmRhIERpYXJpb+OAi+eahOabuOiplV0oaHR0cHM6Ly93d3cuaXpxdWllcmRhZGlhcmlvLmVzL0VsLW1hdHJpbW9uaW8tZGUtbG9zLXBlY2VzLXJvam9zLWRlLUd1YWRhbHVwZS1OZXR0ZWwtOTUwNDEp5byV5LqG5Y+m5LiA5Y+l77yaCgpMb3MgcGVjZXMgc29uIHF1aXrDoXMgbG9zIMO6bmljb3MgYW5pbWFsZXMgZG9tw6lzdGljb3MgcXVlIG5vIGhhY2VuIHJ1aWRvLiBQZXJvIGVzdG9zIG1lIGVuc2XDsWFyb24gcXVlIGxvcyBncml0b3MgdGFtYmnDqW4gcHVlZGVuIHNlciBzaWxlbmNpb3Nvcy4KCj4g6a2a5aSn5qaC5piv5ZSv5LiA5LiN5Ye66IGy55qE5a+154mp44CC5Y+v5piv6YCZ5YWp5qKd6a2a6K6T5oiR55+l6YGT77yM5ZC85Y+r5Lmf5Y+v5Lul5piv54Sh6IGy55qE44CCCgpNaXJhYmFsIOiqqu+8jOmAmeS4gOWwjemspemtmueahOWkqeaAp+iuk+eJoOWAkeaykui+puazleS4jeWCt+Wus+WwjeaWueWwseebuOiZle+8jOWwjeaHieeahOWwseaYr+S4gOautemZt+WFpeWNseapn+eahOeVsOaAp+WpmuWnu+OAggoKIyMjIOiyk++8iEZlbGluYe+8iQoK5pWY5LqL6ICF5piv5aSn5a2455Sf77yM6aSK5LqG5LiA5YWs5LiA5q+N5YWp6Zq76LKT77yMR3JldGEg6LefIE1pbHRvbu+8jOi3n+eJoOWAkeW+iOimquOAguilv+aWh+e2reWfuueahOaRmOimgeWvq++8jOS4gOWAi+efreaaq+eahOWupOWPi+iuk+WlueaEj+WkluaHt+Wtle+8jOecvOeci+imgeavgOaOieWlueiugOWNmuWjq+eahOioiOeVq++8jOWQjOS4gOauteaZgumWkyBHcmV0YSDkuZ/mh7flrZXjgIHnlJ/kuoblsI/ospPjgIJNaXJhYmFsIOiqqumAmeevh+eisOWIsOaEj+WkluaHt+WtleOAgeWiruiDjui3n+avjeiBt+OAggoKIyMjIOWeg+WcvuahtueahOaIsOeIre+8iEd1ZXJyYSBlbiBsb3MgYmFzdXJlcm9z77yJCgrmlZjkuovogIXplbflpKflvozmmK/lpKflrbjnmoTnlJ/nianlrbjmlZnmjojvvIzlm57mg7PlsI/mmYLlgJnjgILniLbmr43pm6LlqZrjgIHmspLovqbms5Xnhafpoafku5bvvIzku5booqvpgIHljrvpmL/lp6jlrrbkvY/vvIzpgqPlgIvlrrbmraPlnKjprKfon5HonoLjgILlg5XkurrlgJHlsI3on5HonoLlsZXplovkuIDloLTmu4XntZXmiLDjgIJNaXJhYmFsIOW8leS6huaVmOS6i+iAheeahOipse+8mgoKbGEgw7puaWNhIGNvbXBhw7HDrWEgcXVlIHR1dmUgZW4gZXNlIG1vbWVudG8gZnVlIGxhIGRlIHVuYSBjdWNhcmFjaGEgbXV5IHBlcXVlw7FhIHF1ZSBwZXJtYW5lY2nDsyB0b2RhIGxhIG5vY2hlIGp1bnRvIGFsIGJ1csOzIGRlIGxhIGVzcXVpbmEKCj4g6YKj5pmC5YCZ5oiR5ZSv5LiA55qE5ZCM5Ly077yM5piv5LiA6Zq75b6I5bCP55qE6J+R6J6C77yM54mg5pW05pma6YO95b6F5Zyo6KeS6JC955qE5bqK6aCt5quD5peB6YKK44CCCgrpmL/lp6jlrrbnmoTpmo7ntJrvvIzopb/mlofntq3ln7rlr6vkuIrlsaTpmo7ntJrvvIxNaXJhYmFsIOWvq+S4reeUoumajue0mu+8jOWFqemCiuS4jeS4gOaoo+OAggoKIyMjIOm7tOiPjO+8iEhvbmdvc++8iQoK5pWY5LqL6ICF5piv5LiA5YCL6Z+z5qiC6ICB5bir77yM6Lef5LiA5YCL5pyJ5ZCN55qE5qiC5ZyY5oyH5o+u5pCe6YGg6Led6Zui5aSW6YGH77yM5YWp5YCL5Lq66YO95ZCE6Ieq57WQ5LqG5ama77yM5L2P5Zyo5LiN5ZCM55qE5ZyL5a6244CC54ax5bqm6YCA5LiL5L6G5LmL5b6M77yM5YWp5Lq65YWx5pyJ55qE55Sf5q6W5Zmo6bu06I+M5oSf5p+T77yM5oiQ5LqG5LuW5YCR5LmL6ZaT5YOF5Ymp55qE6IGv57mr44CCCgojIyMg5YyX5Lqs55qE6JuH77yITGEgc2VycGllbnRlIGRlIEJlaWrDrW7vvIkKCuWFqOabuOacgOW+jOS4gOevh+OAguaVmOS6i+iAheeahOeItuimquaYr+S4reWci+WKh+S9nOWutu+8jOWwj+aZguWAmeiiq+azleWci+WutuW6reaUtumkiuOAgueItuimquesrOS4gOasoeWOu+S4reWci+WbnuS+huS7peW+jOiuiuS6huS4gOWAi+S6uu+8jOWcqOW3tOm7juWutuijoeeahOWxi+mgguS4iuiTi+i1t+S4gOW6p+WDj+S9m+WhlOeahOWwj+Wxi++8jOWPiOiyt+S6huS4gOaineibh+mkiuWcqOS4iumdouOAguaVmOS6i+iAhei3n+avjeimquW+jOS+hueZvOePvu+8jOeItuimquWcqOS4reWci+aciemBjuS4gOautea/gOaDhe+8jOmCo+auteWbnuaGtuaKiuS7luWVg+aIkOS6huS4gOWAi+a0u+atu+S6uuOAgk1pcmFiYWwg6Kqq6YCZ5qKd5a2k5Zau55qE5q+S6JuH5piv5Zaa6YaS6YCZ5YCL5rS75q275Lq65oSf6Ka655qE5YKs5YyW5YqR77yM6YCZ56+H5a+r55qE5piv5a2k542o44CB5oKU5oGo6Lef5LiN5b+g44CCCgojIyDjgIrnjajnlJ/lpbPlhZLjgItMYSBoaWphIMO6bmljYQoKMjAyMCDlubQgQW5hZ3JhbWEg5Ye654mI44CC6Iux6K2v5pysICpTdGlsbCBCb3JuKu+8jFJvc2FsaW5kIEhhcnZleSDora/jgIIKCuabuOeahOmhjOeNu+Wvq+e1piBBbWVsaWEgSGlub2pvc2HvvIzjgIzlpbnlvojmhbfmhajlnLDorpPmiJHorJvlpbnmlYXkuovnmoTntLDnr4DvvIzkuZ/ntabkuobmiJHlv4XopoHmmYLomZvmp4vnmoToh6rnlLHjgI3jgILlhafnibnniL7lnKggW0FyaWFuYSBCYXNjaWFuaSAyMDIwIOW5tOeCuiBUaGUgT2JqZWN0aXZlIOWBmueahOioquirh10oaHR0cHM6Ly9jbXMuYW5hZ3JhbWEtZWQuZXMvdmlldy8yMzk1MC9OZXR0ZWwlMjBOSCUyMDY1MiUyMC0lMjBUaGUlMjBPYmplY3RpdmUlMjAtJTIwRnVydGhlci5wZGYp6KOh6Kqq77yMQWxpbmEg55qE5pWF5LqL5piv5aW55LiA5L2N5b6I6Kaq55qE5pyL5Y+L55qE55yf5a+m57aT5q2344CCCgojIyMg56ys5LiA6YOoCgrlsI/oqqrplovpoK3mmK/kuIDmrrXluo/vvIzmlZjkuovogIUgTGF1cmEg55yL6JGX5LiA5YCL5ayw5YWS552h6Ka644CCCgrCq05hZGEgdGUgc3VjZWRlcsOhIG1pZW50cmFzIHlvIGVzdMOpIGNvbnRpZ2/CuywgbGUgcHJvbWV0bywgYXVuIHNhYmllbmRvIHF1ZSBtaWVudG8sIHB1ZXMgZW4gZWwgZm9uZG8gc295IHRhbiBpbXBvdGVudGUgeSB2dWxuZXJhYmxlIGNvbW8gw6lsLgoKPiDjgIzlj6ropoHmiJHlnKjkvaDouqvpgorvvIzkvaDku4Dpurzkuovpg73kuI3mnIPmnInjgILjgI3miJHpgJnmqKPnrZTmh4nku5bvvIzmmI7nn6XpgZPoh6rlt7HlnKjoqqrorIrvvIzlm6DngrroqqrliLDlupXvvIzmiJHot5/ku5bkuIDmqKPnhKHog73ngrrlipvjgIHkuIDmqKPohIblvLHjgIIKCuesrOS4gOevgOW+numalOWjgeaQrOS+hueahOaWsOmEsOWxheism+i1t+OAgumCo+WutueahOWwj+eUt+Wtqeavj+WkqeS4i+WNiOaUvuWtuOWbnuWutu+8jOS4gOmAsumWgOWwseWkp+WQvOWkp+WPq+OAgeaRlOmWgOOAgeS4n+adseilv+OAgkxhdXJhIOW+nuS+huaykuimi+mBjuS7lu+8jOWPquiBveW+l+WIsOiBsumfs+OAguWlueaOpeiRl+iqquiHquW3sei3n+Wwj+WtqeS4gOebtOiZleS4jeS+huOAggoKRHVyYW50ZSBhw7FvcyB0cmF0w6kgZGUgY29udmVuY2VyIGEgbWlzIGFtaWdhcyBkZSBxdWUgcmVwcm9kdWNpcnNlIGNvbnN0aXR1w61hIHVuIGVycm9yIGlycmVwYXJhYmxlLgoKPiDlpb3lub7lubTnmoTmmYLplpPvvIzmiJHkuIDnm7Tmg7PoqqrmnI3miJHnmoTmnIvlj4vlgJHvvIznlJ/lsI/lranmmK/kuIDlgIvnhKHms5XmjL3lm57nmoTpjK/jgIIKCuWlueeahOeQhueUseaYr+aHt+WtleS5neWAi+aciOOAgemkteWltuWFreWAi+aciOOAgeaVtOWAi+erpeW5tOeahOeGrOWknOOAgeaVtOWAi+mdkuaYpeacn+eahOaTlOW/g++8jOiAjOS4lOekvuacg+WwseaYr+ioreioiOaIkOeUseWls+S6uuOAgeS4jeaYr+eUt+S6uuS+humhp+Wwj+Wtqe+8jOWls+S6uuW+gOW+gOimgeeKp+eJsuW3peS9nOOAgeeNqOiZleOAgeaDheaFvu+8jOacieaZgumChOacieS8tOS+tuOAggoK56ys5LqM56+A5YCS5Zue5aW55LqM5Y2B5bm+5q2y5Zyo5be06buO5b+15paH5a245Y2a5aOr55qE5pmC5YCZ44CC5aW56KqN6K2Y5LqGIEFsaW5h77yM5YWp5YCL5Lq66YO95b6I6KiO5Y6t5aW55YCR56eB5LiL5Y+r5YGa44CM5Lq66aGe55qE6IWz6ZCQ44CN77yIZWwgZ3JpbGxldGUgaHVtYW5v77yJ55qE5p2x6KW/44CCQWxpbmEg6Jaq5rC05q+U5aW56auY5LiA5YCN77yM5L2G6KaB5a+E5LiA5aSn5Y2K5Zue5aKo6KW/5ZOl77yM5Zug54K654i454i455eF5LqG5b6I5aSa5bm077yM5aq95aq95Lit6aKo6YKE5Zyo5b6p5YGl44CC5LiA5YCL5rS+5bCN57WQ5p2f55qE5rex5aSc77yMTGF1cmEg5pu/IEFsaW5hIOeul+WhlOe+heeJjO+8jOe/u+WHuuS6hueah+WQjuOAgeWvtuWKjeWFreOAgeatu+elnui3n+WQiuS6uuOAguWlueeci+WIsOeahOaYr+S4gOWgtOacg+aUueiuiiBBbGluYSDkuIDnlJ/nmoTmgrLliofvvIzljbvnrJHokZfmj5vkuobkuIDlgIvoqqrms5XjgIIKCuKAkyBBcXXDrSBkaWNlIHF1ZSBzZXLDoXMgbWFkcmUgeSBxdWUgdHUgdmlkYSBzZSB2b2x2ZXLDoSB1biBjbGF1c3Ryby4KCj4g44CM6YCZ6KOh6Kqq5L2g5pyD55W25aq95aq977yM5L2g55qE5Lq655Sf5pyD6K6K5oiQ5LiA5bqn5L+u6YGT6Zmi44CC44CNCgpBbGluYSDmkJbpoK3lpKfnrJHvvIzku6XngrrlpbnlnKjplovnjqnnrJHjgILlvozkvoYgQWxpbmEg5Zue5aKo6KW/5ZOl77yM5Zyo55Wr5buK5om+5Yiw5bel5L2c77yM6KqN6K2Y5LqGIEF1cmVsaW/vvJtMYXVyYSDljrvljZfkup7ml4XooYzvvIzlnKjkvZvlr7roo6HnnIvpgqPkupvliYPkuobpoK3jgIHmlL7mo4Tlrrbluq3nlJ/mtLvnmoTlsLzlp5HjgILoqaboroDliLDpgJnoo6HngrrmraLjgIIKCuaOpeS4i+S+hueahOaDheevgOS+huiHquilv+aWh+abuOipleOAgkxhdXJhIOaxuuWumuS4jeeUn++8jOWOu+WBmuS6hui8uOWNteeuoee1kOe0ruOAgkFsaW5hIOmBjuS6huS4ieWNgeatsuaDs+imgeWwj+Wtqe+8jOi3nyBBdXJlbGlvIOS4gOi1t+ioiOeVq+OAguaHt+WtleWFq+WAi+aciOaZgu+8jOmGq+eUn+WRiuiotOWlueiDjuWFkueahOiFpuaykuacieato+W4uOmVt+Wkp++8jFtBbm5hIENhYmFsbMOpIDIwMjAg5bm05Zyo44CKRWwgUGHDrXPjgItCYWJlbGlhIOeahOabuOiplV0oaHR0cHM6Ly9jbXMuYW5hZ3JhbWEtZWQuZXMvdmlldy8yMzkwNy9OZXR0ZWwlMjBOSCUyMDY1MiUyMC0lMjBFbCUyMFBhJUMzJUFEcyUyMC0lMjBCYWJlbGlhLnBkZinlr6vnmoTnl4XlkI3mmK8gbWljcm9saXNlbmNlZmFsaWHvvIjlsI/poK3nhKHohabov7Tnl4fvvInvvIzlranlrZDmkpDkuI3pgY7lh7rnlJ/jgIJbVWxpYW5hIFZlcmEgSWLDocOxZXogMjAyMCDlubTlnKjjgIpMYSBJenF1aWVyZGEgRGlhcmlv44CL6Zi/5qC55bu354mI55qE5pu46KmVXShodHRwczovL2Ntcy5hbmFncmFtYS1lZC5lcy92aWV3LzI0MzE4L05ldHRlbCUyME5IJTIwNjUyJTIwLSUyMGxhaXpxdWllcmRhZGlhcmlvLmNvbSwlMjAyMSUyMGRlJTIwZGljLi5wZGYp5byV5LqG5bCP6Kqq6KOh55qE5LiA5q6177ya6Yar55Sf5b6e6aCt5Yiw5bC+5rKS5pyJ5o+Q6K2w5Lit5q2i5aaK5aig77yM5aKo6KW/5ZOl55qE5rOV5b6L56aB5q2i5oe35a2V5Zub5YCL5pyI5Lul5b6M5aKu6IOO77yM5LiN6YGO5Zyo6YCZ56iu5oOF5rOB5LiL5pyJ5Lqb6Yar55Sf5pyD5o6l5Y+X44CCQWxpbmEg5Zyo5a2p5a2Q5Ye655Sf5YmN5pu/5aW55Y+W5ZCNIEluw6lz44CCCgrlkIzkuIDmrrXmmYLplpPvvIxMYXVyYSDplovlp4vot5/pmpTlo4HpgqPlsI3mr43lrZDkvoblvoDjgILlqr3lqr0gRG9yaXMg5piv5a+h5amm77yM5LiI5aSr5Zyo5LiA5aC06LuK56aN6KOh5q275LqG77yM5YWS5a2QIE5pY29sw6FzIOW+numCo+S5i+W+jOacg+WkseaOp+eZvOmjhuOAgkxhdXJhIOeFp+mhp+S6hiBOaWNvbMOhcyDlub7lpKnjgIJbSi4gQS4gTWFzb2xpdmVyIFLDs2RlbmFzIDIwMjAg5bm05Zyo44CKTGEgVmFuZ3VhcmRpYeOAi+eahOabuOiplV0oaHR0cHM6Ly9jbXMuYW5hZ3JhbWEtZWQuZXMvdmlldy8yMzgzMS9OZXR0ZWwlMjBOSCUyMDY1MiUyMC0lMjBMYSUyMFZhbmd1YXJkaWElMjAlMjgyJTI5LnBkZinlvJXkuoYgRG9yaXMg55qE6Kqq5rOV77yM5aW55LiI5aSr5q275b6M44CM5b+Y5LqG5oCO6bq86ZaL5b+D44CN77yM6Ka65b6X55W25Yid5LiN55Sf6YCZ5YCL5a2p5a2Q5q+U6LyD5aW944CCTGF1cmEg6Lef6Ieq5bex5q+N6Kaq55qE6Zec5L+C5Lmf5LiN5aW944CCCgpMYXVyYSDnmoTpmb3lj7DkuIrpgoTmnInkuIDnqqnptL/lrZDjgILlrbXlh7rkvobnmoTpm5vps6XplbflvpfkuIDpu57pg73kuI3lg4/ptL/lrZDvvIzmmK/lj6bkuIDnqK7ps6Xmiorom4vkuIvlnKjptL/lrZDnmoTlt6Loo6HvvIzptL/lrZDmiorliKXkurrnmoTlranlrZDnlbblr7bosp3ppIrlpKfjgIJNYXNvbGl2ZXIgUsOzZGVuYXMg6Kqq6YCZ5piv5bei5a+E55Sf77yIcGFyYXNpdGlzbW/vvInjgILku5bkuZ/mj5DliLDlsI/oqqroo6HmnInkuIDlgIvlj6sgTGEgQ29sbWVuYe+8iOicguW3ou+8ieeahOWls+aAp+S4u+e+qeWcmOmrlOOAggoKIyMjIOesrOS6jOmDqAoKQ2FiYWxsw6kg6Kqq6YCZ5pys5pu45YiG5oiQ5YWp6YOo77yM5Zug54K66IOO5YWS6LWw5a6M5Ye655Sf6YKj5LiJ5Y2B5YWs5YiG5Lul5b6M77yM5YCL5Lq66Lef5a625bqt55qE5LiA5YiH6YO96K6K5LqG44CCW0VzdGhlciBQZcOxYXMgMjAyMCDlubTlnKggU29saWRhcmlkYWQgRGlnaXRhbCDnmoToqKroq4ddKGh0dHBzOi8vY21zLmFuYWdyYW1hLWVkLmVzL3ZpZXcvMjQyNzgvTmV0dGVsJTIwTkglMjA2NTIlMjAtJTIwU29saWRhcmlkYWQlMjBEaWdpdGFsJTIwLSUyMEUucGRmKeWVj+WIsCBJbsOpcyDmnIDmhJvnmoTmrYzvvIhIaXQgdGhlIFJvYWQsIEphY2sg6LefIEVsIE5vYSwgTm9h77yJ77yM5omA5LulIEluw6lzIOWHuueUn+W+jOa0u+S6huS4i+S+hu+8jOiLseaWh+abuOWQjSAqU3RpbGwgQm9ybiog55qE6ZuZ6Zec5Lmf5Zyo6YCZ6KOh77yac3RpbGxib3JuIOaYr+atu+eUou+8jHN0aWxsIGJvcm4g5piv44CM6YKE5piv55Sf5LiL5L6G5LqG44CN44CC56ys5LqM6YOo55qE5oOF56+A57Sw56+A6Lef57WQ5bGA77yM5oiR6K6A5Yiw55qE5pu46KmV6YO95rKS5pyJ5a+r44CCCgpDYWJhbGzDqSDpgJnmqKPmj4/ov7DkuInlgIvlpbPkurrnmoTkvY3nva7vvJrkuI3mg7Pnlbbmr43opqrnmoTkurrvvIhMYXVyYe+8ieiHqueEtuWcsOeVtui1t+S6huavjeimqu+8jOW3sue2k+aYr+avjeimqueahOS6uu+8iERvcmlz77yJ6Lqy5Zue6Ieq5bex6KOh6Z2i77yM6ICM5q+N6Kaq55W25LiN5oiQ55qE5Lq677yIQWxpbmHvvInmjJHotbfkuoblj6bkuIDlgIvkurrnmoTph43mk5TjgIIKCiMjIOeJiOacrAoK5LiJ5pys57Ch6auU54mI6YO95pivIDIwMjUg5bm0IDgg5pyI77yM5ZCM5LiA5aWX44CM55Oc6YGU55un5L2pwrflhafnibnniL7kvZzlk4Hns7vliJfjgI3vvIzph44gc3ByaW5nIOWHuuWTgeOAguitr+iAhe+8muOAiuecn+ato+eahOWtpOeNqOOAi+WRqOWmpOWple+8jOOAiue0hemtmuS5i+Wnu+OAi+WRqOWckuOAgeWRqOWmpOWple+8jOOAiueNqOeUn+Wls+WFkuOAi+erpeS6nuaYn+OAguOAiueNqOeUn+Wls+WFkuOAi+mggeaVuOWNmuWuouS+huWvqyAyOTUg6aCB77yM6LGG55Oj5a+rIDMwNCDpoIHjgILljZrlrqLkvobkuIrmnrbnmoTmmK/nsKHpq5TpgLLlj6PniYjvvIzmiJHmspLmnInmn6XliLDnuYHkuK3niYjjgIIKCuiLseitr+acrOacieS4ieacrO+8muOAiuecn+ato+eahOWtpOeNqOOAi+aUtuWcqCAqQmV6b2FyICYgT3RoZXIgVW5zZXR0bGluZyBTdG9yaWVzKu+8iDIwMjDvvInvvIzjgIrntIXprZrkuYvlp7vjgIvmmK8gKk5hdHVyYWwgSGlzdG9yaWVzKu+8jOOAiueNqOeUn+Wls+WFkuOAi+aYryAqU3RpbGwgQm9ybirjgIIKCumAmeevh+eahOilv+aWh+W8leaWh+mDveWHuuiHquWOn+aWh++8muOAiueNqOeUn+Wls+WFkuOAi+eahOS+huiHqiBBbmFncmFtYSDoqaboroDvvIzjgIrntIXprZrkuYvlp7vjgIvmm7jlkI3nr4fpgqPlj6Xkvoboh6ogUMOhZ2luYXMgZGUgRXNwdW1hIOippuiugO+8jOWFtuS7luaYr+ilv+aWh+abuOipleW8leeahOWPpeWtkOOAguS4reaWh+mDveaYr+aIkeitr+eahO+8jOaykuacieaLv+S4reitr+acrOaguOWwjeOAgumAmeevh+ethuiomOaykuacieS4gOacrOaYr+iugOWujOWFqOabuOWvq+eahO+8muOAiuecn+ato+eahOWtpOeNqOOAi+WFreevh+mDveacieabuOipleWPr+S7peWwje+8jOOAiue0hemtmuS5i+Wnu+OAi+WPquaLv+WIsOavj+evh+eahOioreWumu+8jOOAiueNqOeUn+Wls+WFkuOAi+iugOS6huWOn+aWh+WJjeWFqeevgOi3n+W5vuevh+abuOiple+8jOesrOS6jOmDqOeahOe0sOevgOi3n+e1kOWxgOaykuacieadkOaWmeOAggoKIyMg5pu46KmVCgotIFtKLiBBLiBNYXNvbGl2ZXIgUsOzZGVuYXMg5Zyo44CKTGEgVmFuZ3VhcmRpYeOAi0N1bHR1cmFzIOWJr+WIiuipleOAilDDqXRhbG9z44CLXShodHRwczovL2Ntcy5hbmFncmFtYS1lZC5lcy92aWV3LzEwODIwL1BldGFsb3MtQ3VsdHVyYXMsJTIwTGElMjBWYW5ndWFyZGlhLnBkZinvvIgyMDA477yMQW5hZ3JhbWEg5a2Y5qqU55qE5Ymq5aCx5rKS5pyJ5Y2w5pel5pyf77yJ77ya6Kqq6YCZ5pys5pu45ZSv5LiA55qE5q+b55eF5piv5pu45ZCN77yM6YCZ5Lqb5pWF5LqL5piv6K6T5Lq644CM5LiN5a6J44CN77yIaW5xdWlldGFudGVz77yJ77yM5LiN5piv6K6T5Lq644CM5LiN6IiS5pyN44CN77yIaW5jw7Ntb2Rhc++8ieOAguS7luaKiuOAiOeZvuiRieeql+W+jOOAieWPq+WBmiBDb3J0w6F6YXIg5byP55qE5pWF5LqL77yM5oqK44CI55uG5qC944CJ6LefIENvcnTDoXphciDnmoTjgIjnvo7opb/onojjgInvvIhBeG9sb3Rs77yJ5Lim5YiX77yM5Y+I6Kqq5YWn54m554i+55qE5a+r5rOV5pu05o6l6L+R5aKo6KW/5ZOl55qEIE1hcmlvIEJlbGxhdMOtbuOAggotIFvjgIpFbCBDdWx0dXJhbOOAi+ipleOAilDDqXRhbG9z44CLXShodHRwczovL2Ntcy5hbmFncmFtYS1lZC5lcy92aWV3LzEwODIyL1BldGFsb3MsJTIwRWwlMjBNdW5kby5wZGYp77yIMjAwOCDlubQgOSDmnIggMTEg5pel77yM5Ymq5aCx5LiK5rKS5pyJ572y5ZCN77yJ77ya6Kqq44CI55uG5qC944CJ5piv5YWo5pu45pyA6ZW344CB5pyA55So5b+D55qE5LiA56+H77yM44CI56K86aCt6YKj6YKK44CJ5omN5piv44CM6YCZ5pys6ZuG5a2Q55qE54+g5a+244CN77yIbGEgam95YSBkZSBsYSBjb2xlY2Npw7Nu77yJ44CCCi0gW1JpY2FyZG8gU2VuYWJyZSAyMDEzIOW5tOWcqOOAikVsIEN1bHR1cmFs44CL6KmV44CKRWwgbWF0cmltb25pbyBkZSBsb3MgcGVjZXMgcm9qb3PjgItdKGh0dHBzOi8vZWxjdWx0dXJhbC5jb20vZWwtbWF0cmltb25pby1kZS1sb3MtcGVjZXMtcm9qb3Mp77ya54Wn6KW/5paH57at5Z+655qE5pGY6KaB77yM5LuW56ix6K6a5pu45ZCN56+H44CB44CI6LKT44CJ6Lef44CI6bu06I+M44CJ77yM5om56KmV44CI5Z6D5Zy+5qG255qE5oiw54it44CJ6Lef44CI5YyX5Lqs55qE6JuH44CJ5aGe5LqG5aSq5aSa5LiN5b+F6KaB55qE57Sw56+A44CC6YCZ56+H5oiR5rKS5pyJ6K6A5Yiw5Y6f5paH44CCCi0gW0FuYSBNaXJhYmFsIDIwMTgg5bm05Zyo44CKTGEgSXpxdWllcmRhIERpYXJpb+OAi+ipleOAikVsIG1hdHJpbW9uaW8gZGUgbG9zIHBlY2VzIHJvam9z44CLXShodHRwczovL3d3dy5penF1aWVyZGFkaWFyaW8uZXMvRWwtbWF0cmltb25pby1kZS1sb3MtcGVjZXMtcm9qb3MtZGUtR3VhZGFsdXBlLU5ldHRlbC05NTA0MSnvvJroqqrli5XnianlnKjmr4/kuIDnr4foo6Hpg73lg4/kuIDpnaLpj6HlrZDvvIzkuLvop5Llvp7niaDlgJHouqvkuIrnnIvopovoh6rlt7HnmoTnl5voi6bjgIIKLSBbQW5uYSBDYWJhbGzDqSAyMDIwIOW5tOWcqOOAikVsIFBhw61z44CLQmFiZWxpYSDoqZXjgIpMYSBoaWphIMO6bmljYeOAi10oaHR0cHM6Ly9jbXMuYW5hZ3JhbWEtZWQuZXMvdmlldy8yMzkwNy9OZXR0ZWwlMjBOSCUyMDY1MiUyMC0lMjBFbCUyMFBhJUMzJUFEcyUyMC0lMjBCYWJlbGlhLnBkZinvvJroqqrlroPntZDmp4vlrozmlbTjgIHomZXomZXlubPooaHvvIzpgKPptL/lrZDnqqnpg73mlL7lvpfliZvlpb3vvIzkuKbmioogQWxpbmEg55qE5pWF5LqL5ou/5L6G6LefIFdpbGxpYW0gS290endpbmtsZSDnmoTjgIpUaGUgU3dpbW1lciBpbiB0aGUgU2VjcmV0IFNlYeOAi++8iDE5NzXvvInlsI3nhafvvIzoqqrlhafnibnniL7lr6vnmoTmmK/pgqPmnKzmm7jnmoTlj43pnaLjgIIKLSBbSi4gQS4gTWFzb2xpdmVyIFLDs2RlbmFzIDIwMjAg5bm05Zyo44CKTGEgVmFuZ3VhcmRpYeOAi+ipleOAikxhIGhpamEgw7puaWNh44CLXShodHRwczovL2Ntcy5hbmFncmFtYS1lZC5lcy92aWV3LzIzODMxL05ldHRlbCUyME5IJTIwNjUyJTIwLSUyMExhJTIwVmFuZ3VhcmRpYSUyMCUyODIlMjkucGRmKe+8muiqquefreeroOevgOiuk+Wwj+iqquiugOi1t+S+huW+iOebtOaOpe+8jOaWh+Wtl+a4healmu+8jOWPr+aYr+abuOijoea7v+aYr+abluaYp+i3n+efm+ebvu+8jOW+iOWuueaYk+iiq+ewoeWMluOAggo=8:["$","div",null,{"id":"root","children":["$","main",null,{"id":"main","className":"reading","children":["$","$L13",null,{"htmlContent":"$14","rawContent":"$15","base64Content":"$16","title":"瓜達盧佩·內特爾的三本書 Guadalupe Nettel","createdAt":"2026-12-17T15:43:12.000Z","updatedAt":"$undefined","tags":["book","literature","nettel"],"altHtmlContent":"$undefined","altTitle":"$undefined","currentLang":"$undefined","altLang":"$undefined","canonicalPath":"$undefined"}]}]}]
+c:{"metadata":[["$","title","0",{"children":"瓜達盧佩·內特爾的三本書 Guadalupe Nettel  | jialinhuang"}],["$","meta","1",{"name":"description","content":"墨西哥作家內特爾把人放在一對鬥魚、一盆仙人掌、一窩鴿子旁邊，寫人跟人之間隔著什麼。《真正的孤獨》《紅魚之姻》《獨生女兒》逐篇摘要。"}],["$","link","2",{"rel":"canonical","href":"/writing/nettel-three-books"}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"

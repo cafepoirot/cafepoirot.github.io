@@ -1,0 +1,222 @@
+1:"$Sreact.fragment"
+2:I[48245,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"ThemeProvider"]
+3:I[92233,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"default"]
+4:I[48350,[],""]
+5:I[11412,[],""]
+6:I[43714,["4345","static/chunks/app/not-found-d958f5a82c6bd60e.js"],"default"]
+7:I[74646,["6711","static/chunks/6711-28504c068f3cc299.js","3814","static/chunks/app/writing/layout-8a1925e3e456474e.js"],"default"]
+9:I[96727,[],"OutletBoundary"]
+b:I[14038,[],"AsyncMetadataOutlet"]
+d:I[96727,[],"ViewportBoundary"]
+f:I[96727,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[92950,[],""]
+:HL["/_next/static/media/86f65e8637cc94e3-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8760c4774489e4ba-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0dfb7953300d8ee7.css","style"]
+:HL["/_next/static/css/441434e0f4c0fbb1.css","style"]
+:HL["/_next/static/css/f18ff65194ef1f2e.css","style"]
+:HL["/_next/static/css/6a64424697caf6b1.css","style"]
+0:{"P":null,"b":"4VWLF_HAY5Z07gl6HEXR_","p":"","c":["","writing","scheinfeld-busting-loose-from-the-money-game"],"i":false,"f":[[["",{"children":["writing",{"children":[["slug","scheinfeld-busting-loose-from-the-money-game","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0dfb7953300d8ee7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/441434e0f4c0fbb1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"jialin's RSS Feed","href":"https://jialin00.com/rss.xml"}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/fav.svg"}],["$","link",null,{"rel":"apple-touch-icon","sizes":"180x180","href":"/apple-touch-icon-180x180.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href=\"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap\";document.head.appendChild(l)})()"}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap"}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org/\",\"@type\":\"WebSite\",\"name\":\"jialin00.com\",\"author\":{\"@type\":\"Person\",\"name\":\"JiaLin Huang\"},\"datePublished\":\"2022-05-17\",\"description\":\"Exploring web technologies, cloud computing, and AWS, while integrating philosophical perspectives. We examine technological advancements and their impact on human understanding, emphasizing the essential role of philosophy in tech-driven life.\",\"keywords\":\"cloud, cicd, Nextjs, philosophy, simplification\"}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]]}],{"children":["writing",["$","$1","c",{"children":[null,[["$","$L7",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]]}],{"children":[["slug","scheinfeld-busting-loose-from-the-money-game","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f18ff65194ef1f2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6a64424697caf6b1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"}]]
+a:null
+13:I[40248,["7654","static/chunks/7654-ef8856d50fcf14da.js","5851","static/chunks/app/writing/%5Bslug%5D/page-1df004d5acc5af2c.js"],"MdDoc"]
+14:T3913,<p>原書 <em>Busting Loose from the Money Game</em>，Robert Scheinfeld 著，Wiley 2006 年出版，推薦序是 Jack Canfield 寫的。繁中版《你值得過更好的生活》由陳琇玲翻譯，大塊文化 2009 年初版，2020 年重新出版，328 頁。</p>
+<p>這份筆記沒有讀原書。讀到的原文只有<a href="http://www.robertscheinfeld.com/keypoints.pdf">作者官網上的 Key Points 全文</a>，那是書裡每章 Key Points 方框的原句，下面引的英文都出自這裡。Key Points 沒有涵蓋的情節跟例子，來自 <a href="https://sobrief.com/books/busting-loose-from-the-money-game">sobrief 的英文摘要</a>跟一份中譯本讀者的逐章筆記，這些沒有對過英文原書。大塊文化的中譯本目錄只用在章名。</p>
+<p>Scheinfeld 參與過的 Blue Ocean Software 後來以 1.77 億美元賣給 Intuit。這本書是他整套系統的入門書，後來他又寫了一本 Business Game 的版本。</p>
+<h2>導論　你值得過更好的生活</h2>
+<p>作者是在主流規則下贏過的人，結論卻是那套規則贏不了。他把兩組數字擺在一起：Blue Ocean 四年內營收從 127 萬美元做到 4,430 萬美元，而他自己有一段時間負債 15.3 萬美元。他想說明的是，賺到錢跟擺脫金錢帶來的壓力是兩件事。導論也提到他祖父 Aaron Scheinfeld 創立了 Manpower，在他十二歲時告訴他，世上的事背後有看不見的驅動力，他後來花了三十五年把這套東西拼起來。</p>
+<p>作者要求讀者照章節順序讀，不要跳著看。第十三章又講了一次，說這個順序是刻意安排的。</p>
+<h2>第1章　遊戲規則</h2>
+<p>金錢遊戲的規則跟美式足球的場地尺寸、棒球的三好球一樣，都是大家約定出來的。作者整理出三條核心規則：財源有限、錢會流動而收入要大於支出、要付出才有收穫。他另外列了十一條社會普遍相信的說法，例如「錢永遠不夠」「資產淨值就是成功的度量」，認為這些都是人編造的。</p>
+<p>照這套規則玩，贏了也算輸，作者給的理由有五個。「贏」從來沒有定義。錢隨時可能因為投資失利、離婚、訴訟而損失。遊戲沒有正式的終點，人死了家人還得接著玩。一定要付出代價，像是壓力、病痛、孤獨跟空虛。而且永遠有人比你成功。他說金錢遊戲本來就設計成讓人徹底失敗，至於為什麼這樣設計，要到第七章才解釋。</p>
+<h2>第2章　三個令人不解的問題</h2>
+<p>三個問題是我是誰、我為什麼在這裡、我的目的是什麼。作者的答案是：你是一個無限的存在，自己決定來玩一場叫「人性遊戲」（The Human Game）的遊戲，而這場遊戲的最高規則，就是把自己的能力跟富足藏起來。為了做到這件事，你造出一個 Persona，也就是正在讀這本書的你。</p>
+<p>所以人會受限，是自己選的。作者把人生分成兩個階段。第一階段讓你覺得無能為力，覺得人生應該不只這樣。這種感覺累積得夠強烈，人才會走進第二階段，開始把藏起來的東西找回來。他用太陽跟雲來比喻，太陽一直都在，雲是你自己造的。</p>
+<p>這一章也先說了一件後面一直會回來的事：視覺化、肯定句、顯化、吸引力法則都撐不久，因為它們屬於第一階段，本來就設計成會失效。</p>
+<h2>第3章　好萊塢也相形見絀</h2>
+<p>人生像一部好萊塢電影，可是你不是坐在台下看的人。Key Points 的原文是 "You aren't 'watching' your Human Game hologram like you'd watch a movie"，Expanded Self 一邊造出整個場景，一邊把你直接丟進中央當主角。電影的每一幕都設計來引發觀眾特定的情緒，人生的每個場景也在體驗之前就安排好了。</p>
+<p>人喜歡看電影，是因為電影給的感受，而不是畫面上的動作。作者由此推到金錢：電影、人性遊戲跟金錢遊戲，核心都是感受，跟思考、邏輯、智力無關。</p>
+<p>作者還說，幻覺只要有一個細節穿幫，遊戲就會結束，所以你投入了極大的力氣讓一切看起來都是真的。後面的章節要說服讀者「你其實很強大」，用的就是這一點。</p>
+<h2>第4章　思想改革</h2>
+<p>這一章用物理學來說「意識創造一切」。作者引用 David Bohm 的觀點，日常看到的有形世界底下還有一層更基本的實相，雪花、楓樹、電子都是它的投射。接著他用 Zero Point Field 組出一個四要素模型：能量場、粒子、物質世界跟意識。意識就是「真正的你」，也就是 Expanded Self。他再引 Amit Goswami 的話，意識沒有帶著意圖聚焦在能量場上，人就看不到也體驗不到任何東西，錢也一樣。</p>
+<p>所以你不用「去」任何地方玩這場遊戲。作者拿夢當證據：夢裡的人、地點跟東西都很逼真，可是全部都在你裡面。Key Points 的原句是 "Dive into anything in the physical world and if you go deep enough, you end up at the Field."</p>
+<h2>第5章　錢「究竟」怎麼來的</h2>
+<p>作者用全像圖來說明意識怎麼造出物質世界，公式是「模式＋能量＝幻覺」。模式裡記著每一個細節，外貌、個性、身體狀況都在裡面，一般人把它叫做信念。</p>
+<p>錢在這套說法裡也是全像幻覺。Key Points 的原文是 "Money doesn't come from the hologram. It comes from you and the Field."，錢不是從老闆、客戶或投資來的。地毯上的污點、木板上的刮痕也一樣是模式的投射。作者拿《魔戒》的咕嚕當例子，一個虛構角色要逼真到觀眾願意花錢看，背後要花大量心力，你的現實也是這樣做出來的。他還說，進入第二階段以後，他碰過買回家的藍色運動衫打開變成粉紅色，因為模式變了。</p>
+<h2>第6章　魔鏡啊，魔鏡</h2>
+<p>你遇到的每個人都是你的創造。Key Points 寫得很直接："they're 100 percent your creation"，別人能做的，只有 Expanded Self 透過「劇本」給他們的那些。所以也沒有所謂入戲或出戲，只有你要他們說什麼、做什麼。</p>
+<p>如果每個人都在創造別人，那到底是誰創造誰？作者知道這裡有矛盾，就借量子物理的 tangled hierarchy 來回答。</p>
+<p>別人在你生活裡只做三件事：反映你的信念、提供見解、推動事件發生。sobrief 舉的例子是一個給你低薪的同事，他反映的是你自己低估了自己。從這裡作者推出「沒有受害者」，看起來像傷害的事，是你在能量場裡造出來的模式，用來讓你繼續玩這場遊戲。</p>
+<h2>第7章　打開你的透視力</h2>
+<p>第一章的三條規則，作者在這裡逐條翻成反的。財源沒有上限。錢其實沒有在移動，只有「移動的幻覺」。也不必更努力或更聰明地工作，房地產、股票、做生意都只是可以選的幻覺之一。</p>
+<p>造出貧窮跟造出富有，花的力氣一樣多。Key Points 的說法是，不管你怎麼評價或命名一個幻覺，造它需要的力量都相同。所以富足不用創造，它一直都在，只是你把它藏了起來。第一章說金錢遊戲設計成讓人失敗，理由到這裡才補上：失敗是你為了體驗受限，自己放進去的。</p>
+<h2>第8章　世紀尋寶</h2>
+<p>每一個限制性信念是一顆「彩蛋」，裡面存著你當初投進去的力量。第二階段就是一場尋寶，找出這些蛋，把力量拿回來，模式就瓦解了，限制也跟著消失。所以面對限制要去找它，而不是躲開它。</p>
+<p>評斷是把信念黏在現實裡的膠水。作者給的公式是彩蛋＝信念＋能量＋評斷＋結果，評斷黏得不夠緊的時候，就由結果來補強。sobrief 舉了一個例子，「我只有 500 美元，帳單有 750 美元」是信念，「這很糟，我付不出來」是評斷，滯納金、催收跟羞恥是結果。驕傲、升職這類正面的結果也一樣會把模式黏住。Key Points 的說法是 "Until you reclaim power from an egg/pattern, it will continue to appear real, act real, and have power over you."</p>
+<h2>第9章　自己掌舵</h2>
+<p>這一章開始介紹四個工具，第一個是感謝。付錢的時候，該感謝的是你自己，因為餐廳、店員、咖啡機都是你的創造。作者的例子是早上花 4 美元買一杯香草拿鐵，付錢的時候跟喝第一口的時候，各真心感受一次「哇」。</p>
+<p>Key Points 列了三樣要感謝的東西：你自己，因為你能把幻覺做得這麼真；那個創作本身，不管是一頓飯、一件衣服還是一杯香檳；還有讓前兩者成立的創造過程。服務很差、食物很難吃，也照樣要感謝，因為那也是你造出來、而且自己相信了的幻覺。</p>
+<p>錢花出去不會變少。Key Points 的原文是 "Your supply of money does not decrease as you spend. It actually loops back and then increases."，錢真正的用途是讚嘆身為創造者的自己，還有你所有的創作。sobrief 說作者拿吃角子老虎機來比喻，投一塊錢進去會吐三塊錢出來。</p>
+<h2>第10章　踩下油門，上路吧</h2>
+<p>第二個工具是 The Process。它的前提跟一般處理情緒的方法相反，不舒服越強烈越好。第一階段你想讓壞感受消失，第二階段你說「來吧」，因為每一次不舒服裡都存著可以拿回來的力量。</p>
+<p>步驟有六個。迎向不舒服的感受，完整感受它的強度跟起伏，在最強烈的時候告訴自己真相（「這是我創造的，它不是真的」），把力量拿回來，更認識真正的自己，最後感謝這個創作。作者說多數人還沒允許自己感受，就先自動把情緒調弱了。</p>
+<p>第三個工具是 Mini-Process，用在沒有明顯不舒服、只是察覺到某個限制信念的時候，做法是把前兩步省掉。</p>
+<p>第四個工具是換用詞，把第一階段的詞換成第二階段的詞：</p>
+<ul>
+<li>成本、帳單 → 要求感謝</li>
+<li>花費、付款 → 表達感謝</li>
+<li>經常開支 → 每月定期表達感謝</li>
+<li>多少錢？ → 這個作品要求怎樣的感謝？</li>
+</ul>
+<p>一開始講起來像空話也照講。用詞本身不重要，重要的是它幫你產生的感受。Key Points 的說法是，第一階段你一遍又一遍告訴自己錢是真的、帳戶是真的，第二階段就反過來，一遍又一遍說 "It's an illusion, it's an illusion, I'm creating it, I'm creating it"。</p>
+<h2>第11章　徹底解脫</h2>
+<p>拿回力量的目的不能是改善生活。想改善，代表你在評斷眼前的處境，而 Key Points 說 "You can't judge a creation, reclaim power from it and collapse its pattern simultaneously"。改善外在，只是拿一個幻覺換另一個幻覺。找證據證明有效也一樣算評斷。</p>
+<p>第一階段是 Persona 在開車，第二階段換 Expanded Self 開。你不用計畫，也不會犯錯，每天處在回應模式，看浮現了什麼就回應什麼，遇到不安就用 The Process。即使不舒服消失後又回來，作者說那已經是新的事件，不是舊的重演。</p>
+<p>理解在第二階段是安慰獎，原文是 "Understanding is the booby prize in Phase 2"，這個階段靠的是感受跟直接體驗。作者也先告訴讀者，第二階段可能會碰到四種經驗：情緒風暴、怪事、核心信念被挑戰，還有困惑跟壓力。</p>
+<h2>第12章　過來人怎麼說</h2>
+<p>這一章是作者跟學員的故事，大意是開始練習以後，生活可能變得更糟、更怪，而作者認為這很正常。sobrief 列的例子有幾個：用過 The Process 之後，掉了的皮夾在車座底下找到；一筆 5 萬美元的轉帳不見了，帳戶餘額卻多出 5 萬；高速公路 9 號出口連續五次消失。</p>
+<p>作者另外提醒，別人的經驗不能拿來當範本。Key Points 說你在第二階段遇到的事，跟別人遇到的事毫無關係，每個人的全像圖都是量身打造的。</p>
+<h2>第13章　無拘無束，盡興玩耍</h2>
+<p>跨過「徹底解脫點」（Busting Loose Point）以後，就不再查看餘額，也不再問自己買不買得起。你只管對想體驗的東西表達感謝，錢會用它自己的方式被照顧好。作者說從跨過的那一刻起，你就有了「宇宙透支保護」（Cosmic Overdraft Protection）。</p>
+<p>連幾天後的事都不用計畫。Key Points 的理由是，每用一次 The Process，人就會擴展、改變，變成一個想要不同東西的人，那又何必替一個還不知道是誰的未來的自己打算。</p>
+<p>做什麼不重要，怎麼做跟為什麼做才重要。你照樣可以經營公司、做股票、寫書，甚至繼續玩看起來像第一階段的遊戲，只是理由換成自己的樂趣。作者講了他憑直覺辦研討會的故事，他一時興起推出 coaching program，兩分鐘收到 21 萬美元。</p>
+<h2>第14章　對話錄</h2>
+<p>這一章是問答。中譯本讀者筆記記下的幾句回答：未來並不存在、靜坐能降低犯罪率這件事不是真的、好壞的故事都是我們虛構的、正直、倫理和道德都是虛構、潛意識不存在。這幾句沒有對過英文原書。Key Points 裡屬於這一段的原句之一是 "Nothing in the hologram is real, including government institutions like the Social Security Administration."</p>
+<h2>第15章　邀請</h2>
+<p>最後給了五個邀請：耐心、記得、信任、感謝、擴展。作者說重點前面都講過了。</p>
+<p>第一階段教人越快越好，第二階段速度不重要，不管花多久，時程對你來說都剛剛好。拿回的力量也不會再失去，擴展過了就不會縮回去。</p>
+<h2>版本</h2>
+<p>原書 2006 年 9 月 Wiley 出精裝版，256 頁，ISBN 978-0-470-04749-1。中譯本 15 章加附錄，跟英文目錄一一對得上。大塊文化 2009 年 6 月的初版 ISBN 是 9789862131244，2020 年的版本是 9789865406646，定價 350 元，兩版頁數相同，看起來是重新出版，不是新譯本。簡體版是中國青年出版社 2015 年的《你值得过更好的生活》。</p>
+<p>書裡的案例是作者跟學員自己的敘述，物理學的名詞是拿來說明的，書裡沒有引用實驗。第十三章那段兩分鐘收到 21 萬美元的故事，講的是作者自己推出的 coaching program。</p>15:T376e,
+原書 *Busting Loose from the Money Game*，Robert Scheinfeld 著，Wiley 2006 年出版，推薦序是 Jack Canfield 寫的。繁中版《你值得過更好的生活》由陳琇玲翻譯，大塊文化 2009 年初版，2020 年重新出版，328 頁。
+
+這份筆記沒有讀原書。讀到的原文只有[作者官網上的 Key Points 全文](http://www.robertscheinfeld.com/keypoints.pdf)，那是書裡每章 Key Points 方框的原句，下面引的英文都出自這裡。Key Points 沒有涵蓋的情節跟例子，來自 [sobrief 的英文摘要](https://sobrief.com/books/busting-loose-from-the-money-game)跟一份中譯本讀者的逐章筆記，這些沒有對過英文原書。大塊文化的中譯本目錄只用在章名。
+
+Scheinfeld 參與過的 Blue Ocean Software 後來以 1.77 億美元賣給 Intuit。這本書是他整套系統的入門書，後來他又寫了一本 Business Game 的版本。
+
+## 導論　你值得過更好的生活
+
+作者是在主流規則下贏過的人，結論卻是那套規則贏不了。他把兩組數字擺在一起：Blue Ocean 四年內營收從 127 萬美元做到 4,430 萬美元，而他自己有一段時間負債 15.3 萬美元。他想說明的是，賺到錢跟擺脫金錢帶來的壓力是兩件事。導論也提到他祖父 Aaron Scheinfeld 創立了 Manpower，在他十二歲時告訴他，世上的事背後有看不見的驅動力，他後來花了三十五年把這套東西拼起來。
+
+作者要求讀者照章節順序讀，不要跳著看。第十三章又講了一次，說這個順序是刻意安排的。
+
+## 第1章　遊戲規則
+
+金錢遊戲的規則跟美式足球的場地尺寸、棒球的三好球一樣，都是大家約定出來的。作者整理出三條核心規則：財源有限、錢會流動而收入要大於支出、要付出才有收穫。他另外列了十一條社會普遍相信的說法，例如「錢永遠不夠」「資產淨值就是成功的度量」，認為這些都是人編造的。
+
+照這套規則玩，贏了也算輸，作者給的理由有五個。「贏」從來沒有定義。錢隨時可能因為投資失利、離婚、訴訟而損失。遊戲沒有正式的終點，人死了家人還得接著玩。一定要付出代價，像是壓力、病痛、孤獨跟空虛。而且永遠有人比你成功。他說金錢遊戲本來就設計成讓人徹底失敗，至於為什麼這樣設計，要到第七章才解釋。
+
+## 第2章　三個令人不解的問題
+
+三個問題是我是誰、我為什麼在這裡、我的目的是什麼。作者的答案是：你是一個無限的存在，自己決定來玩一場叫「人性遊戲」（The Human Game）的遊戲，而這場遊戲的最高規則，就是把自己的能力跟富足藏起來。為了做到這件事，你造出一個 Persona，也就是正在讀這本書的你。
+
+所以人會受限，是自己選的。作者把人生分成兩個階段。第一階段讓你覺得無能為力，覺得人生應該不只這樣。這種感覺累積得夠強烈，人才會走進第二階段，開始把藏起來的東西找回來。他用太陽跟雲來比喻，太陽一直都在，雲是你自己造的。
+
+這一章也先說了一件後面一直會回來的事：視覺化、肯定句、顯化、吸引力法則都撐不久，因為它們屬於第一階段，本來就設計成會失效。
+
+## 第3章　好萊塢也相形見絀
+
+人生像一部好萊塢電影，可是你不是坐在台下看的人。Key Points 的原文是 "You aren't 'watching' your Human Game hologram like you'd watch a movie"，Expanded Self 一邊造出整個場景，一邊把你直接丟進中央當主角。電影的每一幕都設計來引發觀眾特定的情緒，人生的每個場景也在體驗之前就安排好了。
+
+人喜歡看電影，是因為電影給的感受，而不是畫面上的動作。作者由此推到金錢：電影、人性遊戲跟金錢遊戲，核心都是感受，跟思考、邏輯、智力無關。
+
+作者還說，幻覺只要有一個細節穿幫，遊戲就會結束，所以你投入了極大的力氣讓一切看起來都是真的。後面的章節要說服讀者「你其實很強大」，用的就是這一點。
+
+## 第4章　思想改革
+
+這一章用物理學來說「意識創造一切」。作者引用 David Bohm 的觀點，日常看到的有形世界底下還有一層更基本的實相，雪花、楓樹、電子都是它的投射。接著他用 Zero Point Field 組出一個四要素模型：能量場、粒子、物質世界跟意識。意識就是「真正的你」，也就是 Expanded Self。他再引 Amit Goswami 的話，意識沒有帶著意圖聚焦在能量場上，人就看不到也體驗不到任何東西，錢也一樣。
+
+所以你不用「去」任何地方玩這場遊戲。作者拿夢當證據：夢裡的人、地點跟東西都很逼真，可是全部都在你裡面。Key Points 的原句是 "Dive into anything in the physical world and if you go deep enough, you end up at the Field."
+
+## 第5章　錢「究竟」怎麼來的
+
+作者用全像圖來說明意識怎麼造出物質世界，公式是「模式＋能量＝幻覺」。模式裡記著每一個細節，外貌、個性、身體狀況都在裡面，一般人把它叫做信念。
+
+錢在這套說法裡也是全像幻覺。Key Points 的原文是 "Money doesn't come from the hologram. It comes from you and the Field."，錢不是從老闆、客戶或投資來的。地毯上的污點、木板上的刮痕也一樣是模式的投射。作者拿《魔戒》的咕嚕當例子，一個虛構角色要逼真到觀眾願意花錢看，背後要花大量心力，你的現實也是這樣做出來的。他還說，進入第二階段以後，他碰過買回家的藍色運動衫打開變成粉紅色，因為模式變了。
+
+## 第6章　魔鏡啊，魔鏡
+
+你遇到的每個人都是你的創造。Key Points 寫得很直接："they're 100 percent your creation"，別人能做的，只有 Expanded Self 透過「劇本」給他們的那些。所以也沒有所謂入戲或出戲，只有你要他們說什麼、做什麼。
+
+如果每個人都在創造別人，那到底是誰創造誰？作者知道這裡有矛盾，就借量子物理的 tangled hierarchy 來回答。
+
+別人在你生活裡只做三件事：反映你的信念、提供見解、推動事件發生。sobrief 舉的例子是一個給你低薪的同事，他反映的是你自己低估了自己。從這裡作者推出「沒有受害者」，看起來像傷害的事，是你在能量場裡造出來的模式，用來讓你繼續玩這場遊戲。
+
+## 第7章　打開你的透視力
+
+第一章的三條規則，作者在這裡逐條翻成反的。財源沒有上限。錢其實沒有在移動，只有「移動的幻覺」。也不必更努力或更聰明地工作，房地產、股票、做生意都只是可以選的幻覺之一。
+
+造出貧窮跟造出富有，花的力氣一樣多。Key Points 的說法是，不管你怎麼評價或命名一個幻覺，造它需要的力量都相同。所以富足不用創造，它一直都在，只是你把它藏了起來。第一章說金錢遊戲設計成讓人失敗，理由到這裡才補上：失敗是你為了體驗受限，自己放進去的。
+
+## 第8章　世紀尋寶
+
+每一個限制性信念是一顆「彩蛋」，裡面存著你當初投進去的力量。第二階段就是一場尋寶，找出這些蛋，把力量拿回來，模式就瓦解了，限制也跟著消失。所以面對限制要去找它，而不是躲開它。
+
+評斷是把信念黏在現實裡的膠水。作者給的公式是彩蛋＝信念＋能量＋評斷＋結果，評斷黏得不夠緊的時候，就由結果來補強。sobrief 舉了一個例子，「我只有 500 美元，帳單有 750 美元」是信念，「這很糟，我付不出來」是評斷，滯納金、催收跟羞恥是結果。驕傲、升職這類正面的結果也一樣會把模式黏住。Key Points 的說法是 "Until you reclaim power from an egg/pattern, it will continue to appear real, act real, and have power over you."
+
+## 第9章　自己掌舵
+
+這一章開始介紹四個工具，第一個是感謝。付錢的時候，該感謝的是你自己，因為餐廳、店員、咖啡機都是你的創造。作者的例子是早上花 4 美元買一杯香草拿鐵，付錢的時候跟喝第一口的時候，各真心感受一次「哇」。
+
+Key Points 列了三樣要感謝的東西：你自己，因為你能把幻覺做得這麼真；那個創作本身，不管是一頓飯、一件衣服還是一杯香檳；還有讓前兩者成立的創造過程。服務很差、食物很難吃，也照樣要感謝，因為那也是你造出來、而且自己相信了的幻覺。
+
+錢花出去不會變少。Key Points 的原文是 "Your supply of money does not decrease as you spend. It actually loops back and then increases."，錢真正的用途是讚嘆身為創造者的自己，還有你所有的創作。sobrief 說作者拿吃角子老虎機來比喻，投一塊錢進去會吐三塊錢出來。
+
+## 第10章　踩下油門，上路吧
+
+第二個工具是 The Process。它的前提跟一般處理情緒的方法相反，不舒服越強烈越好。第一階段你想讓壞感受消失，第二階段你說「來吧」，因為每一次不舒服裡都存著可以拿回來的力量。
+
+步驟有六個。迎向不舒服的感受，完整感受它的強度跟起伏，在最強烈的時候告訴自己真相（「這是我創造的，它不是真的」），把力量拿回來，更認識真正的自己，最後感謝這個創作。作者說多數人還沒允許自己感受，就先自動把情緒調弱了。
+
+第三個工具是 Mini-Process，用在沒有明顯不舒服、只是察覺到某個限制信念的時候，做法是把前兩步省掉。
+
+第四個工具是換用詞，把第一階段的詞換成第二階段的詞：
+
+- 成本、帳單 → 要求感謝
+- 花費、付款 → 表達感謝
+- 經常開支 → 每月定期表達感謝
+- 多少錢？ → 這個作品要求怎樣的感謝？
+
+一開始講起來像空話也照講。用詞本身不重要，重要的是它幫你產生的感受。Key Points 的說法是，第一階段你一遍又一遍告訴自己錢是真的、帳戶是真的，第二階段就反過來，一遍又一遍說 "It's an illusion, it's an illusion, I'm creating it, I'm creating it"。
+
+## 第11章　徹底解脫
+
+拿回力量的目的不能是改善生活。想改善，代表你在評斷眼前的處境，而 Key Points 說 "You can't judge a creation, reclaim power from it and collapse its pattern simultaneously"。改善外在，只是拿一個幻覺換另一個幻覺。找證據證明有效也一樣算評斷。
+
+第一階段是 Persona 在開車，第二階段換 Expanded Self 開。你不用計畫，也不會犯錯，每天處在回應模式，看浮現了什麼就回應什麼，遇到不安就用 The Process。即使不舒服消失後又回來，作者說那已經是新的事件，不是舊的重演。
+
+理解在第二階段是安慰獎，原文是 "Understanding is the booby prize in Phase 2"，這個階段靠的是感受跟直接體驗。作者也先告訴讀者，第二階段可能會碰到四種經驗：情緒風暴、怪事、核心信念被挑戰，還有困惑跟壓力。
+
+## 第12章　過來人怎麼說
+
+這一章是作者跟學員的故事，大意是開始練習以後，生活可能變得更糟、更怪，而作者認為這很正常。sobrief 列的例子有幾個：用過 The Process 之後，掉了的皮夾在車座底下找到；一筆 5 萬美元的轉帳不見了，帳戶餘額卻多出 5 萬；高速公路 9 號出口連續五次消失。
+
+作者另外提醒，別人的經驗不能拿來當範本。Key Points 說你在第二階段遇到的事，跟別人遇到的事毫無關係，每個人的全像圖都是量身打造的。
+
+## 第13章　無拘無束，盡興玩耍
+
+跨過「徹底解脫點」（Busting Loose Point）以後，就不再查看餘額，也不再問自己買不買得起。你只管對想體驗的東西表達感謝，錢會用它自己的方式被照顧好。作者說從跨過的那一刻起，你就有了「宇宙透支保護」（Cosmic Overdraft Protection）。
+
+連幾天後的事都不用計畫。Key Points 的理由是，每用一次 The Process，人就會擴展、改變，變成一個想要不同東西的人，那又何必替一個還不知道是誰的未來的自己打算。
+
+做什麼不重要，怎麼做跟為什麼做才重要。你照樣可以經營公司、做股票、寫書，甚至繼續玩看起來像第一階段的遊戲，只是理由換成自己的樂趣。作者講了他憑直覺辦研討會的故事，他一時興起推出 coaching program，兩分鐘收到 21 萬美元。
+
+## 第14章　對話錄
+
+這一章是問答。中譯本讀者筆記記下的幾句回答：未來並不存在、靜坐能降低犯罪率這件事不是真的、好壞的故事都是我們虛構的、正直、倫理和道德都是虛構、潛意識不存在。這幾句沒有對過英文原書。Key Points 裡屬於這一段的原句之一是 "Nothing in the hologram is real, including government institutions like the Social Security Administration."
+
+## 第15章　邀請
+
+最後給了五個邀請：耐心、記得、信任、感謝、擴展。作者說重點前面都講過了。
+
+第一階段教人越快越好，第二階段速度不重要，不管花多久，時程對你來說都剛剛好。拿回的力量也不會再失去，擴展過了就不會縮回去。
+
+## 版本
+
+原書 2006 年 9 月 Wiley 出精裝版，256 頁，ISBN 978-0-470-04749-1。中譯本 15 章加附錄，跟英文目錄一一對得上。大塊文化 2009 年 6 月的初版 ISBN 是 9789862131244，2020 年的版本是 9789865406646，定價 350 元，兩版頁數相同，看起來是重新出版，不是新譯本。簡體版是中國青年出版社 2015 年的《你值得过更好的生活》。
+
+書裡的案例是作者跟學員自己的敘述，物理學的名詞是拿來說明的，書裡沒有引用實驗。第十三章那段兩分鐘收到 21 萬美元的故事，講的是作者自己推出的 coaching program。
+16:T4bc4,LS0tCnRpdGxlOiAi5L2g5YC85b6X6YGO5pu05aW955qE55Sf5rS7IEJ1c3RpbmcgTG9vc2UgZnJvbSB0aGUgTW9uZXkgR2FtZSIKZGF0ZTogMjAyNi0xMS0xMVQxODoyMDowMgp0YWdzOiBbYm9vaywgc2VsZi1oZWxwLCBzY2hlaW5mZWxkXQpkZXNjcmlwdGlvbjogIlJvYmVydCBTY2hlaW5mZWxk44CK5L2g5YC85b6X6YGO5pu05aW955qE55Sf5rS744CL6YCQ56ug5pGY6KaB44CC54K65LuA6bq854Wn5Li75rWB6KaP5YmH6LO66Yyi5rC46YGg6LSP5LiN5LqG77yM5L2c6ICF55qE562U5qGI5piv6ZmQ5Yi25piv6Ieq5bex6Kit6KiI55qE77yM5Ye66Lev5piv5oqK6JeP6LW35L6G55qE5Yqb6YeP5ou/5Zue5L6G44CCIgotLS0KCuWOn+abuCAqQnVzdGluZyBMb29zZSBmcm9tIHRoZSBNb25leSBHYW1lKu+8jFJvYmVydCBTY2hlaW5mZWxkIOiRl++8jFdpbGV5IDIwMDYg5bm05Ye654mI77yM5o6o6Jam5bqP5pivIEphY2sgQ2FuZmllbGQg5a+r55qE44CC57mB5Lit54mI44CK5L2g5YC85b6X6YGO5pu05aW955qE55Sf5rS744CL55Sx6Zmz55CH546y57+76K2v77yM5aSn5aGK5paH5YyWIDIwMDkg5bm05Yid54mI77yMMjAyMCDlubTph43mlrDlh7rniYjvvIwzMjgg6aCB44CCCgrpgJnku73nrYboqJjmspLmnInoroDljp/mm7jjgILoroDliLDnmoTljp/mloflj6rmnIlb5L2c6ICF5a6Y57ay5LiK55qEIEtleSBQb2ludHMg5YWo5paHXShodHRwOi8vd3d3LnJvYmVydHNjaGVpbmZlbGQuY29tL2tleXBvaW50cy5wZGYp77yM6YKj5piv5pu46KOh5q+P56ugIEtleSBQb2ludHMg5pa55qGG55qE5Y6f5Y+l77yM5LiL6Z2i5byV55qE6Iux5paH6YO95Ye66Ieq6YCZ6KOh44CCS2V5IFBvaW50cyDmspLmnInmtrXok4vnmoTmg4Xnr4Dot5/kvovlrZDvvIzkvoboh6ogW3NvYnJpZWYg55qE6Iux5paH5pGY6KaBXShodHRwczovL3NvYnJpZWYuY29tL2Jvb2tzL2J1c3RpbmctbG9vc2UtZnJvbS10aGUtbW9uZXktZ2FtZSnot5/kuIDku73kuK3ora/mnKzoroDogIXnmoTpgJDnq6DnrYboqJjvvIzpgJnkupvmspLmnInlsI3pgY7oi7Hmlofljp/mm7jjgILlpKfloYrmlofljJbnmoTkuK3ora/mnKznm67pjITlj6rnlKjlnKjnq6DlkI3jgIIKClNjaGVpbmZlbGQg5Y+D6IiH6YGO55qEIEJsdWUgT2NlYW4gU29mdHdhcmUg5b6M5L6G5LulIDEuNzcg5YSE576O5YWD6LOj57WmIEludHVpdOOAgumAmeacrOabuOaYr+S7luaVtOWll+ezu+e1seeahOWFpemWgOabuO+8jOW+jOS+huS7luWPiOWvq+S6huS4gOacrCBCdXNpbmVzcyBHYW1lIOeahOeJiOacrOOAggoKIyMg5bCO6KuW44CA5L2g5YC85b6X6YGO5pu05aW955qE55Sf5rS7CgrkvZzogIXmmK/lnKjkuLvmtYHopo/liYfkuIvotI/pgY7nmoTkurrvvIzntZDoq5bljbvmmK/pgqPlpZfopo/liYfotI/kuI3kuobjgILku5bmiorlhanntYTmlbjlrZfmk7rlnKjkuIDotbfvvJpCbHVlIE9jZWFuIOWbm+W5tOWFp+eHn+aUtuW+niAxMjcg6JCs576O5YWD5YGa5YiwIDQsNDMwIOiQrOe+juWFg++8jOiAjOS7luiHquW3seacieS4gOauteaZgumWk+iyoOWCtSAxNS4zIOiQrOe+juWFg+OAguS7luaDs+iqquaYjueahOaYr++8jOizuuWIsOmMoui3n+aTuuiEq+mHkemMouW4tuS+hueahOWjk+WKm+aYr+WFqeS7tuS6i+OAguWwjuirluS5n+aPkOWIsOS7luellueItiBBYXJvbiBTY2hlaW5mZWxkIOWJteeri+S6hiBNYW5wb3dlcu+8jOWcqOS7luWNgeS6jOatsuaZguWRiuiotOS7lu+8jOS4luS4iueahOS6i+iDjOW+jOacieeci+S4jeimi+eahOmpheWLleWKm++8jOS7luW+jOS+huiKseS6huS4ieWNgeS6lOW5tOaKiumAmeWll+adseilv+aLvOi1t+S+huOAggoK5L2c6ICF6KaB5rGC6K6A6ICF54Wn56ug56+A6aCG5bqP6K6A77yM5LiN6KaB6Lez6JGX55yL44CC56ys5Y2B5LiJ56ug5Y+I6Kyb5LqG5LiA5qyh77yM6Kqq6YCZ5YCL6aCG5bqP5piv5Yi75oSP5a6J5o6S55qE44CCCgojIyDnrKwx56ug44CA6YGK5oiy6KaP5YmHCgrph5HpjKLpgYrmiLLnmoTopo/liYfot5/nvo7lvI/otrPnkIPnmoTloLTlnLDlsLrlr7jjgIHmo5LnkIPnmoTkuInlpb3nkIPkuIDmqKPvvIzpg73mmK/lpKflrrbntITlrprlh7rkvobnmoTjgILkvZzogIXmlbTnkIblh7rkuInmop3moLjlv4Popo/liYfvvJrosqHmupDmnInpmZDjgIHpjKLmnIPmtYHli5XogIzmlLblhaXopoHlpKfmlrzmlK/lh7rjgIHopoHku5jlh7rmiY3mnInmlLbnqavjgILku5blj6blpJbliJfkuobljYHkuIDmop3npL7mnIPmma7pgY3nm7jkv6HnmoToqqrms5XvvIzkvovlpoLjgIzpjKLmsLjpgaDkuI3lpKDjgI3jgIzos4fnlKLmt6jlgLzlsLHmmK/miJDlip/nmoTluqbph4/jgI3vvIzoqo3ngrrpgJnkupvpg73mmK/kurrnt6jpgKDnmoTjgIIKCueFp+mAmeWll+imj+WJh+eOqe+8jOi0j+S6huS5n+eul+i8uO+8jOS9nOiAhee1pueahOeQhueUseacieS6lOWAi+OAguOAjOi0j+OAjeW+nuS+huaykuacieWumue+qeOAgumMoumaqOaZguWPr+iDveWboOeCuuaKleizh+WkseWIqeOAgembouWpmuOAgeiotOion+iAjOaQjeWkseOAgumBiuaIsuaykuacieato+W8j+eahOe1gum7nu+8jOS6uuatu+S6huWutuS6uumChOW+l+aOpeiRl+eOqeOAguS4gOWumuimgeS7mOWHuuS7o+WDue+8jOWDj+aYr+Wjk+WKm+OAgeeXheeXm+OAgeWtpOeNqOi3n+epuuiZm+OAguiAjOS4lOawuOmBoOacieS6uuavlOS9oOaIkOWKn+OAguS7luiqqumHkemMoumBiuaIsuacrOS+huWwseioreioiOaIkOiuk+S6uuW+ueW6leWkseaVl++8jOiHs+aWvOeCuuS7gOm6vOmAmeaoo+ioreioiO+8jOimgeWIsOesrOS4g+eroOaJjeino+mHi+OAggoKIyMg56ysMueroOOAgOS4ieWAi+S7pOS6uuS4jeino+eahOWVj+mhjAoK5LiJ5YCL5ZWP6aGM5piv5oiR5piv6Kqw44CB5oiR54K65LuA6bq85Zyo6YCZ6KOh44CB5oiR55qE55uu55qE5piv5LuA6bq844CC5L2c6ICF55qE562U5qGI5piv77ya5L2g5piv5LiA5YCL54Sh6ZmQ55qE5a2Y5Zyo77yM6Ieq5bex5rG65a6a5L6G546p5LiA5aC05Y+r44CM5Lq65oCn6YGK5oiy44CN77yIVGhlIEh1bWFuIEdhbWXvvInnmoTpgYrmiLLvvIzogIzpgJnloLTpgYrmiLLnmoTmnIDpq5jopo/liYfvvIzlsLHmmK/mioroh6rlt7HnmoTog73lipvot5/lr4zotrPol4/otbfkvobjgILngrrkuoblgZrliLDpgJnku7bkuovvvIzkvaDpgKDlh7rkuIDlgIsgUGVyc29uYe+8jOS5n+WwseaYr+ato+WcqOiugOmAmeacrOabuOeahOS9oOOAggoK5omA5Lul5Lq65pyD5Y+X6ZmQ77yM5piv6Ieq5bex6YG455qE44CC5L2c6ICF5oqK5Lq655Sf5YiG5oiQ5YWp5YCL6ZqO5q6144CC56ys5LiA6ZqO5q616K6T5L2g6Ka65b6X54Sh6IO954K65Yqb77yM6Ka65b6X5Lq655Sf5oeJ6Kmy5LiN5Y+q6YCZ5qij44CC6YCZ56iu5oSf6Ka657Sv56mN5b6X5aSg5by354OI77yM5Lq65omN5pyD6LWw6YCy56ys5LqM6ZqO5q6177yM6ZaL5aeL5oqK6JeP6LW35L6G55qE5p2x6KW/5om+5Zue5L6G44CC5LuW55So5aSq6Zm96Lef6Zuy5L6G5q+U5Za777yM5aSq6Zm95LiA55u06YO95Zyo77yM6Zuy5piv5L2g6Ieq5bex6YCg55qE44CCCgrpgJnkuIDnq6DkuZ/lhYjoqqrkuobkuIDku7blvozpnaLkuIDnm7TmnIPlm57kvobnmoTkuovvvJroppboprrljJbjgIHogq/lrprlj6XjgIHpoa/ljJbjgIHlkLjlvJXlipvms5XliYfpg73mkpDkuI3kuYXvvIzlm6DngrrlroPlgJHlsazmlrznrKzkuIDpmo7mrrXvvIzmnKzkvoblsLHoqK3oqIjmiJDmnIPlpLHmlYjjgIIKCiMjIOesrDPnq6DjgIDlpb3okIrloaLkuZ/nm7jlvaLopovntYAKCuS6uueUn+WDj+S4gOmDqOWlveiQiuWhoumbu+W9se+8jOWPr+aYr+S9oOS4jeaYr+WdkOWcqOWPsOS4i+eci+eahOS6uuOAgktleSBQb2ludHMg55qE5Y6f5paH5pivICJZb3UgYXJlbid0ICd3YXRjaGluZycgeW91ciBIdW1hbiBHYW1lIGhvbG9ncmFtIGxpa2UgeW91J2Qgd2F0Y2ggYSBtb3ZpZSLvvIxFeHBhbmRlZCBTZWxmIOS4gOmCiumAoOWHuuaVtOWAi+WgtOaZr++8jOS4gOmCiuaKiuS9oOebtOaOpeS4n+mAsuS4reWkrueVtuS4u+inkuOAgumbu+W9seeahOavj+S4gOW5lemDveioreioiOS+huW8leeZvOingOecvueJueWumueahOaDhee3ku+8jOS6uueUn+eahOavj+WAi+WgtOaZr+S5n+WcqOmrlOmpl+S5i+WJjeWwseWuieaOkuWlveS6huOAggoK5Lq65Zac5q2h55yL6Zu75b2x77yM5piv5Zug54K66Zu75b2x57Wm55qE5oSf5Y+X77yM6ICM5LiN5piv55Wr6Z2i5LiK55qE5YuV5L2c44CC5L2c6ICF55Sx5q2k5o6o5Yiw6YeR6Yyi77ya6Zu75b2x44CB5Lq65oCn6YGK5oiy6Lef6YeR6Yyi6YGK5oiy77yM5qC45b+D6YO95piv5oSf5Y+X77yM6Lef5oCd6ICD44CB6YKP6Lyv44CB5pm65Yqb54Sh6Zec44CCCgrkvZzogIXpgoToqqrvvIzlubvoprrlj6ropoHmnInkuIDlgIvntLDnr4Dnqb/luavvvIzpgYrmiLLlsLHmnIPntZDmnZ/vvIzmiYDku6XkvaDmipXlhaXkuobmpbXlpKfnmoTlipvmsKPorpPkuIDliIfnnIvotbfkvobpg73mmK/nnJ/nmoTjgILlvozpnaLnmoTnq6Dnr4DopoHoqqrmnI3oroDogIXjgIzkvaDlhbblr6blvojlvLflpKfjgI3vvIznlKjnmoTlsLHmmK/pgJnkuIDpu57jgIIKCiMjIOesrDTnq6DjgIDmgJ3mg7PmlLnpnakKCumAmeS4gOeroOeUqOeJqeeQhuWtuOS+huiqquOAjOaEj+itmOWJtemAoOS4gOWIh+OAjeOAguS9nOiAheW8leeUqCBEYXZpZCBCb2htIOeahOingOm7nu+8jOaXpeW4uOeci+WIsOeahOacieW9ouS4lueVjOW6leS4i+mChOacieS4gOWxpOabtOWfuuacrOeahOWvpuebuO+8jOmbquiKseOAgealk+aoueOAgembu+WtkOmDveaYr+Wug+eahOaKleWwhOOAguaOpeiRl+S7lueUqCBaZXJvIFBvaW50IEZpZWxkIOe1hOWHuuS4gOWAi+Wbm+imgee0oOaooeWei++8muiDvemHj+WgtOOAgeeykuWtkOOAgeeJqeizquS4lueVjOi3n+aEj+itmOOAguaEj+itmOWwseaYr+OAjOecn+ato+eahOS9oOOAje+8jOS5n+WwseaYryBFeHBhbmRlZCBTZWxm44CC5LuW5YaN5byVIEFtaXQgR29zd2FtaSDnmoToqbHvvIzmhI/orZjmspLmnInluLbokZfmhI/lnJbogZrnhKblnKjog73ph4/loLTkuIrvvIzkurrlsLHnnIvkuI3liLDkuZ/pq5TpqZfkuI3liLDku7vkvZXmnbHopb/vvIzpjKLkuZ/kuIDmqKPjgIIKCuaJgOS7peS9oOS4jeeUqOOAjOWOu+OAjeS7u+S9leWcsOaWueeOqemAmeWgtOmBiuaIsuOAguS9nOiAheaLv+WkoueVtuitieaTmu+8muWkouijoeeahOS6uuOAgeWcsOm7nui3n+adseilv+mDveW+iOmAvOecn++8jOWPr+aYr+WFqOmDqOmDveWcqOS9oOijoemdouOAgktleSBQb2ludHMg55qE5Y6f5Y+l5pivICJEaXZlIGludG8gYW55dGhpbmcgaW4gdGhlIHBoeXNpY2FsIHdvcmxkIGFuZCBpZiB5b3UgZ28gZGVlcCBlbm91Z2gsIHlvdSBlbmQgdXAgYXQgdGhlIEZpZWxkLiIKCiMjIOesrDXnq6DjgIDpjKLjgIznqbbnq5/jgI3mgI7purzkvobnmoQKCuS9nOiAheeUqOWFqOWDj+WcluS+huiqquaYjuaEj+itmOaAjum6vOmAoOWHuueJqeizquS4lueVjO+8jOWFrOW8j+aYr+OAjOaooeW8j++8i+iDvemHj++8neW5u+imuuOAjeOAguaooeW8j+ijoeiomOiRl+avj+S4gOWAi+e0sOevgO+8jOWkluiyjOOAgeWAi+aAp+OAgei6q+mrlOeLgOazgemDveWcqOijoemdou+8jOS4gOiIrOS6uuaKiuWug+WPq+WBmuS/oeW/teOAggoK6Yyi5Zyo6YCZ5aWX6Kqq5rOV6KOh5Lmf5piv5YWo5YOP5bm76Ka644CCS2V5IFBvaW50cyDnmoTljp/mlofmmK8gIk1vbmV5IGRvZXNuJ3QgY29tZSBmcm9tIHRoZSBob2xvZ3JhbS4gSXQgY29tZXMgZnJvbSB5b3UgYW5kIHRoZSBGaWVsZC4i77yM6Yyi5LiN5piv5b6e6ICB6ZeG44CB5a6i5oi25oiW5oqV6LOH5L6G55qE44CC5Zyw5q+v5LiK55qE5rGh6bue44CB5pyo5p2/5LiK55qE5Yiu55eV5Lmf5LiA5qij5piv5qih5byP55qE5oqV5bCE44CC5L2c6ICF5ou/44CK6a2U5oiS44CL55qE5ZKV5ZqV55W25L6L5a2Q77yM5LiA5YCL6Jmb5qeL6KeS6Imy6KaB6YC855yf5Yiw6KeA55y+6aGY5oSP6Iqx6Yyi55yL77yM6IOM5b6M6KaB6Iqx5aSn6YeP5b+D5Yqb77yM5L2g55qE54++5a+m5Lmf5piv6YCZ5qij5YGa5Ye65L6G55qE44CC5LuW6YKE6Kqq77yM6YCy5YWl56ys5LqM6ZqO5q615Lul5b6M77yM5LuW56Kw6YGO6LK35Zue5a6255qE6JeN6Imy6YGL5YuV6KGr5omT6ZaL6K6K5oiQ57KJ57SF6Imy77yM5Zug54K65qih5byP6K6K5LqG44CCCgojIyDnrKw256ug44CA6a2U6Y+h5ZWK77yM6a2U6Y+hCgrkvaDpgYfliLDnmoTmr4/lgIvkurrpg73mmK/kvaDnmoTlibXpgKDjgIJLZXkgUG9pbnRzIOWvq+W+l+W+iOebtOaOpe+8miJ0aGV5J3JlIDEwMCBwZXJjZW50IHlvdXIgY3JlYXRpb24i77yM5Yil5Lq66IO95YGa55qE77yM5Y+q5pyJIEV4cGFuZGVkIFNlbGYg6YCP6YGO44CM5YqH5pys44CN57Wm5LuW5YCR55qE6YKj5Lqb44CC5omA5Lul5Lmf5rKS5pyJ5omA6KyC5YWl5oiy5oiW5Ye65oiy77yM5Y+q5pyJ5L2g6KaB5LuW5YCR6Kqq5LuA6bq844CB5YGa5LuA6bq844CCCgrlpoLmnpzmr4/lgIvkurrpg73lnKjlibXpgKDliKXkurrvvIzpgqPliLDlupXmmK/oqrDlibXpgKDoqrDvvJ/kvZzogIXnn6XpgZPpgJnoo6HmnInnn5vnm77vvIzlsLHlgJ/ph4/lrZDniannkIbnmoQgdGFuZ2xlZCBoaWVyYXJjaHkg5L6G5Zue562U44CCCgrliKXkurrlnKjkvaDnlJ/mtLvoo6Hlj6rlgZrkuInku7bkuovvvJrlj43mmKDkvaDnmoTkv6Hlv7XjgIHmj5Dkvpvopovop6PjgIHmjqjli5Xkuovku7bnmbznlJ/jgIJzb2JyaWVmIOiIieeahOS+i+WtkOaYr+S4gOWAi+e1puS9oOS9juiWqueahOWQjOS6i++8jOS7luWPjeaYoOeahOaYr+S9oOiHquW3seS9juS8sOS6huiHquW3seOAguW+numAmeijoeS9nOiAheaOqOWHuuOAjOaykuacieWPl+Wus+iAheOAje+8jOeci+i1t+S+huWDj+WCt+Wus+eahOS6i++8jOaYr+S9oOWcqOiDvemHj+WgtOijoemAoOWHuuS+hueahOaooeW8j++8jOeUqOS+huiuk+S9oOe5vOe6jOeOqemAmeWgtOmBiuaIsuOAggoKIyMg56ysN+eroOOAgOaJk+mWi+S9oOeahOmAj+imluWKmwoK56ys5LiA56ug55qE5LiJ5qKd6KaP5YmH77yM5L2c6ICF5Zyo6YCZ6KOh6YCQ5qKd57+75oiQ5Y+N55qE44CC6LKh5rqQ5rKS5pyJ5LiK6ZmQ44CC6Yyi5YW25a+m5rKS5pyJ5Zyo56e75YuV77yM5Y+q5pyJ44CM56e75YuV55qE5bm76Ka644CN44CC5Lmf5LiN5b+F5pu05Yqq5Yqb5oiW5pu06IGw5piO5Zyw5bel5L2c77yM5oi/5Zyw55Si44CB6IKh56Wo44CB5YGa55Sf5oSP6YO95Y+q5piv5Y+v5Lul6YG455qE5bm76Ka65LmL5LiA44CCCgrpgKDlh7rosqfnqq7ot5/pgKDlh7rlr4zmnInvvIzoirHnmoTlipvmsKPkuIDmqKPlpJrjgIJLZXkgUG9pbnRzIOeahOiqquazleaYr++8jOS4jeeuoeS9oOaAjum6vOipleWDueaIluWRveWQjeS4gOWAi+W5u+imuu+8jOmAoOWug+mcgOimgeeahOWKm+mHj+mDveebuOWQjOOAguaJgOS7peWvjOi2s+S4jeeUqOWJtemAoO+8jOWug+S4gOebtOmDveWcqO+8jOWPquaYr+S9oOaKiuWug+iXj+S6hui1t+S+huOAguesrOS4gOeroOiqqumHkemMoumBiuaIsuioreioiOaIkOiuk+S6uuWkseaVl++8jOeQhueUseWIsOmAmeijoeaJjeijnOS4iu+8muWkseaVl+aYr+S9oOeCuuS6humrlOmpl+WPl+mZkO+8jOiHquW3seaUvumAsuWOu+eahOOAggoKIyMg56ysOOeroOOAgOS4lue0gOWwi+WvtgoK5q+P5LiA5YCL6ZmQ5Yi25oCn5L+h5b+15piv5LiA6aGG44CM5b2p6JuL44CN77yM6KOh6Z2i5a2Y6JGX5L2g55W25Yid5oqV6YCy5Y6755qE5Yqb6YeP44CC56ys5LqM6ZqO5q615bCx5piv5LiA5aC05bCL5a+277yM5om+5Ye66YCZ5Lqb6JuL77yM5oqK5Yqb6YeP5ou/5Zue5L6G77yM5qih5byP5bCx55Om6Kej5LqG77yM6ZmQ5Yi25Lmf6Lef6JGX5raI5aSx44CC5omA5Lul6Z2i5bCN6ZmQ5Yi26KaB5Y675om+5a6D77yM6ICM5LiN5piv6Lqy6ZaL5a6D44CCCgroqZXmlrfmmK/miorkv6Hlv7Xpu4/lnKjnj77lr6boo6HnmoTohqDmsLTjgILkvZzogIXntabnmoTlhazlvI/mmK/lvanom4vvvJ3kv6Hlv7XvvIvog73ph4/vvIvoqZXmlrfvvIvntZDmnpzvvIzoqZXmlrfpu4/lvpfkuI3lpKDnt4rnmoTmmYLlgJnvvIzlsLHnlLHntZDmnpzkvoboo5zlvLfjgIJzb2JyaWVmIOiIieS6huS4gOWAi+S+i+WtkO+8jOOAjOaIkeWPquaciSA1MDAg576O5YWD77yM5biz5Zau5pyJIDc1MCDnvo7lhYPjgI3mmK/kv6Hlv7XvvIzjgIzpgJnlvojns5/vvIzmiJHku5jkuI3lh7rkvobjgI3mmK/oqZXmlrfvvIzmu6/ntI3ph5HjgIHlgqzmlLbot5/nvp7mgaXmmK/ntZDmnpzjgILpqZXlgrLjgIHljYfogbfpgJnpoZ7mraPpnaLnmoTntZDmnpzkuZ/kuIDmqKPmnIPmiormqKHlvI/pu4/kvY/jgIJLZXkgUG9pbnRzIOeahOiqquazleaYryAiVW50aWwgeW91IHJlY2xhaW0gcG93ZXIgZnJvbSBhbiBlZ2cvcGF0dGVybiwgaXQgd2lsbCBjb250aW51ZSB0byBhcHBlYXIgcmVhbCwgYWN0IHJlYWwsIGFuZCBoYXZlIHBvd2VyIG92ZXIgeW91LiIKCiMjIOesrDnnq6DjgIDoh6rlt7HmjozoiLUKCumAmeS4gOeroOmWi+Wni+S7i+e0ueWbm+WAi+W3peWFt++8jOesrOS4gOWAi+aYr+aEn+isneOAguS7mOmMoueahOaZguWAme+8jOipsuaEn+isneeahOaYr+S9oOiHquW3se+8jOWboOeCuumkkOW7s+OAgeW6l+WToeOAgeWSluWVoeapn+mDveaYr+S9oOeahOWJtemAoOOAguS9nOiAheeahOS+i+WtkOaYr+aXqeS4iuiKsSA0IOe+juWFg+iyt+S4gOadr+mmmeiNieaLv+mQte+8jOS7mOmMoueahOaZguWAmei3n+WWneesrOS4gOWPo+eahOaZguWAme+8jOWQhOecn+W/g+aEn+WPl+S4gOasoeOAjOWTh+OAjeOAggoKS2V5IFBvaW50cyDliJfkuobkuInmqKPopoHmhJ/orJ3nmoTmnbHopb/vvJrkvaDoh6rlt7HvvIzlm6DngrrkvaDog73miorlubvoprrlgZrlvpfpgJnpurznnJ/vvJvpgqPlgIvlibXkvZzmnKzouqvvvIzkuI3nrqHmmK/kuIDpoJPpo6/jgIHkuIDku7booaPmnI3pgoTmmK/kuIDmna/pppnmqrPvvJvpgoTmnInorpPliY3lhanogIXmiJDnq4vnmoTlibXpgKDpgY7nqIvjgILmnI3li5nlvojlt67jgIHpo5/nianlvojpm6PlkIPvvIzkuZ/nhafmqKPopoHmhJ/orJ3vvIzlm6DngrrpgqPkuZ/mmK/kvaDpgKDlh7rkvobjgIHogIzkuJToh6rlt7Hnm7jkv6HkuobnmoTlubvoprrjgIIKCumMouiKseWHuuWOu+S4jeacg+iuiuWwkeOAgktleSBQb2ludHMg55qE5Y6f5paH5pivICJZb3VyIHN1cHBseSBvZiBtb25leSBkb2VzIG5vdCBkZWNyZWFzZSBhcyB5b3Ugc3BlbmQuIEl0IGFjdHVhbGx5IGxvb3BzIGJhY2sgYW5kIHRoZW4gaW5jcmVhc2VzLiLvvIzpjKLnnJ/mraPnmoTnlKjpgJTmmK/orprlmIbouqvngrrlibXpgKDogIXnmoToh6rlt7HvvIzpgoTmnInkvaDmiYDmnInnmoTlibXkvZzjgIJzb2JyaWVmIOiqquS9nOiAheaLv+WQg+inkuWtkOiAgeiZjuapn+S+huavlOWWu++8jOaKleS4gOWhiumMoumAsuWOu+acg+WQkOS4ieWhiumMouWHuuS+huOAggoKIyMg56ysMTDnq6DjgIDouKnkuIvmsrnploDvvIzkuIrot6/lkKcKCuesrOS6jOWAi+W3peWFt+aYryBUaGUgUHJvY2Vzc+OAguWug+eahOWJjeaPkOi3n+S4gOiIrOiZleeQhuaDhee3kueahOaWueazleebuOWPje+8jOS4jeiIkuacjei2iuW8t+eDiOi2iuWlveOAguesrOS4gOmajuauteS9oOaDs+iuk+WjnuaEn+WPl+a2iOWkse+8jOesrOS6jOmajuauteS9oOiqquOAjOS+huWQp+OAje+8jOWboOeCuuavj+S4gOasoeS4jeiIkuacjeijoemDveWtmOiRl+WPr+S7peaLv+WbnuS+hueahOWKm+mHj+OAggoK5q2l6amf5pyJ5YWt5YCL44CC6L+O5ZCR5LiN6IiS5pyN55qE5oSf5Y+X77yM5a6M5pW05oSf5Y+X5a6D55qE5by35bqm6Lef6LW35LyP77yM5Zyo5pyA5by354OI55qE5pmC5YCZ5ZGK6Ki06Ieq5bex55yf55u477yI44CM6YCZ5piv5oiR5Ym16YCg55qE77yM5a6D5LiN5piv55yf55qE44CN77yJ77yM5oqK5Yqb6YeP5ou/5Zue5L6G77yM5pu06KqN6K2Y55yf5q2j55qE6Ieq5bex77yM5pyA5b6M5oSf6Kyd6YCZ5YCL5Ym15L2c44CC5L2c6ICF6Kqq5aSa5pW45Lq66YKE5rKS5YWB6Kix6Ieq5bex5oSf5Y+X77yM5bCx5YWI6Ieq5YuV5oqK5oOF57eS6Kq/5byx5LqG44CCCgrnrKzkuInlgIvlt6XlhbfmmK8gTWluaS1Qcm9jZXNz77yM55So5Zyo5rKS5pyJ5piO6aGv5LiN6IiS5pyN44CB5Y+q5piv5a+f6Ka65Yiw5p+Q5YCL6ZmQ5Yi25L+h5b+155qE5pmC5YCZ77yM5YGa5rOV5piv5oqK5YmN5YWp5q2l55yB5o6J44CCCgrnrKzlm5vlgIvlt6XlhbfmmK/mj5vnlKjoqZ7vvIzmiornrKzkuIDpmo7mrrXnmoToqZ7mj5vmiJDnrKzkuozpmo7mrrXnmoToqZ7vvJoKCi0g5oiQ5pys44CB5biz5ZauIOKGkiDopoHmsYLmhJ/orJ0KLSDoirHosrvjgIHku5jmrL4g4oaSIOihqOmBlOaEn+isnQotIOe2k+W4uOmWi+aUryDihpIg5q+P5pyI5a6a5pyf6KGo6YGU5oSf6KydCi0g5aSa5bCR6Yyi77yfIOKGkiDpgJnlgIvkvZzlk4HopoHmsYLmgI7mqKPnmoTmhJ/orJ3vvJ8KCuS4gOmWi+Wni+ism+i1t+S+huWDj+epuuipseS5n+eFp+ism+OAgueUqOipnuacrOi6q+S4jemHjeimge+8jOmHjeimgeeahOaYr+Wug+W5q+S9oOeUoueUn+eahOaEn+WPl+OAgktleSBQb2ludHMg55qE6Kqq5rOV5piv77yM56ys5LiA6ZqO5q615L2g5LiA6YGN5Y+I5LiA6YGN5ZGK6Ki06Ieq5bex6Yyi5piv55yf55qE44CB5biz5oi25piv55yf55qE77yM56ys5LqM6ZqO5q615bCx5Y+N6YGO5L6G77yM5LiA6YGN5Y+I5LiA6YGN6KqqICJJdCdzIGFuIGlsbHVzaW9uLCBpdCdzIGFuIGlsbHVzaW9uLCBJJ20gY3JlYXRpbmcgaXQsIEknbSBjcmVhdGluZyBpdCLjgIIKCiMjIOesrDEx56ug44CA5b655bqV6Kej6ISrCgrmi7/lm57lipvph4/nmoTnm67nmoTkuI3og73mmK/mlLnlloTnlJ/mtLvjgILmg7PmlLnlloTvvIzku6PooajkvaDlnKjoqZXmlrfnnLzliY3nmoTomZXlooPvvIzogIwgS2V5IFBvaW50cyDoqqogIllvdSBjYW4ndCBqdWRnZSBhIGNyZWF0aW9uLCByZWNsYWltIHBvd2VyIGZyb20gaXQgYW5kIGNvbGxhcHNlIGl0cyBwYXR0ZXJuIHNpbXVsdGFuZW91c2x5IuOAguaUueWWhOWkluWcqO+8jOWPquaYr+aLv+S4gOWAi+W5u+imuuaPm+WPpuS4gOWAi+W5u+imuuOAguaJvuitieaTmuitieaYjuacieaViOS5n+S4gOaoo+eul+ipleaWt+OAggoK56ys5LiA6ZqO5q615pivIFBlcnNvbmEg5Zyo6ZaL6LuK77yM56ys5LqM6ZqO5q615o+bIEV4cGFuZGVkIFNlbGYg6ZaL44CC5L2g5LiN55So6KiI55Wr77yM5Lmf5LiN5pyD54qv6Yyv77yM5q+P5aSp6JmV5Zyo5Zue5oeJ5qih5byP77yM55yL5rWu54++5LqG5LuA6bq85bCx5Zue5oeJ5LuA6bq877yM6YGH5Yiw5LiN5a6J5bCx55SoIFRoZSBQcm9jZXNz44CC5Y2z5L2/5LiN6IiS5pyN5raI5aSx5b6M5Y+I5Zue5L6G77yM5L2c6ICF6Kqq6YKj5bey57aT5piv5paw55qE5LqL5Lu277yM5LiN5piv6IiK55qE6YeN5ryU44CCCgrnkIbop6PlnKjnrKzkuozpmo7mrrXmmK/lronmhbDnjY7vvIzljp/mlofmmK8gIlVuZGVyc3RhbmRpbmcgaXMgdGhlIGJvb2J5IHByaXplIGluIFBoYXNlIDIi77yM6YCZ5YCL6ZqO5q616Z2g55qE5piv5oSf5Y+X6Lef55u05o6l6auU6amX44CC5L2c6ICF5Lmf5YWI5ZGK6Ki06K6A6ICF77yM56ys5LqM6ZqO5q615Y+v6IO95pyD56Kw5Yiw5Zub56iu57aT6amX77ya5oOF57eS6aKo5pq044CB5oCq5LqL44CB5qC45b+D5L+h5b+16KKr5oyR5oiw77yM6YKE5pyJ5Zuw5oOR6Lef5aOT5Yqb44CCCgojIyDnrKwxMueroOOAgOmBjuS+huS6uuaAjum6vOiqqgoK6YCZ5LiA56ug5piv5L2c6ICF6Lef5a245ZOh55qE5pWF5LqL77yM5aSn5oSP5piv6ZaL5aeL57e057+S5Lul5b6M77yM55Sf5rS75Y+v6IO96K6K5b6X5pu057Of44CB5pu05oCq77yM6ICM5L2c6ICF6KqN54K66YCZ5b6I5q2j5bi444CCc29icmllZiDliJfnmoTkvovlrZDmnInlub7lgIvvvJrnlKjpgY4gVGhlIFByb2Nlc3Mg5LmL5b6M77yM5o6J5LqG55qE55qu5aS+5Zyo6LuK5bqn5bqV5LiL5om+5Yiw77yb5LiA562GIDUg6JCs576O5YWD55qE6L2J5biz5LiN6KaL5LqG77yM5biz5oi26aSY6aGN5Y275aSa5Ye6IDUg6JCs77yb6auY6YCf5YWs6LevIDkg6Jmf5Ye65Y+j6YCj57qM5LqU5qyh5raI5aSx44CCCgrkvZzogIXlj6blpJbmj5DphpLvvIzliKXkurrnmoTntpPpqZfkuI3og73mi7/kvobnlbbnr4TmnKzjgIJLZXkgUG9pbnRzIOiqquS9oOWcqOesrOS6jOmajuautemBh+WIsOeahOS6i++8jOi3n+WIpeS6uumBh+WIsOeahOS6i+avq+eEoemXnOS/gu+8jOavj+WAi+S6uueahOWFqOWDj+WclumDveaYr+mHj+i6q+aJk+mAoOeahOOAggoKIyMg56ysMTPnq6DjgIDnhKHmi5jnhKHmnZ/vvIznm6HoiIjnjqnogI0KCui3qOmBjuOAjOW+ueW6leino+iEq+m7nuOAje+8iEJ1c3RpbmcgTG9vc2UgUG9pbnTvvInku6XlvozvvIzlsLHkuI3lho3mn6XnnIvppJjpoY3vvIzkuZ/kuI3lho3llY/oh6rlt7HosrfkuI3osrflvpfotbfjgILkvaDlj6rnrqHlsI3mg7Ppq5TpqZfnmoTmnbHopb/ooajpgZTmhJ/orJ3vvIzpjKLmnIPnlKjlroPoh6rlt7HnmoTmlrnlvI/ooqvnhafpoaflpb3jgILkvZzogIXoqqrlvp7ot6jpgY7nmoTpgqPkuIDliLvotbfvvIzkvaDlsLHmnInkuobjgIzlroflrpnpgI/mlK/kv53orbfjgI3vvIhDb3NtaWMgT3ZlcmRyYWZ0IFByb3RlY3Rpb27vvInjgIIKCumAo+W5vuWkqeW+jOeahOS6i+mDveS4jeeUqOioiOeVq+OAgktleSBQb2ludHMg55qE55CG55Sx5piv77yM5q+P55So5LiA5qyhIFRoZSBQcm9jZXNz77yM5Lq65bCx5pyD5pO05bGV44CB5pS56K6K77yM6K6K5oiQ5LiA5YCL5oOz6KaB5LiN5ZCM5p2x6KW/55qE5Lq677yM6YKj5Y+I5L2V5b+F5pu/5LiA5YCL6YKE5LiN55+l6YGT5piv6Kqw55qE5pyq5L6G55qE6Ieq5bex5omT566X44CCCgrlgZrku4DpurzkuI3ph43opoHvvIzmgI7purzlgZrot5/ngrrku4DpurzlgZrmiY3ph43opoHjgILkvaDnhafmqKPlj6/ku6XntpPnh5/lhazlj7jjgIHlgZrogqHnpajjgIHlr6vmm7jvvIznlJroh7PnubznuoznjqnnnIvotbfkvoblg4/nrKzkuIDpmo7mrrXnmoTpgYrmiLLvvIzlj6rmmK/nkIbnlLHmj5vmiJDoh6rlt7HnmoTmqILotqPjgILkvZzogIXorJvkuobku5bmhpHnm7ToprrovqbnoJToqI7mnIPnmoTmlYXkuovvvIzku5bkuIDmmYLoiIjotbfmjqjlh7ogY29hY2hpbmcgcHJvZ3Jhbe+8jOWFqeWIhumQmOaUtuWIsCAyMSDokKznvo7lhYPjgIIKCiMjIOesrDE056ug44CA5bCN6Kmx6YyECgrpgJnkuIDnq6DmmK/llY/nrZTjgILkuK3ora/mnKzoroDogIXnrYboqJjoqJjkuIvnmoTlub7lj6Xlm57nrZTvvJrmnKrkvobkuKbkuI3lrZjlnKjjgIHpnZzlnZDog73pmY3kvY7niq/nvarnjofpgJnku7bkuovkuI3mmK/nnJ/nmoTjgIHlpb3lo57nmoTmlYXkuovpg73mmK/miJHlgJHomZvmp4vnmoTjgIHmraPnm7TjgIHlgKvnkIblkozpgZPlvrfpg73mmK/omZvmp4vjgIHmvZvmhI/orZjkuI3lrZjlnKjjgILpgJnlub7lj6XmspLmnInlsI3pgY7oi7Hmlofljp/mm7jjgIJLZXkgUG9pbnRzIOijoeWxrOaWvOmAmeS4gOauteeahOWOn+WPpeS5i+S4gOaYryAiTm90aGluZyBpbiB0aGUgaG9sb2dyYW0gaXMgcmVhbCwgaW5jbHVkaW5nIGdvdmVybm1lbnQgaW5zdGl0dXRpb25zIGxpa2UgdGhlIFNvY2lhbCBTZWN1cml0eSBBZG1pbmlzdHJhdGlvbi4iCgojIyDnrKwxNeeroOOAgOmCgOiriwoK5pyA5b6M57Wm5LqG5LqU5YCL6YKA6KuL77ya6ICQ5b+D44CB6KiY5b6X44CB5L+h5Lu744CB5oSf6Kyd44CB5pO05bGV44CC5L2c6ICF6Kqq6YeN6bue5YmN6Z2i6YO96Kyb6YGO5LqG44CCCgrnrKzkuIDpmo7mrrXmlZnkurrotorlv6votorlpb3vvIznrKzkuozpmo7mrrXpgJ/luqbkuI3ph43opoHvvIzkuI3nrqHoirHlpJrkuYXvvIzmmYLnqIvlsI3kvaDkvoboqqrpg73liZvliZvlpb3jgILmi7/lm57nmoTlipvph4/kuZ/kuI3mnIPlho3lpLHljrvvvIzmk7TlsZXpgY7kuoblsLHkuI3mnIPnuK7lm57ljrvjgIIKCiMjIOeJiOacrAoK5Y6f5pu4IDIwMDYg5bm0IDkg5pyIIFdpbGV5IOWHuueyvuijneeJiO+8jDI1NiDpoIHvvIxJU0JOIDk3OC0wLTQ3MC0wNDc0OS0x44CC5Lit6K2v5pysIDE1IOeroOWKoOmZhOmMhO+8jOi3n+iLseaWh+ebrumMhOS4gOS4gOWwjeW+l+S4iuOAguWkp+WhiuaWh+WMliAyMDA5IOW5tCA2IOaciOeahOWIneeJiCBJU0JOIOaYryA5Nzg5ODYyMTMxMjQ077yMMjAyMCDlubTnmoTniYjmnKzmmK8gOTc4OTg2NTQwNjY0Nu+8jOWumuWDuSAzNTAg5YWD77yM5YWp54mI6aCB5pW455u45ZCM77yM55yL6LW35L6G5piv6YeN5paw5Ye654mI77yM5LiN5piv5paw6K2v5pys44CC57Ch6auU54mI5piv5Lit5ZyL6Z2S5bm05Ye654mI56S+IDIwMTUg5bm055qE44CK5L2g5YC85b6X6L+H5pu05aW955qE55Sf5rS744CL44CCCgrmm7joo6HnmoTmoYjkvovmmK/kvZzogIXot5/lrbjlk6Hoh6rlt7HnmoTmlZjov7DvvIzniannkIblrbjnmoTlkI3oqZ7mmK/mi7/kvoboqqrmmI7nmoTvvIzmm7joo6HmspLmnInlvJXnlKjlr6bpqZfjgILnrKzljYHkuInnq6DpgqPmrrXlhanliIbpkJjmlLbliLAgMjEg6JCs576O5YWD55qE5pWF5LqL77yM6Kyb55qE5piv5L2c6ICF6Ieq5bex5o6o5Ye655qEIGNvYWNoaW5nIHByb2dyYW3jgIIK8:["$","div",null,{"id":"root","children":["$","main",null,{"id":"main","className":"reading","children":["$","$L13",null,{"htmlContent":"$14","rawContent":"$15","base64Content":"$16","title":"你值得過更好的生活 Busting Loose from the Money Game","createdAt":"2026-11-11T18:20:02.000Z","updatedAt":"$undefined","tags":["book","self-help","scheinfeld"],"altHtmlContent":"$undefined","altTitle":"$undefined","currentLang":"$undefined","altLang":"$undefined","canonicalPath":"$undefined"}]}]}]
+c:{"metadata":[["$","title","0",{"children":"你值得過更好的生活 Busting Loose from the Money Game  | jialinhuang"}],["$","meta","1",{"name":"description","content":"Robert Scheinfeld《你值得過更好的生活》逐章摘要。為什麼照主流規則賺錢永遠贏不了，作者的答案是限制是自己設計的，出路是把藏起來的力量拿回來。"}],["$","link","2",{"rel":"canonical","href":"/writing/scheinfeld-busting-loose-from-the-money-game"}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"

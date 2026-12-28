@@ -1,0 +1,219 @@
+1:"$Sreact.fragment"
+2:I[48245,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"ThemeProvider"]
+3:I[92233,["7177","static/chunks/app/layout-691f0dd98fba9bdc.js"],"default"]
+4:I[48350,[],""]
+5:I[11412,[],""]
+6:I[43714,["4345","static/chunks/app/not-found-d958f5a82c6bd60e.js"],"default"]
+7:I[74646,["6711","static/chunks/6711-28504c068f3cc299.js","3814","static/chunks/app/writing/layout-8a1925e3e456474e.js"],"default"]
+9:I[96727,[],"OutletBoundary"]
+b:I[14038,[],"AsyncMetadataOutlet"]
+d:I[96727,[],"ViewportBoundary"]
+f:I[96727,[],"MetadataBoundary"]
+10:"$Sreact.suspense"
+12:I[92950,[],""]
+:HL["/_next/static/media/86f65e8637cc94e3-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8760c4774489e4ba-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0dfb7953300d8ee7.css","style"]
+:HL["/_next/static/css/441434e0f4c0fbb1.css","style"]
+:HL["/_next/static/css/f18ff65194ef1f2e.css","style"]
+:HL["/_next/static/css/6a64424697caf6b1.css","style"]
+0:{"P":null,"b":"4VWLF_HAY5Z07gl6HEXR_","p":"","c":["","writing","bauman-work-consumerism-new-poor"],"i":false,"f":[[["",{"children":["writing",{"children":[["slug","bauman-work-consumerism-new-poor","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0dfb7953300d8ee7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/441434e0f4c0fbb1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"jialin's RSS Feed","href":"https://jialin00.com/rss.xml"}],["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/fav.svg"}],["$","link",null,{"rel":"apple-touch-icon","sizes":"180x180","href":"/apple-touch-icon-180x180.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var l=document.createElement('link');l.rel='stylesheet';l.href=\"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap\";document.head.appendChild(l)})()"}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&display=swap"}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org/\",\"@type\":\"WebSite\",\"name\":\"jialin00.com\",\"author\":{\"@type\":\"Person\",\"name\":\"JiaLin Huang\"},\"datePublished\":\"2022-05-17\",\"description\":\"Exploring web technologies, cloud computing, and AWS, while integrating philosophical perspectives. We examine technological advancements and their impact on human understanding, emphasizing the essential role of philosophy in tech-driven life.\",\"keywords\":\"cloud, cicd, Nextjs, philosophy, simplification\"}"}}]]}],["$","body",null,{"children":["$","$L2",null,{"children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L6",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]]}],{"children":["writing",["$","$1","c",{"children":[null,[["$","$L7",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]]}],{"children":[["slug","bauman-work-consumerism-new-poor","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f18ff65194ef1f2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/6a64424697caf6b1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lf",null,{"children":["$","div",null,{"hidden":true,"children":["$","$10",null,{"fallback":null,"children":"$L11"}]}]}]]}],false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"}]]
+a:null
+c:{"metadata":[["$","title","0",{"children":"工作、消費與新貧 Work, Consumerism and the New Poor  | jialinhuang"}],["$","meta","1",{"name":"description","content":"Zygmunt Bauman《工作、消費與新貧》逐章摘要。工作倫理是怎麼被造出來的，消費社會怎麼把窮人改寫成 flawed consumers，福利國家為什麼失去支持。"}],["$","link","2",{"rel":"canonical","href":"/writing/bauman-work-consumerism-new-poor"}]],"error":null,"digest":"$undefined"}
+11:"$c:metadata"
+13:I[40248,["7654","static/chunks/7654-ef8856d50fcf14da.js","5851","static/chunks/app/writing/%5Bslug%5D/page-1df004d5acc5af2c.js"],"MdDoc"]
+14:T403a,<p>原書 <em>Work, Consumerism and the New Poor</em>，Zygmunt Bauman，Open University Press 1998 年出版，收在 Tim May 主編的 Issues in Society 系列，正文 106 頁。2005 年出第二版（Google Books 登記的日期是 2004 年 9 月），131 頁，多了一章〈Work and redundancy in the globalized world〉，另外補了 security 跟 vulnerability 的段落。繁中版《工作、消費與新貧》由王志弘翻譯，巨流出版，140 頁，ISBN 957-732-171-2。出版年各處寫法不同，Readmoo 的書目寫 2002 年 1 月，譯者自己的著作清單寫 2003 年 1 月，讀冊跟 Goodreads 各有一筆寫 2006 年、143 頁。目錄是三部五章，跟 1998 年初版一樣，所以第二版加的那章中譯本沒有。簡體版有兩個，2010 年吉林出版集團的仇子明、李蘭譯本，跟 2021 年上海社會科學院出版社的郭楠譯本，後者照第二版六章翻，書名《工作、消費主義和新窮人》。Bauman 1925 年生，寫這本時七十三歲，Leeds 大學社會系的教職已經卸下。</p>
+<p>這份筆記沒有讀完原書。材料是 <a href="https://books.google.com/books?id=pua-1YNkaw4C">Google Books 上第二版英文原書</a>的書內搜尋片段，標了頁碼的地方都對過原文，頁碼照這個版本，跟繁中譯本依據的初版不一定相同。沒標頁碼的敘述是章節整理，沒有逐字對過。中譯本的書目跟目錄來自 Readmoo，章名用中譯本的。引文是英文原句，中文是我譯的。</p>
+<h2>導論</h2>
+<p>窮人一直都在，變的是跟他們同住的「我們」。在人人有工作的生產者社會，窮等於沒工作。在生活繞著消費選擇打轉的消費者社會，窮等於買不起。Bauman 說常識只承認社會裡有窮人，很少去問窮人是怎麼被製造出來的，也很少問多數人的生活方式在製造貧窮這件事上有什麼份。</p>
+<blockquote>
+<p>The poor will be always with us, but what it means to be poor depends on the kind of 'us' they are 'with'.</p>
+<p>窮人永遠會跟我們在一起，但窮是什麼意思，要看跟他們在一起的是哪一種「我們」。（第 2 頁）</p>
+</blockquote>
+<p>導論先把全書走一遍。工作倫理怎麼在工業化早期被造出來，生產者社會怎麼變成消費者社會，福利國家怎麼先有共識再失去共識，underclass 這個詞怎麼把各種原因的貧窮縮成同一個低等人的形象。最後問一個問題，生存權能不能跟出賣勞力脫鉤。</p>
+<h2>第一部份</h2>
+<h3>一、工作的意義：塑造工作倫理</h3>
+<p>工作倫理的內容一句話講完，工作是對的，不工作是罪。</p>
+<blockquote>
+<p>work is good, not to work is evil.</p>
+<p>工作是好的，不工作是惡的。（第 5 頁）</p>
+</blockquote>
+<p>Bauman 把它當成工業化早期的一個發明，有年代，有推銷的人。推銷的理由是當時多數人不想進工廠，從工匠變成工廠工人的人，還帶著前現代那種做到夠用就停的手藝習慣。對工廠主來說這是惡習，所以當時的開明輿論不管在別的事上怎麼吵，都同意叫「閒人」去工作不只是經濟任務，也是道德任務（第 10 頁）。</p>
+<p>Bentham 是書裡著墨最多的一位。他把窮人叫做人口裡的「廢料」（the 'refuse' or the 'dross'），主張把他們收進濟貧院（第 13 頁）；他的希望不放在培養選擇者的美德，而放在讓選擇變得單純，或者乾脆沒有選擇（第 15 頁）。</p>
+<p>制度上的做法是拿掉選擇。1830 年代的濟貧法把救濟幾乎全部收進 workhouse（濟貧院），院外不救濟。院內的生活按 less eligibility 原則設計，領救濟的人要過得比最窮的工人還差（第 12 頁）。這樣一比，工廠的工時跟工頭看起來就像自由。工資維持在剛好活到明天的水準（第 15 頁）。Bauman 說工作倫理對被推銷的那一方真正的意思，是交出自由（surrender of freedom，第 7 頁）。</p>
+<p>工廠要的也只有人的一部分。Werner Sombart 的講法是新的工廠系統需要的是「部分的人」，一個複雜機器裡沒有靈魂的小輪子，人的興趣跟雄心都成了沒用的部分（第 7 頁）。Bauman 借 Foucault 的 panopticon 說工廠是現代社會的規訓機構；跟它並列的是徵兵，兩者後來都跟消費社會的需要合不來（第 25 頁）。工廠管不到的人，由父權家庭接手，以「養家的」男人為絕對的主人，Bauman 說宣揚工作倫理的人通常也替家庭說話（第 18 頁）。</p>
+<p>工作倫理還把「能做什麼」排在「需要做什麼」前面。生產跟需要從此分開，於是有了「為成長而成長」。</p>
+<p>章末講美國。美國走另一條路，用物質誘因說服工人，做多賺多。聲望開始看薪資差距，勤不勤勞沒人在意。人的動機跟對自由的渴望從此轉到消費那邊，這是第二章的入口。</p>
+<h3>二、從工作倫理到消費美學</h3>
+<p>消費意味著毀壞。被消費的東西要嘛消失，要嘛失去吸引力，所以消費者社會要的是不斷被喚起、而且立刻滿足的欲望。這樣的社會不會把消費信貸增加當成壞消息，反而當成景氣往好的方向走的訊號，也聽不進延後滿足的呼籲（第 31 頁）。George Steiner 形容文化產品被設計成「最大的衝擊、立刻過時」（'maximal impact and instant obsolescence'，第 28 頁）。Ricardo Petrella 看到的全球趨勢是縮短產品壽命，也縮短工作的壽命：臨時約、短週期、不確定（第 28 頁）。</p>
+<p>工作本身也被拿美學來評價。好工作要有趣、要有創造力、要像玩。有 vocation 的工作變成少數人的特權，其他人只能從小說跟連續劇裡間接體驗。工業社會靠倫理整合人，消費社會靠美學整合人，所以顧問、廣告跟各種「魔法」商品興盛。</p>
+<p>那窮人在這裡是什麼？不合格的消費者，flawed consumers。他們違反的規範是消費能力的規範，而不是就業規範。</p>
+<blockquote>
+<p>And so the poor of a consumer society are socially defined, and self-defined, first and foremost as blemished, defective, faulty and deficient – in other words, inadequate consumers</p>
+<p>所以消費社會的窮人，在社會眼中、在自己眼中，首先是有瑕疵、有缺陷、不合格、不足的人，換句話說，是不夠格的消費者。（第 38 頁）</p>
+</blockquote>
+<p>兩段英國數字。柴契爾執政期間，「所得貧窮」人口的比例增加將近六成。英國四分之一的老人活在貧窮裡，是義大利的五倍、愛爾蘭的三倍；五分之一的小孩貧窮，是台灣跟義大利的兩倍、芬蘭的六倍（第 41 頁）。</p>
+<p>另外兩件事。Jeremy Seabrook 的觀察被引進來，窮人的貧窮在經濟衰退時加劇，在經濟成長時也加劇，因為他們活在一個照有錢人的利益打造的世界裡（第 41 頁）。還有無聊。消費世界容不下無聊，消費文化一心要消滅它，可是窮人最常抱怨的就是「沒事做」（第 39 頁）。</p>
+<h2>第二部份</h2>
+<h3>三、福利國家的興衰</h3>
+<p>Beveridge 當年給福利國家的目標是讓人「免於匱乏，也免於對匱乏的恐懼」。Bauman 問的是它為什麼興起，後來為什麼在二三十年之間失去支持。</p>
+<p>興起的理由有好幾個同時成立。景氣循環一來，資本主義經濟需要政治幫忙才能度過；有組織的勞工同樣需要政治幫忙。國家替資本維持一支隨時能用的後備勞動力，付教育、醫療、住房。它縮小不平等，同時也讓不平等的原則被接受。對資本家來說，福利國家讓工人接受規則，比純靠強制便宜。</p>
+<p>普遍性跟選擇性是這章的主要區分。普遍福利人人有份，像健保。選擇性福利要經過資產調查（means test），申請的人交出收入跟存款，證明自己夠窮，審核的人再決定給或不給、給的金額。Bauman 說這套程序本身就是羞辱，因為申請的人得先向陌生人攤開自己有多窮，然後等別人裁定給不給，沒有別的申請管道。而且它把社會切成付錢的人跟領錢的人。領的人少、沒有政治份量，於是加稅變成政客最不敢碰的題目。美國有一句話總結這個邏輯，'programmes for the poor are poor programmes'，給窮人的方案都是糟糕的方案（第 57 頁）。</p>
+<p>Bauman 認為福利國家的衰敗，新自由主義這類意識形態只是表面，底下是資本那邊發生的事。資本變得能跨國移動，公司改用股價衡量，工廠搬去沒有福利壓力的國家，雇主不再需要國家替他維持後備勞動力，因為多餘的勞動力可能再也不會變回商品。福利國家失去了雇主這一邊的用處。</p>
+<p>「心滿意足的大多數？」這一節講另一個轉折。福利國家真的做到了它要做的事，教出一批有教育、健康、有自信、能自立的人，這批人不再需要它，也就不再支持它。美國的 affirmative action 是例子，Bauman 說它在四分之一個世紀裡做到了跟福利國家創立者一樣的目標，讓自己「沒事可做」（'worked itself out of a job'）；帶頭反對 affirmative action 的 Ward Connerly，就是一位有錢的加州黑人商人，他在越來越多的黑人中產裡得到公開或默默的支持（第 60 頁）。這一節的標題是「招致毀滅的成功」。</p>
+<h3>四、工作倫理與新貧階級</h3>
+<p>這章先分定居者跟游牧者，資本能走，勞工走不了。Bauman 用 Robert Reich 的四類工作來看誰最危險：symbolic analysts（發明、廣告、推銷的人）、教育者、消費市場的服務業，跟 routine workers（超市收銀這類）。最後一類最容易找到工作，也最容易被換掉（第 64–66 頁）。長期關係在彈性體制裡算負擔，精英的生活像 Houdini 的逃脫術，再緊的籠子、再精巧的鎖都脫得出去（第 68 頁）。</p>
+<p>第二節講「失業」怎麼變成「過剩」。「失業」這個詞預設有工作才正常，失業是暫時的不正常，景氣回來就回去。「過剩」（redundancy）沒有回去這回事。企業現在的進步等於裁員，生產力跟著雇用人數下降一起成長；第二章引《金融時報》的 Martin Wolf 算過，1970 到 1994 年，歐盟的工業就業比例從 30% 降到 20%，美國從 28% 降到 16%（第 24 頁）。</p>
+<p>underclass 這個詞是 Gunnar Myrdal 1963 年造的，原意是警告去工業化會讓越來越多人永遠失業、也永遠找不到工作，起因不在這些人的缺陷或道德瑕疵（第 73 頁）。Bauman 說 underclass 是一個分類上的決定；它把各種原因、各種處境的窮人收進同一個名字，共同點只有「對其他人沒用」。沒用，所以危險。Ken Auletta 的研究讓這個統一的 underclass 形象更固定（第 126 頁註釋）。</p>
+<p>工廠不再需要把窮人趕進去之後，工作倫理還有一個用途，就是用來分「值得幫的窮人」跟「不值得幫的窮人」，把貧窮怪到後者自己頭上。原句在第二版第 77 頁（<a href="https://onwork.edu.au/bibitem/2005-Bauman,Zygmunt-Work,Consumerism+and+the+New+Poor-excerpt+p.78">onwork 的摘錄</a>標第 78 頁）：</p>
+<blockquote>
+<p>the work ethic still has a role to play, but this time as an effective means to wash clean all the hands and consciences inside the accepted boundaries of society of the guilt of abandoning a large number of their fellow citizens to permanent redundancy.</p>
+<p>工作倫理還有角色要扮演，這次是一個有效的工具，把社會公認邊界之內所有人的手跟良心都洗乾淨，洗掉他們把一大群同胞丟進永久過剩的罪責。</p>
+</blockquote>
+<p>照工作倫理的說法，一個人被永久丟出勞動市場，是因為他自己不想工作，所以把他丟出去的社會不欠他什麼。</p>
+<p>再來是貧窮怎麼變成犯罪。消費社會的終點線跟參賽者一起往前跑，目標永遠領先一步。窮人在這裡被當成沒被滿足的消費者。Bauman 轉述的社會氣氛，是把領救濟的人跟毒販、強盜、殺人犯放在一起：</p>
+<blockquote>
+<p>People on welfare are the natural catchment area for criminal gangs, and keeping people on welfare means enlarging the pool from which the criminals are recruited.</p>
+<p>領救濟的人是犯罪集團天然的招募池，讓人繼續領救濟，等於擴大罪犯的來源。（第 82 頁）</p>
+</blockquote>
+<p>結果是窮人從社會政策的問題變成刑法的問題，zero tolerance、更長的刑期、更多監獄。</p>
+<p>最後一節講窮人怎麼被逐出道德義務的範圍。「貧窮＝飢餓」這條等式把貧窮簡化成餵飽就能解決的問題，實際上它還包括疾病、文盲、家庭破碎、社會關係瓦解。全球約八億人長期營養不良，約四十億人（世界人口三分之二）在貧窮裡，這是書裡引的 1990 年代數字（第 84 頁）。道德的本質是對弱者的責任衝動，把貧窮定罪，這個衝動就能關掉。窮人一旦是罪犯或潛在罪犯，就不再是道德問題。</p>
+<blockquote>
+<p>Where economy speaks, ethics had better keep silent. Unless, of course, it is the work ethic</p>
+<p>經濟開口的地方，倫理最好閉嘴。當然，工作倫理除外。（第 85 頁）</p>
+</blockquote>
+<h2>第三部份</h2>
+<h3>五、新貧階級的展望</h3>
+<p>工業時代把窮人重新定義成勞動後備軍，穩定就業是理想，失業等於貧窮，窮人被推進工廠，必要時被要求接受命運。把窮人訓練成未來的工人，在當時有經濟跟政治上的道理。消費社會裡這些道理都沒了，經濟學會了用更少的人賺更多錢，社會紀律改由消費品的吸引力維持。窮人失去了位置，沒有位置，就沒有人對他們負有道德義務。</p>
+<p>政治上的樣子是 Bill Clinton 說要「終結我們所知道的福利國家」，四分之三的國會議員熱切支持削減福利（第 114 頁）。Bauman 引 Pierre Bourdieu 的話，人要先把握現在才能應對未來，而新貧對現在沒有把握（第 115 頁）。所以窮人的苦難很難匯成共同的事業，每個人各自承受。</p>
+<p>書裡給的出路有兩條，加起來只有幾頁。第一條是 Claus Offe 的主張，把個人的收入權利跟實際的賺錢能力脫鉤，也就是基本收入。Bauman 補了一條，把工作跟勞動市場脫鉤。他舉家務勞動，男人出門工作時把其他必要的生活勞動留給家裡的女人，這些勞動從此不再被當成工作，在經濟上看不見；工作倫理同意這種歧視，勞動市場之外的勞動一律不算數（第 119 頁）。第二條是用工藝倫理（craft ethic）取代工作倫理，來源是 Veblen 的 instinct of workmanship：</p>
+<blockquote>
+<p>it mutilates human nature to suggest that without that price tag humans would prefer to remain idle and let their skills and imagination rot and rust.</p>
+<p>說少了那張標價牌，人就寧可閒著，讓自己的技能跟想像力爛掉、生鏽，是對人性的毀傷。（第 120 頁）</p>
+</blockquote>
+<p>全書收在 Cornelius Castoriadis 的一句回答，大意是人類會改變，就像已經改變過兩三次那樣；這句的英文原句我在搜尋片段裡沒看到，只確認了第 128 頁的註釋引的是 Castoriadis 1990 年的 <em>Le monde morcelé</em>。</p>
+<h2>第二版多的一章</h2>
+<p>2005 年第二版在第四章後面加了〈Work and redundancy in the globalized world〉，繁中譯本沒有，2021 年的簡體郭楠譯本有。這一章能從原書片段確認的只有註釋引了哪些書：Herman Merivale 1861 年的殖民講稿、Naomi Klein 的 <em>No Logo</em>、一篇講「零容忍」怎麼傳到歐洲的文章，跟 Henry Giroux 談「全球資本主義與駐防國家」的論文（第 126–127 頁）。從這些註釋看，這一章把「過剩的人」放到全球看，從殖民寫到零容忍跟監獄，細節要讀原書。</p>
+<h2>版本</h2>
+<p>原書是論述，書裡的數字是引用的，以英國跟美國 1990 年代的資料為主。</p>15:T3e1e,
+原書 *Work, Consumerism and the New Poor*，Zygmunt Bauman，Open University Press 1998 年出版，收在 Tim May 主編的 Issues in Society 系列，正文 106 頁。2005 年出第二版（Google Books 登記的日期是 2004 年 9 月），131 頁，多了一章〈Work and redundancy in the globalized world〉，另外補了 security 跟 vulnerability 的段落。繁中版《工作、消費與新貧》由王志弘翻譯，巨流出版，140 頁，ISBN 957-732-171-2。出版年各處寫法不同，Readmoo 的書目寫 2002 年 1 月，譯者自己的著作清單寫 2003 年 1 月，讀冊跟 Goodreads 各有一筆寫 2006 年、143 頁。目錄是三部五章，跟 1998 年初版一樣，所以第二版加的那章中譯本沒有。簡體版有兩個，2010 年吉林出版集團的仇子明、李蘭譯本，跟 2021 年上海社會科學院出版社的郭楠譯本，後者照第二版六章翻，書名《工作、消費主義和新窮人》。Bauman 1925 年生，寫這本時七十三歲，Leeds 大學社會系的教職已經卸下。
+
+這份筆記沒有讀完原書。材料是 [Google Books 上第二版英文原書](https://books.google.com/books?id=pua-1YNkaw4C)的書內搜尋片段，標了頁碼的地方都對過原文，頁碼照這個版本，跟繁中譯本依據的初版不一定相同。沒標頁碼的敘述是章節整理，沒有逐字對過。中譯本的書目跟目錄來自 Readmoo，章名用中譯本的。引文是英文原句，中文是我譯的。
+
+## 導論
+
+窮人一直都在，變的是跟他們同住的「我們」。在人人有工作的生產者社會，窮等於沒工作。在生活繞著消費選擇打轉的消費者社會，窮等於買不起。Bauman 說常識只承認社會裡有窮人，很少去問窮人是怎麼被製造出來的，也很少問多數人的生活方式在製造貧窮這件事上有什麼份。
+
+> The poor will be always with us, but what it means to be poor depends on the kind of 'us' they are 'with'.
+>
+> 窮人永遠會跟我們在一起，但窮是什麼意思，要看跟他們在一起的是哪一種「我們」。（第 2 頁）
+
+導論先把全書走一遍。工作倫理怎麼在工業化早期被造出來，生產者社會怎麼變成消費者社會，福利國家怎麼先有共識再失去共識，underclass 這個詞怎麼把各種原因的貧窮縮成同一個低等人的形象。最後問一個問題，生存權能不能跟出賣勞力脫鉤。
+
+## 第一部份
+
+### 一、工作的意義：塑造工作倫理
+
+工作倫理的內容一句話講完，工作是對的，不工作是罪。
+
+> work is good, not to work is evil.
+>
+> 工作是好的，不工作是惡的。（第 5 頁）
+
+Bauman 把它當成工業化早期的一個發明，有年代，有推銷的人。推銷的理由是當時多數人不想進工廠，從工匠變成工廠工人的人，還帶著前現代那種做到夠用就停的手藝習慣。對工廠主來說這是惡習，所以當時的開明輿論不管在別的事上怎麼吵，都同意叫「閒人」去工作不只是經濟任務，也是道德任務（第 10 頁）。
+
+Bentham 是書裡著墨最多的一位。他把窮人叫做人口裡的「廢料」（the 'refuse' or the 'dross'），主張把他們收進濟貧院（第 13 頁）；他的希望不放在培養選擇者的美德，而放在讓選擇變得單純，或者乾脆沒有選擇（第 15 頁）。
+
+制度上的做法是拿掉選擇。1830 年代的濟貧法把救濟幾乎全部收進 workhouse（濟貧院），院外不救濟。院內的生活按 less eligibility 原則設計，領救濟的人要過得比最窮的工人還差（第 12 頁）。這樣一比，工廠的工時跟工頭看起來就像自由。工資維持在剛好活到明天的水準（第 15 頁）。Bauman 說工作倫理對被推銷的那一方真正的意思，是交出自由（surrender of freedom，第 7 頁）。
+
+工廠要的也只有人的一部分。Werner Sombart 的講法是新的工廠系統需要的是「部分的人」，一個複雜機器裡沒有靈魂的小輪子，人的興趣跟雄心都成了沒用的部分（第 7 頁）。Bauman 借 Foucault 的 panopticon 說工廠是現代社會的規訓機構；跟它並列的是徵兵，兩者後來都跟消費社會的需要合不來（第 25 頁）。工廠管不到的人，由父權家庭接手，以「養家的」男人為絕對的主人，Bauman 說宣揚工作倫理的人通常也替家庭說話（第 18 頁）。
+
+工作倫理還把「能做什麼」排在「需要做什麼」前面。生產跟需要從此分開，於是有了「為成長而成長」。
+
+章末講美國。美國走另一條路，用物質誘因說服工人，做多賺多。聲望開始看薪資差距，勤不勤勞沒人在意。人的動機跟對自由的渴望從此轉到消費那邊，這是第二章的入口。
+
+### 二、從工作倫理到消費美學
+
+消費意味著毀壞。被消費的東西要嘛消失，要嘛失去吸引力，所以消費者社會要的是不斷被喚起、而且立刻滿足的欲望。這樣的社會不會把消費信貸增加當成壞消息，反而當成景氣往好的方向走的訊號，也聽不進延後滿足的呼籲（第 31 頁）。George Steiner 形容文化產品被設計成「最大的衝擊、立刻過時」（'maximal impact and instant obsolescence'，第 28 頁）。Ricardo Petrella 看到的全球趨勢是縮短產品壽命，也縮短工作的壽命：臨時約、短週期、不確定（第 28 頁）。
+
+工作本身也被拿美學來評價。好工作要有趣、要有創造力、要像玩。有 vocation 的工作變成少數人的特權，其他人只能從小說跟連續劇裡間接體驗。工業社會靠倫理整合人，消費社會靠美學整合人，所以顧問、廣告跟各種「魔法」商品興盛。
+
+那窮人在這裡是什麼？不合格的消費者，flawed consumers。他們違反的規範是消費能力的規範，而不是就業規範。
+
+> And so the poor of a consumer society are socially defined, and self-defined, first and foremost as blemished, defective, faulty and deficient – in other words, inadequate consumers
+>
+> 所以消費社會的窮人，在社會眼中、在自己眼中，首先是有瑕疵、有缺陷、不合格、不足的人，換句話說，是不夠格的消費者。（第 38 頁）
+
+兩段英國數字。柴契爾執政期間，「所得貧窮」人口的比例增加將近六成。英國四分之一的老人活在貧窮裡，是義大利的五倍、愛爾蘭的三倍；五分之一的小孩貧窮，是台灣跟義大利的兩倍、芬蘭的六倍（第 41 頁）。
+
+另外兩件事。Jeremy Seabrook 的觀察被引進來，窮人的貧窮在經濟衰退時加劇，在經濟成長時也加劇，因為他們活在一個照有錢人的利益打造的世界裡（第 41 頁）。還有無聊。消費世界容不下無聊，消費文化一心要消滅它，可是窮人最常抱怨的就是「沒事做」（第 39 頁）。
+
+## 第二部份
+
+### 三、福利國家的興衰
+
+Beveridge 當年給福利國家的目標是讓人「免於匱乏，也免於對匱乏的恐懼」。Bauman 問的是它為什麼興起，後來為什麼在二三十年之間失去支持。
+
+興起的理由有好幾個同時成立。景氣循環一來，資本主義經濟需要政治幫忙才能度過；有組織的勞工同樣需要政治幫忙。國家替資本維持一支隨時能用的後備勞動力，付教育、醫療、住房。它縮小不平等，同時也讓不平等的原則被接受。對資本家來說，福利國家讓工人接受規則，比純靠強制便宜。
+
+普遍性跟選擇性是這章的主要區分。普遍福利人人有份，像健保。選擇性福利要經過資產調查（means test），申請的人交出收入跟存款，證明自己夠窮，審核的人再決定給或不給、給的金額。Bauman 說這套程序本身就是羞辱，因為申請的人得先向陌生人攤開自己有多窮，然後等別人裁定給不給，沒有別的申請管道。而且它把社會切成付錢的人跟領錢的人。領的人少、沒有政治份量，於是加稅變成政客最不敢碰的題目。美國有一句話總結這個邏輯，'programmes for the poor are poor programmes'，給窮人的方案都是糟糕的方案（第 57 頁）。
+
+Bauman 認為福利國家的衰敗，新自由主義這類意識形態只是表面，底下是資本那邊發生的事。資本變得能跨國移動，公司改用股價衡量，工廠搬去沒有福利壓力的國家，雇主不再需要國家替他維持後備勞動力，因為多餘的勞動力可能再也不會變回商品。福利國家失去了雇主這一邊的用處。
+
+「心滿意足的大多數？」這一節講另一個轉折。福利國家真的做到了它要做的事，教出一批有教育、健康、有自信、能自立的人，這批人不再需要它，也就不再支持它。美國的 affirmative action 是例子，Bauman 說它在四分之一個世紀裡做到了跟福利國家創立者一樣的目標，讓自己「沒事可做」（'worked itself out of a job'）；帶頭反對 affirmative action 的 Ward Connerly，就是一位有錢的加州黑人商人，他在越來越多的黑人中產裡得到公開或默默的支持（第 60 頁）。這一節的標題是「招致毀滅的成功」。
+
+### 四、工作倫理與新貧階級
+
+這章先分定居者跟游牧者，資本能走，勞工走不了。Bauman 用 Robert Reich 的四類工作來看誰最危險：symbolic analysts（發明、廣告、推銷的人）、教育者、消費市場的服務業，跟 routine workers（超市收銀這類）。最後一類最容易找到工作，也最容易被換掉（第 64–66 頁）。長期關係在彈性體制裡算負擔，精英的生活像 Houdini 的逃脫術，再緊的籠子、再精巧的鎖都脫得出去（第 68 頁）。
+
+第二節講「失業」怎麼變成「過剩」。「失業」這個詞預設有工作才正常，失業是暫時的不正常，景氣回來就回去。「過剩」（redundancy）沒有回去這回事。企業現在的進步等於裁員，生產力跟著雇用人數下降一起成長；第二章引《金融時報》的 Martin Wolf 算過，1970 到 1994 年，歐盟的工業就業比例從 30% 降到 20%，美國從 28% 降到 16%（第 24 頁）。
+
+underclass 這個詞是 Gunnar Myrdal 1963 年造的，原意是警告去工業化會讓越來越多人永遠失業、也永遠找不到工作，起因不在這些人的缺陷或道德瑕疵（第 73 頁）。Bauman 說 underclass 是一個分類上的決定；它把各種原因、各種處境的窮人收進同一個名字，共同點只有「對其他人沒用」。沒用，所以危險。Ken Auletta 的研究讓這個統一的 underclass 形象更固定（第 126 頁註釋）。
+
+工廠不再需要把窮人趕進去之後，工作倫理還有一個用途，就是用來分「值得幫的窮人」跟「不值得幫的窮人」，把貧窮怪到後者自己頭上。原句在第二版第 77 頁（[onwork 的摘錄](https://onwork.edu.au/bibitem/2005-Bauman,Zygmunt-Work,Consumerism+and+the+New+Poor-excerpt+p.78)標第 78 頁）：
+
+> the work ethic still has a role to play, but this time as an effective means to wash clean all the hands and consciences inside the accepted boundaries of society of the guilt of abandoning a large number of their fellow citizens to permanent redundancy.
+>
+> 工作倫理還有角色要扮演，這次是一個有效的工具，把社會公認邊界之內所有人的手跟良心都洗乾淨，洗掉他們把一大群同胞丟進永久過剩的罪責。
+
+照工作倫理的說法，一個人被永久丟出勞動市場，是因為他自己不想工作，所以把他丟出去的社會不欠他什麼。
+
+再來是貧窮怎麼變成犯罪。消費社會的終點線跟參賽者一起往前跑，目標永遠領先一步。窮人在這裡被當成沒被滿足的消費者。Bauman 轉述的社會氣氛，是把領救濟的人跟毒販、強盜、殺人犯放在一起：
+
+> People on welfare are the natural catchment area for criminal gangs, and keeping people on welfare means enlarging the pool from which the criminals are recruited.
+>
+> 領救濟的人是犯罪集團天然的招募池，讓人繼續領救濟，等於擴大罪犯的來源。（第 82 頁）
+
+結果是窮人從社會政策的問題變成刑法的問題，zero tolerance、更長的刑期、更多監獄。
+
+最後一節講窮人怎麼被逐出道德義務的範圍。「貧窮＝飢餓」這條等式把貧窮簡化成餵飽就能解決的問題，實際上它還包括疾病、文盲、家庭破碎、社會關係瓦解。全球約八億人長期營養不良，約四十億人（世界人口三分之二）在貧窮裡，這是書裡引的 1990 年代數字（第 84 頁）。道德的本質是對弱者的責任衝動，把貧窮定罪，這個衝動就能關掉。窮人一旦是罪犯或潛在罪犯，就不再是道德問題。
+
+> Where economy speaks, ethics had better keep silent. Unless, of course, it is the work ethic
+>
+> 經濟開口的地方，倫理最好閉嘴。當然，工作倫理除外。（第 85 頁）
+
+## 第三部份
+
+### 五、新貧階級的展望
+
+工業時代把窮人重新定義成勞動後備軍，穩定就業是理想，失業等於貧窮，窮人被推進工廠，必要時被要求接受命運。把窮人訓練成未來的工人，在當時有經濟跟政治上的道理。消費社會裡這些道理都沒了，經濟學會了用更少的人賺更多錢，社會紀律改由消費品的吸引力維持。窮人失去了位置，沒有位置，就沒有人對他們負有道德義務。
+
+政治上的樣子是 Bill Clinton 說要「終結我們所知道的福利國家」，四分之三的國會議員熱切支持削減福利（第 114 頁）。Bauman 引 Pierre Bourdieu 的話，人要先把握現在才能應對未來，而新貧對現在沒有把握（第 115 頁）。所以窮人的苦難很難匯成共同的事業，每個人各自承受。
+
+書裡給的出路有兩條，加起來只有幾頁。第一條是 Claus Offe 的主張，把個人的收入權利跟實際的賺錢能力脫鉤，也就是基本收入。Bauman 補了一條，把工作跟勞動市場脫鉤。他舉家務勞動，男人出門工作時把其他必要的生活勞動留給家裡的女人，這些勞動從此不再被當成工作，在經濟上看不見；工作倫理同意這種歧視，勞動市場之外的勞動一律不算數（第 119 頁）。第二條是用工藝倫理（craft ethic）取代工作倫理，來源是 Veblen 的 instinct of workmanship：
+
+> it mutilates human nature to suggest that without that price tag humans would prefer to remain idle and let their skills and imagination rot and rust.
+>
+> 說少了那張標價牌，人就寧可閒著，讓自己的技能跟想像力爛掉、生鏽，是對人性的毀傷。（第 120 頁）
+
+全書收在 Cornelius Castoriadis 的一句回答，大意是人類會改變，就像已經改變過兩三次那樣；這句的英文原句我在搜尋片段裡沒看到，只確認了第 128 頁的註釋引的是 Castoriadis 1990 年的 *Le monde morcelé*。
+
+## 第二版多的一章
+
+2005 年第二版在第四章後面加了〈Work and redundancy in the globalized world〉，繁中譯本沒有，2021 年的簡體郭楠譯本有。這一章能從原書片段確認的只有註釋引了哪些書：Herman Merivale 1861 年的殖民講稿、Naomi Klein 的 *No Logo*、一篇講「零容忍」怎麼傳到歐洲的文章，跟 Henry Giroux 談「全球資本主義與駐防國家」的論文（第 126–127 頁）。從這些註釋看，這一章把「過剩的人」放到全球看，從殖民寫到零容忍跟監獄，細節要讀原書。
+
+## 版本
+
+原書是論述，書裡的數字是引用的，以英國跟美國 1990 年代的資料為主。
+16:T549c,LS0tCnRpdGxlOiAi5bel5L2c44CB5raI6LK76IiH5paw6LKnIFdvcmssIENvbnN1bWVyaXNtIGFuZCB0aGUgTmV3IFBvb3IiCmRhdGU6IDIwMjYtMTEtMDNUMTI6MTU6MjQKdGFnczogW2Jvb2ssIHNvY2lvbG9neSwgYmF1bWFuXQpkZXNjcmlwdGlvbjogIlp5Z211bnQgQmF1bWFu44CK5bel5L2c44CB5raI6LK76IiH5paw6LKn44CL6YCQ56ug5pGY6KaB44CC5bel5L2c5YCr55CG5piv5oCO6bq86KKr6YCg5Ye65L6G55qE77yM5raI6LK756S+5pyD5oCO6bq85oqK56qu5Lq65pS55a+r5oiQIGZsYXdlZCBjb25zdW1lcnPvvIznpo/liKnlnIvlrrbngrrku4DpurzlpLHljrvmlK/mjIHjgIIiCi0tLQoK5Y6f5pu4ICpXb3JrLCBDb25zdW1lcmlzbSBhbmQgdGhlIE5ldyBQb29yKu+8jFp5Z211bnQgQmF1bWFu77yMT3BlbiBVbml2ZXJzaXR5IFByZXNzIDE5OTgg5bm05Ye654mI77yM5pS25ZyoIFRpbSBNYXkg5Li757eo55qEIElzc3VlcyBpbiBTb2NpZXR5IOezu+WIl++8jOato+aWhyAxMDYg6aCB44CCMjAwNSDlubTlh7rnrKzkuozniYjvvIhHb29nbGUgQm9va3Mg55m76KiY55qE5pel5pyf5pivIDIwMDQg5bm0IDkg5pyI77yJ77yMMTMxIOmgge+8jOWkmuS6huS4gOeroOOAiFdvcmsgYW5kIHJlZHVuZGFuY3kgaW4gdGhlIGdsb2JhbGl6ZWQgd29ybGTjgInvvIzlj6blpJboo5zkuoYgc2VjdXJpdHkg6LefIHZ1bG5lcmFiaWxpdHkg55qE5q616JC944CC57mB5Lit54mI44CK5bel5L2c44CB5raI6LK76IiH5paw6LKn44CL55Sx546L5b+X5byY57+76K2v77yM5beo5rWB5Ye654mI77yMMTQwIOmgge+8jElTQk4gOTU3LTczMi0xNzEtMuOAguWHuueJiOW5tOWQhOiZleWvq+azleS4jeWQjO+8jFJlYWRtb28g55qE5pu455uu5a+rIDIwMDIg5bm0IDEg5pyI77yM6K2v6ICF6Ieq5bex55qE6JGX5L2c5riF5Zau5a+rIDIwMDMg5bm0IDEg5pyI77yM6K6A5YaK6LefIEdvb2RyZWFkcyDlkITmnInkuIDnrYblr6sgMjAwNiDlubTjgIExNDMg6aCB44CC55uu6YyE5piv5LiJ6YOo5LqU56ug77yM6LefIDE5OTgg5bm05Yid54mI5LiA5qij77yM5omA5Lul56ys5LqM54mI5Yqg55qE6YKj56ug5Lit6K2v5pys5rKS5pyJ44CC57Ch6auU54mI5pyJ5YWp5YCL77yMMjAxMCDlubTlkInmnpflh7rniYjpm4blnJjnmoTku4flrZDmmI7jgIHmnY7omK3ora/mnKzvvIzot58gMjAyMSDlubTkuIrmtbfnpL7mnIPnp5HlrbjpmaLlh7rniYjnpL7nmoTpg63mpaDora/mnKzvvIzlvozogIXnhafnrKzkuozniYjlha3nq6Dnv7vvvIzmm7jlkI3jgIrlt6XkvZzjgIHmtojosrvkuLvnvqnlkozmlrDnqq7kurrjgIvjgIJCYXVtYW4gMTkyNSDlubTnlJ/vvIzlr6vpgJnmnKzmmYLkuIPljYHkuInmrbLvvIxMZWVkcyDlpKflrbjnpL7mnIPns7vnmoTmlZnogbflt7LntpPljbjkuIvjgIIKCumAmeS7veethuiomOaykuacieiugOWujOWOn+abuOOAguadkOaWmeaYryBbR29vZ2xlIEJvb2tzIOS4iuesrOS6jOeJiOiLseaWh+WOn+abuF0oaHR0cHM6Ly9ib29rcy5nb29nbGUuY29tL2Jvb2tzP2lkPXB1YS0xWU5rYXc0QynnmoTmm7jlhafmkJzlsIvniYfmrrXvvIzmqJnkuobpoIHnorznmoTlnLDmlrnpg73lsI3pgY7ljp/mlofvvIzpoIHnorznhafpgJnlgIvniYjmnKzvvIzot5/nuYHkuK3ora/mnKzkvp3mk5rnmoTliJ3niYjkuI3kuIDlrprnm7jlkIzjgILmspLmqJnpoIHnorznmoTmlZjov7DmmK/nq6Dnr4DmlbTnkIbvvIzmspLmnInpgJDlrZflsI3pgY7jgILkuK3ora/mnKznmoTmm7jnm67ot5/nm67pjITkvoboh6ogUmVhZG1vb++8jOeroOWQjeeUqOS4reitr+acrOeahOOAguW8leaWh+aYr+iLseaWh+WOn+WPpe+8jOS4reaWh+aYr+aIkeitr+eahOOAggoKIyMg5bCO6KuWCgrnqq7kurrkuIDnm7Tpg73lnKjvvIzorornmoTmmK/ot5/ku5blgJHlkIzkvY/nmoTjgIzmiJHlgJHjgI3jgILlnKjkurrkurrmnInlt6XkvZznmoTnlJ/nlKLogIXnpL7mnIPvvIznqq7nrYnmlrzmspLlt6XkvZzjgILlnKjnlJ/mtLvnuZ7okZfmtojosrvpgbjmk4fmiZPovYnnmoTmtojosrvogIXnpL7mnIPvvIznqq7nrYnmlrzosrfkuI3otbfjgIJCYXVtYW4g6Kqq5bi46K2Y5Y+q5om/6KqN56S+5pyD6KOh5pyJ56qu5Lq677yM5b6I5bCR5Y675ZWP56qu5Lq65piv5oCO6bq86KKr6KO96YCg5Ye65L6G55qE77yM5Lmf5b6I5bCR5ZWP5aSa5pW45Lq655qE55Sf5rS75pa55byP5Zyo6KO96YCg6LKn56qu6YCZ5Lu25LqL5LiK5pyJ5LuA6bq85Lu944CCCgo+IFRoZSBwb29yIHdpbGwgYmUgYWx3YXlzIHdpdGggdXMsIGJ1dCB3aGF0IGl0IG1lYW5zIHRvIGJlIHBvb3IgZGVwZW5kcyBvbiB0aGUga2luZCBvZiAndXMnIHRoZXkgYXJlICd3aXRoJy4KPgo+IOeqruS6uuawuOmBoOacg+i3n+aIkeWAkeWcqOS4gOi1t++8jOS9hueqruaYr+S7gOm6vOaEj+aAne+8jOimgeeci+i3n+S7luWAkeWcqOS4gOi1t+eahOaYr+WTquS4gOeoruOAjOaIkeWAkeOAjeOAgu+8iOesrCAyIOmgge+8iQoK5bCO6KuW5YWI5oqK5YWo5pu46LWw5LiA6YGN44CC5bel5L2c5YCr55CG5oCO6bq85Zyo5bel5qWt5YyW5pep5pyf6KKr6YCg5Ye65L6G77yM55Sf55Si6ICF56S+5pyD5oCO6bq86K6K5oiQ5raI6LK76ICF56S+5pyD77yM56aP5Yip5ZyL5a625oCO6bq85YWI5pyJ5YWx6K2Y5YaN5aSx5Y675YWx6K2Y77yMdW5kZXJjbGFzcyDpgJnlgIvoqZ7mgI7purzmiorlkITnqK7ljp/lm6DnmoTosqfnqq7nuK7miJDlkIzkuIDlgIvkvY7nrYnkurrnmoTlvaLosaHjgILmnIDlvozllY/kuIDlgIvllY/poYzvvIznlJ/lrZjmrIrog73kuI3og73ot5/lh7ros6Pli57lipvohKvpiaTjgIIKCiMjIOesrOS4gOmDqOS7vQoKIyMjIOS4gOOAgeW3peS9nOeahOaEj+e+qe+8muWhkemAoOW3peS9nOWAq+eQhgoK5bel5L2c5YCr55CG55qE5YWn5a655LiA5Y+l6Kmx6Kyb5a6M77yM5bel5L2c5piv5bCN55qE77yM5LiN5bel5L2c5piv572q44CCCgo+IHdvcmsgaXMgZ29vZCwgbm90IHRvIHdvcmsgaXMgZXZpbC4KPgo+IOW3peS9nOaYr+WlveeahO+8jOS4jeW3peS9nOaYr+aDoeeahOOAgu+8iOesrCA1IOmgge+8iQoKQmF1bWFuIOaKiuWug+eVtuaIkOW3pealreWMluaXqeacn+eahOS4gOWAi+eZvOaYju+8jOacieW5tOS7o++8jOacieaOqOmKt+eahOS6uuOAguaOqOmKt+eahOeQhueUseaYr+eVtuaZguWkmuaVuOS6uuS4jeaDs+mAsuW3peW7oO+8jOW+nuW3peWMoOiuiuaIkOW3peW7oOW3peS6uueahOS6uu+8jOmChOW4tuiRl+WJjeePvuS7o+mCo+eoruWBmuWIsOWkoOeUqOWwseWBnOeahOaJi+iXnee/kuaFo+OAguWwjeW3peW7oOS4u+S+huiqqumAmeaYr+aDoee/ku+8jOaJgOS7peeVtuaZgueahOmWi+aYjui8v+irluS4jeeuoeWcqOWIpeeahOS6i+S4iuaAjum6vOWQte+8jOmDveWQjOaEj+WPq+OAjOmWkuS6uuOAjeWOu+W3peS9nOS4jeWPquaYr+e2k+a/n+S7u+WLme+8jOS5n+aYr+mBk+W+t+S7u+WLme+8iOesrCAxMCDpoIHvvInjgIIKCkJlbnRoYW0g5piv5pu46KOh6JGX5aKo5pyA5aSa55qE5LiA5L2N44CC5LuW5oqK56qu5Lq65Y+r5YGa5Lq65Y+j6KOh55qE44CM5bui5paZ44CN77yIdGhlICdyZWZ1c2UnIG9yIHRoZSAnZHJvc3Mn77yJ77yM5Li75by15oqK5LuW5YCR5pS26YCy5r+f6LKn6Zmi77yI56ysIDEzIOmgge+8ie+8m+S7lueahOW4jOacm+S4jeaUvuWcqOWfuemkiumBuOaTh+iAheeahOe+juW+t++8jOiAjOaUvuWcqOiuk+mBuOaTh+iuiuW+l+WWrue0lO+8jOaIluiAheS5vuiEhuaykuaciemBuOaTh++8iOesrCAxNSDpoIHvvInjgIIKCuWItuW6puS4iueahOWBmuazleaYr+aLv+aOiemBuOaTh+OAgjE4MzAg5bm05Luj55qE5r+f6LKn5rOV5oqK5pWR5r+f5bm+5LmO5YWo6YOo5pS26YCyIHdvcmtob3VzZe+8iOa/n+iyp+mZou+8ie+8jOmZouWkluS4jeaVkea/n+OAgumZouWFp+eahOeUn+a0u+aMiSBsZXNzIGVsaWdpYmlsaXR5IOWOn+WJh+ioreioiO+8jOmgmOaVkea/n+eahOS6uuimgemBjuW+l+avlOacgOeqrueahOW3peS6uumChOW3ru+8iOesrCAxMiDpoIHvvInjgILpgJnmqKPkuIDmr5TvvIzlt6Xlu6DnmoTlt6XmmYLot5/lt6XpoK3nnIvotbfkvoblsLHlg4/oh6rnlLHjgILlt6Xos4fntq3mjIHlnKjliZvlpb3mtLvliLDmmI7lpKnnmoTmsLTmupbvvIjnrKwgMTUg6aCB77yJ44CCQmF1bWFuIOiqquW3peS9nOWAq+eQhuWwjeiiq+aOqOmKt+eahOmCo+S4gOaWueecn+ato+eahOaEj+aAne+8jOaYr+S6pOWHuuiHqueUse+8iHN1cnJlbmRlciBvZiBmcmVlZG9t77yM56ysIDcg6aCB77yJ44CCCgrlt6Xlu6DopoHnmoTkuZ/lj6rmnInkurrnmoTkuIDpg6jliIbjgIJXZXJuZXIgU29tYmFydCDnmoTorJvms5XmmK/mlrDnmoTlt6Xlu6Dns7vntbHpnIDopoHnmoTmmK/jgIzpg6jliIbnmoTkurrjgI3vvIzkuIDlgIvopIfpm5zmqZ/lmajoo6HmspLmnInpnYjprYLnmoTlsI/ovKrlrZDvvIzkurrnmoToiIjotqPot5/pm4Tlv4Ppg73miJDkuobmspLnlKjnmoTpg6jliIbvvIjnrKwgNyDpoIHvvInjgIJCYXVtYW4g5YCfIEZvdWNhdWx0IOeahCBwYW5vcHRpY29uIOiqquW3peW7oOaYr+ePvuS7o+ekvuacg+eahOimj+iok+apn+ani++8m+i3n+Wug+S4puWIl+eahOaYr+W+teWFte+8jOWFqeiAheW+jOS+humDvei3n+a2iOiyu+ekvuacg+eahOmcgOimgeWQiOS4jeS+hu+8iOesrCAyNSDpoIHvvInjgILlt6Xlu6DnrqHkuI3liLDnmoTkurrvvIznlLHniLbmrIrlrrbluq3mjqXmiYvvvIzku6XjgIzppIrlrrbnmoTjgI3nlLfkurrngrrntZXlsI3nmoTkuLvkurrvvIxCYXVtYW4g6Kqq5a6j5o+a5bel5L2c5YCr55CG55qE5Lq66YCa5bi45Lmf5pu/5a625bqt6Kqq6Kmx77yI56ysIDE4IOmgge+8ieOAggoK5bel5L2c5YCr55CG6YKE5oqK44CM6IO95YGa5LuA6bq844CN5o6S5Zyo44CM6ZyA6KaB5YGa5LuA6bq844CN5YmN6Z2i44CC55Sf55Si6Lef6ZyA6KaB5b6e5q2k5YiG6ZaL77yM5pa85piv5pyJ5LqG44CM54K65oiQ6ZW36ICM5oiQ6ZW344CN44CCCgrnq6DmnKvorJvnvo7lnIvjgILnvo7lnIvotbDlj6bkuIDmop3ot6/vvIznlKjnianos6roqpjlm6DoqqrmnI3lt6XkurrvvIzlgZrlpJros7rlpJrjgILogbLmnJvplovlp4vnnIvolqros4flt67ot53vvIzli6TkuI3li6Tli57mspLkurrlnKjmhI/jgILkurrnmoTli5XmqZ/ot5/lsI3oh6rnlLHnmoTmuLTmnJvlvp7mraTovYnliLDmtojosrvpgqPpgorvvIzpgJnmmK/nrKzkuoznq6DnmoTlhaXlj6PjgIIKCiMjIyDkuozjgIHlvp7lt6XkvZzlgKvnkIbliLDmtojosrvnvo7lrbgKCua2iOiyu+aEj+WRs+iRl+avgOWjnuOAguiiq+a2iOiyu+eahOadseilv+imgeWYm+a2iOWkse+8jOimgeWYm+WkseWOu+WQuOW8leWKm++8jOaJgOS7pea2iOiyu+iAheekvuacg+imgeeahOaYr+S4jeaWt+iiq+WWmui1t+OAgeiAjOS4lOeri+WIu+a7v+i2s+eahOassuacm+OAgumAmeaoo+eahOekvuacg+S4jeacg+aKiua2iOiyu+S/oeiyuOWinuWKoOeVtuaIkOWjnua2iOaBr++8jOWPjeiAjOeVtuaIkOaZr+awo+W+gOWlveeahOaWueWQkei1sOeahOioiuiZn++8jOS5n+iBveS4jemAsuW7tuW+jOa7v+i2s+eahOWRvOexsu+8iOesrCAzMSDpoIHvvInjgIJHZW9yZ2UgU3RlaW5lciDlvaLlrrnmlofljJbnlKLlk4HooqvoqK3oqIjmiJDjgIzmnIDlpKfnmoTooZ3mk4rjgIHnq4vliLvpgY7mmYLjgI3vvIgnbWF4aW1hbCBpbXBhY3QgYW5kIGluc3RhbnQgb2Jzb2xlc2NlbmNlJ++8jOesrCAyOCDpoIHvvInjgIJSaWNhcmRvIFBldHJlbGxhIOeci+WIsOeahOWFqOeQg+i2qOWLouaYr+e4ruefreeUouWTgeWjveWRve+8jOS5n+e4ruefreW3peS9nOeahOWjveWRve+8muiHqOaZgue0hOOAgeefremAseacn+OAgeS4jeeiuuWumu+8iOesrCAyOCDpoIHvvInjgIIKCuW3peS9nOacrOi6q+S5n+iiq+aLv+e+juWtuOS+huipleWDueOAguWlveW3peS9nOimgeaciei2o+OAgeimgeacieWJtemAoOWKm+OAgeimgeWDj+eOqeOAguaciSB2b2NhdGlvbiDnmoTlt6XkvZzorormiJDlsJHmlbjkurrnmoTnibnmrIrvvIzlhbbku5bkurrlj6rog73lvp7lsI/oqqrot5/pgKPnuozliofoo6HplpPmjqXpq5TpqZfjgILlt6Xmpa3npL7mnIPpnaDlgKvnkIbmlbTlkIjkurrvvIzmtojosrvnpL7mnIPpnaDnvo7lrbjmlbTlkIjkurrvvIzmiYDku6XpoafllY/jgIHlu6PlkYrot5/lkITnqK7jgIzprZTms5XjgI3llYblk4HoiIjnm5vjgIIKCumCo+eqruS6uuWcqOmAmeijoeaYr+S7gOm6vO+8n+S4jeWQiOagvOeahOa2iOiyu+iAhe+8jGZsYXdlZCBjb25zdW1lcnPjgILku5blgJHpgZXlj43nmoTopo/nr4TmmK/mtojosrvog73lipvnmoTopo/nr4TvvIzogIzkuI3mmK/lsLHmpa3opo/nr4TjgIIKCj4gQW5kIHNvIHRoZSBwb29yIG9mIGEgY29uc3VtZXIgc29jaWV0eSBhcmUgc29jaWFsbHkgZGVmaW5lZCwgYW5kIHNlbGYtZGVmaW5lZCwgZmlyc3QgYW5kIGZvcmVtb3N0IGFzIGJsZW1pc2hlZCwgZGVmZWN0aXZlLCBmYXVsdHkgYW5kIGRlZmljaWVudCDigJMgaW4gb3RoZXIgd29yZHMsIGluYWRlcXVhdGUgY29uc3VtZXJzCj4KPiDmiYDku6XmtojosrvnpL7mnIPnmoTnqq7kurrvvIzlnKjnpL7mnIPnnLzkuK3jgIHlnKjoh6rlt7HnnLzkuK3vvIzpppblhYjmmK/mnInnkZXnlrXjgIHmnInnvLrpmbfjgIHkuI3lkIjmoLzjgIHkuI3otrPnmoTkurrvvIzmj5vlj6XoqbHoqqrvvIzmmK/kuI3lpKDmoLznmoTmtojosrvogIXjgILvvIjnrKwgMzgg6aCB77yJCgrlhanmrrXoi7HlnIvmlbjlrZfjgILmn7TlpZHniL7ln7fmlL/mnJ/plpPvvIzjgIzmiYDlvpfosqfnqq7jgI3kurrlj6PnmoTmr5Tkvovlop7liqDlsIfov5Hlha3miJDjgILoi7HlnIvlm5vliIbkuYvkuIDnmoTogIHkurrmtLvlnKjosqfnqq7oo6HvvIzmmK/nvqnlpKfliKnnmoTkupTlgI3jgIHmhJvniL7omK3nmoTkuInlgI3vvJvkupTliIbkuYvkuIDnmoTlsI/lranosqfnqq7vvIzmmK/lj7DngaPot5/nvqnlpKfliKnnmoTlhanlgI3jgIHoiqzomK3nmoTlha3lgI3vvIjnrKwgNDEg6aCB77yJ44CCCgrlj6blpJblhanku7bkuovjgIJKZXJlbXkgU2VhYnJvb2sg55qE6KeA5a+f6KKr5byV6YCy5L6G77yM56qu5Lq655qE6LKn56qu5Zyo57aT5r+f6KGw6YCA5pmC5Yqg5YqH77yM5Zyo57aT5r+f5oiQ6ZW35pmC5Lmf5Yqg5YqH77yM5Zug54K65LuW5YCR5rS75Zyo5LiA5YCL54Wn5pyJ6Yyi5Lq655qE5Yip55uK5omT6YCg55qE5LiW55WM6KOh77yI56ysIDQxIOmgge+8ieOAgumChOacieeEoeiBiuOAgua2iOiyu+S4lueVjOWuueS4jeS4i+eEoeiBiu+8jOa2iOiyu+aWh+WMluS4gOW/g+imgea2iOa7heWug++8jOWPr+aYr+eqruS6uuacgOW4uOaKseaAqOeahOWwseaYr+OAjOaykuS6i+WBmuOAje+8iOesrCAzOSDpoIHvvInjgIIKCiMjIOesrOS6jOmDqOS7vQoKIyMjIOS4ieOAgeemj+WIqeWci+WutueahOiIiOihsAoKQmV2ZXJpZGdlIOeVtuW5tOe1puemj+WIqeWci+WutueahOebruaomeaYr+iuk+S6uuOAjOWFjeaWvOWMseS5j++8jOS5n+WFjeaWvOWwjeWMseS5j+eahOaBkOaHvOOAjeOAgkJhdW1hbiDllY/nmoTmmK/lroPngrrku4DpurzoiIjotbfvvIzlvozkvobngrrku4DpurzlnKjkuozkuInljYHlubTkuYvplpPlpLHljrvmlK/mjIHjgIIKCuiIiOi1t+eahOeQhueUseacieWlveW5vuWAi+WQjOaZguaIkOeri+OAguaZr+awo+W+queSsOS4gOS+hu+8jOizh+acrOS4u+e+qee2k+a/n+mcgOimgeaUv+ayu+W5q+W/meaJjeiDveW6pumBju+8m+aciee1hOe5lOeahOWLnuW3peWQjOaoo+mcgOimgeaUv+ayu+W5q+W/meOAguWci+Wutuabv+izh+acrOe2reaMgeS4gOaUr+maqOaZguiDveeUqOeahOW+jOWCmeWLnuWLleWKm++8jOS7mOaVmeiCsuOAgemGq+eZguOAgeS9j+aIv+OAguWug+e4ruWwj+S4jeW5s+etie+8jOWQjOaZguS5n+iuk+S4jeW5s+etieeahOWOn+WJh+iiq+aOpeWPl+OAguWwjeizh+acrOWutuS+huiqqu+8jOemj+WIqeWci+Wutuiuk+W3peS6uuaOpeWPl+imj+WJh++8jOavlOe0lOmdoOW8t+WItuS+v+WunOOAggoK5pmu6YGN5oCn6Lef6YG45pOH5oCn5piv6YCZ56ug55qE5Li76KaB5Y2A5YiG44CC5pmu6YGN56aP5Yip5Lq65Lq65pyJ5Lu977yM5YOP5YGl5L+d44CC6YG45pOH5oCn56aP5Yip6KaB57aT6YGO6LOH55Si6Kq/5p+l77yIbWVhbnMgdGVzdO+8ie+8jOeUs+iri+eahOS6uuS6pOWHuuaUtuWFpei3n+WtmOasvu+8jOitieaYjuiHquW3seWkoOeqru+8jOWvqeaguOeahOS6uuWGjeaxuuWumue1puaIluS4jee1puOAgee1pueahOmHkemhjeOAgkJhdW1hbiDoqqrpgJnlpZfnqIvluo/mnKzouqvlsLHmmK/nvp7ovrHvvIzlm6DngrrnlLPoq4vnmoTkurrlvpflhYjlkJHpmYznlJ/kurrmlKTplovoh6rlt7HmnInlpJrnqq7vvIznhLblvoznrYnliKXkurroo4HlrprntabkuI3ntabvvIzmspLmnInliKXnmoTnlLPoq4vnrqHpgZPjgILogIzkuJTlroPmiornpL7mnIPliIfmiJDku5jpjKLnmoTkurrot5/poJjpjKLnmoTkurrjgILpoJjnmoTkurrlsJHjgIHmspLmnInmlL/msrvku73ph4/vvIzmlrzmmK/liqDnqIXorormiJDmlL/lrqLmnIDkuI3mlaLnorDnmoTpoYznm67jgILnvo7lnIvmnInkuIDlj6XoqbHnuL3ntZDpgJnlgIvpgo/ovK/vvIwncHJvZ3JhbW1lcyBmb3IgdGhlIHBvb3IgYXJlIHBvb3IgcHJvZ3JhbW1lcyfvvIzntabnqq7kurrnmoTmlrnmoYjpg73mmK/ns5/ns5XnmoTmlrnmoYjvvIjnrKwgNTcg6aCB77yJ44CCCgpCYXVtYW4g6KqN54K656aP5Yip5ZyL5a6255qE6KGw5pWX77yM5paw6Ieq55Sx5Li7576p6YCZ6aGe5oSP6K2Y5b2i5oWL5Y+q5piv6KGo6Z2i77yM5bqV5LiL5piv6LOH5pys6YKj6YKK55m855Sf55qE5LqL44CC6LOH5pys6K6K5b6X6IO96Leo5ZyL56e75YuV77yM5YWs5Y+45pS555So6IKh5YO56KGh6YeP77yM5bel5bug5pCs5Y675rKS5pyJ56aP5Yip5aOT5Yqb55qE5ZyL5a6277yM6ZuH5Li75LiN5YaN6ZyA6KaB5ZyL5a625pu/5LuW57at5oyB5b6M5YKZ5Yue5YuV5Yqb77yM5Zug54K65aSa6aSY55qE5Yue5YuV5Yqb5Y+v6IO95YaN5Lmf5LiN5pyD6K6K5Zue5ZWG5ZOB44CC56aP5Yip5ZyL5a625aSx5Y675LqG6ZuH5Li76YCZ5LiA6YKK55qE55So6JmV44CCCgrjgIzlv4Pmu7/mhI/otrPnmoTlpKflpJrmlbjvvJ/jgI3pgJnkuIDnr4DorJvlj6bkuIDlgIvovYnmipjjgILnpo/liKnlnIvlrrbnnJ/nmoTlgZrliLDkuoblroPopoHlgZrnmoTkuovvvIzmlZnlh7rkuIDmibnmnInmlZnogrLjgIHlgaXlurfjgIHmnInoh6rkv6HjgIHog73oh6rnq4vnmoTkurrvvIzpgJnmibnkurrkuI3lho3pnIDopoHlroPvvIzkuZ/lsLHkuI3lho3mlK/mjIHlroPjgILnvo7lnIvnmoQgYWZmaXJtYXRpdmUgYWN0aW9uIOaYr+S+i+WtkO+8jEJhdW1hbiDoqqrlroPlnKjlm5vliIbkuYvkuIDlgIvkuJbntIDoo6HlgZrliLDkuobot5/npo/liKnlnIvlrrblibXnq4vogIXkuIDmqKPnmoTnm67mqJnvvIzorpPoh6rlt7HjgIzmspLkuovlj6/lgZrjgI3vvIgnd29ya2VkIGl0c2VsZiBvdXQgb2YgYSBqb2In77yJ77yb5bi26aCt5Y+N5bCNIGFmZmlybWF0aXZlIGFjdGlvbiDnmoQgV2FyZCBDb25uZXJsee+8jOWwseaYr+S4gOS9jeaciemMoueahOWKoOW3num7keS6uuWVhuS6uu+8jOS7luWcqOi2iuS+hui2iuWkmueahOm7keS6uuS4reeUouijoeW+l+WIsOWFrOmWi+aIlum7mOm7mOeahOaUr+aMge+8iOesrCA2MCDpoIHvvInjgILpgJnkuIDnr4DnmoTmqJnpoYzmmK/jgIzmi5voh7Tmr4Dmu4XnmoTmiJDlip/jgI3jgIIKCiMjIyDlm5vjgIHlt6XkvZzlgKvnkIboiIfmlrDosqfpmo7ntJoKCumAmeeroOWFiOWIhuWumuWxheiAhei3n+a4uOeJp+iAhe+8jOizh+acrOiDvei1sO+8jOWLnuW3pei1sOS4jeS6huOAgkJhdW1hbiDnlKggUm9iZXJ0IFJlaWNoIOeahOWbm+mhnuW3peS9nOS+hueci+iqsOacgOWNsemaqu+8mnN5bWJvbGljIGFuYWx5c3Rz77yI55m85piO44CB5buj5ZGK44CB5o6o6Yq355qE5Lq677yJ44CB5pWZ6IKy6ICF44CB5raI6LK75biC5aC055qE5pyN5YuZ5qWt77yM6LefIHJvdXRpbmUgd29ya2Vyc++8iOi2heW4guaUtumKgOmAmemhnu+8ieOAguacgOW+jOS4gOmhnuacgOWuueaYk+aJvuWIsOW3peS9nO+8jOS5n+acgOWuueaYk+iiq+aPm+aOie+8iOesrCA2NOKAkzY2IOmgge+8ieOAgumVt+acn+mXnOS/guWcqOW9iOaAp+mrlOWItuijoeeul+iyoOaTlO+8jOeyvuiLseeahOeUn+a0u+WDjyBIb3VkaW5pIOeahOmAg+iEq+ihk++8jOWGjee3iueahOexoOWtkOOAgeWGjeeyvuW3p+eahOmOlumDveiEq+W+l+WHuuWOu++8iOesrCA2OCDpoIHvvInjgIIKCuesrOS6jOevgOism+OAjOWksealreOAjeaAjum6vOiuiuaIkOOAjOmBjuWJqeOAjeOAguOAjOWksealreOAjemAmeWAi+ipnumgkOioreacieW3peS9nOaJjeato+W4uO+8jOWksealreaYr+aaq+aZgueahOS4jeato+W4uO+8jOaZr+awo+WbnuS+huWwseWbnuWOu+OAguOAjOmBjuWJqeOAje+8iHJlZHVuZGFuY3nvvInmspLmnInlm57ljrvpgJnlm57kuovjgILkvIHmpa3nj77lnKjnmoTpgLLmraXnrYnmlrzoo4Hlk6HvvIznlJ/nlKLlipvot5/okZfpm4fnlKjkurrmlbjkuIvpmY3kuIDotbfmiJDplbfvvJvnrKzkuoznq6DlvJXjgIrph5Hono3mmYLloLHjgIvnmoQgTWFydGluIFdvbGYg566X6YGO77yMMTk3MCDliLAgMTk5NCDlubTvvIzmrZDnm5/nmoTlt6Xmpa3lsLHmpa3mr5Tkvovlvp4gMzAlIOmZjeWIsCAyMCXvvIznvo7lnIvlvp4gMjglIOmZjeWIsCAxNiXvvIjnrKwgMjQg6aCB77yJ44CCCgp1bmRlcmNsYXNzIOmAmeWAi+ipnuaYryBHdW5uYXIgTXlyZGFsIDE5NjMg5bm06YCg55qE77yM5Y6f5oSP5piv6K2m5ZGK5Y675bel5qWt5YyW5pyD6K6T6LaK5L6G6LaK5aSa5Lq65rC46YGg5aSx5qWt44CB5Lmf5rC46YGg5om+5LiN5Yiw5bel5L2c77yM6LW35Zug5LiN5Zyo6YCZ5Lqb5Lq655qE57y66Zm35oiW6YGT5b6355GV55a177yI56ysIDczIOmgge+8ieOAgkJhdW1hbiDoqqogdW5kZXJjbGFzcyDmmK/kuIDlgIvliIbpoZ7kuIrnmoTmsbrlrprvvJvlroPmiorlkITnqK7ljp/lm6DjgIHlkITnqK7omZXlooPnmoTnqq7kurrmlLbpgLLlkIzkuIDlgIvlkI3lrZfvvIzlhbHlkIzpu57lj6rmnInjgIzlsI3lhbbku5bkurrmspLnlKjjgI3jgILmspLnlKjvvIzmiYDku6XljbHpmqrjgIJLZW4gQXVsZXR0YSDnmoTnoJTnqbborpPpgJnlgIvntbHkuIDnmoQgdW5kZXJjbGFzcyDlvaLosaHmm7Tlm7rlrprvvIjnrKwgMTI2IOmggeiou+mHi++8ieOAggoK5bel5bug5LiN5YaN6ZyA6KaB5oqK56qu5Lq66LaV6YCy5Y675LmL5b6M77yM5bel5L2c5YCr55CG6YKE5pyJ5LiA5YCL55So6YCU77yM5bCx5piv55So5L6G5YiG44CM5YC85b6X5bmr55qE56qu5Lq644CN6Lef44CM5LiN5YC85b6X5bmr55qE56qu5Lq644CN77yM5oqK6LKn56qu5oCq5Yiw5b6M6ICF6Ieq5bex6aCt5LiK44CC5Y6f5Y+l5Zyo56ys5LqM54mI56ysIDc3IOmgge+8iFtvbndvcmsg55qE5pGY6YyEXShodHRwczovL29ud29yay5lZHUuYXUvYmliaXRlbS8yMDA1LUJhdW1hbixaeWdtdW50LVdvcmssQ29uc3VtZXJpc20rYW5kK3RoZStOZXcrUG9vci1leGNlcnB0K3AuNzgp5qiZ56ysIDc4IOmgge+8ie+8mgoKPiB0aGUgd29yayBldGhpYyBzdGlsbCBoYXMgYSByb2xlIHRvIHBsYXksIGJ1dCB0aGlzIHRpbWUgYXMgYW4gZWZmZWN0aXZlIG1lYW5zIHRvIHdhc2ggY2xlYW4gYWxsIHRoZSBoYW5kcyBhbmQgY29uc2NpZW5jZXMgaW5zaWRlIHRoZSBhY2NlcHRlZCBib3VuZGFyaWVzIG9mIHNvY2lldHkgb2YgdGhlIGd1aWx0IG9mIGFiYW5kb25pbmcgYSBsYXJnZSBudW1iZXIgb2YgdGhlaXIgZmVsbG93IGNpdGl6ZW5zIHRvIHBlcm1hbmVudCByZWR1bmRhbmN5Lgo+Cj4g5bel5L2c5YCr55CG6YKE5pyJ6KeS6Imy6KaB5omu5ryU77yM6YCZ5qyh5piv5LiA5YCL5pyJ5pWI55qE5bel5YW377yM5oqK56S+5pyD5YWs6KqN6YKK55WM5LmL5YWn5omA5pyJ5Lq655qE5omL6Lef6Imv5b+D6YO95rSX5Lm+5reo77yM5rSX5o6J5LuW5YCR5oqK5LiA5aSn576k5ZCM6IOe5Lif6YCy5rC45LmF6YGO5Ymp55qE572q6LKs44CCCgrnhaflt6XkvZzlgKvnkIbnmoToqqrms5XvvIzkuIDlgIvkurrooqvmsLjkuYXkuJ/lh7rli57li5XluILloLTvvIzmmK/lm6Dngrrku5boh6rlt7HkuI3mg7Plt6XkvZzvvIzmiYDku6Xmiorku5bkuJ/lh7rljrvnmoTnpL7mnIPkuI3mrKDku5bku4DpurzjgIIKCuWGjeS+huaYr+iyp+eqruaAjum6vOiuiuaIkOeKr+e9quOAgua2iOiyu+ekvuacg+eahOe1gum7nue3mui3n+WPg+izveiAheS4gOi1t+W+gOWJjei3ke+8jOebruaomeawuOmBoOmgmOWFiOS4gOatpeOAgueqruS6uuWcqOmAmeijoeiiq+eVtuaIkOaykuiiq+a7v+i2s+eahOa2iOiyu+iAheOAgkJhdW1hbiDovYnov7DnmoTnpL7mnIPmsKPmsJvvvIzmmK/miorpoJjmlZHmv5/nmoTkurrot5/mr5LosqnjgIHlvLfnm5zjgIHmrrrkurrniq/mlL7lnKjkuIDotbfvvJoKCj4gUGVvcGxlIG9uIHdlbGZhcmUgYXJlIHRoZSBuYXR1cmFsIGNhdGNobWVudCBhcmVhIGZvciBjcmltaW5hbCBnYW5ncywgYW5kIGtlZXBpbmcgcGVvcGxlIG9uIHdlbGZhcmUgbWVhbnMgZW5sYXJnaW5nIHRoZSBwb29sIGZyb20gd2hpY2ggdGhlIGNyaW1pbmFscyBhcmUgcmVjcnVpdGVkLgo+Cj4g6aCY5pWR5r+f55qE5Lq65piv54qv572q6ZuG5ZyY5aSp54S255qE5oub5Yuf5rGg77yM6K6T5Lq657m857qM6aCY5pWR5r+f77yM562J5pa85pO05aSn572q54qv55qE5L6G5rqQ44CC77yI56ysIDgyIOmgge+8iQoK57WQ5p6c5piv56qu5Lq65b6e56S+5pyD5pS/562W55qE5ZWP6aGM6K6K5oiQ5YiR5rOV55qE5ZWP6aGM77yMemVybyB0b2xlcmFuY2XjgIHmm7TplbfnmoTliJHmnJ/jgIHmm7TlpJrnm6PnjYTjgIIKCuacgOW+jOS4gOevgOism+eqruS6uuaAjum6vOiiq+mAkOWHuumBk+W+t+e+qeWLmeeahOevhOWcjeOAguOAjOiyp+eqru+8nemjoumkk+OAjemAmeaineetieW8j+aKiuiyp+eqruewoeWMluaIkOmktemjveWwseiDveino+axuueahOWVj+mhjO+8jOWvpumam+S4iuWug+mChOWMheaLrOeWvueXheOAgeaWh+ebsuOAgeWutuW6reegtOeijuOAgeekvuacg+mXnOS/gueTpuino+OAguWFqOeQg+e0hOWFq+WEhOS6uumVt+acn+eHn+mkiuS4jeiJr++8jOe0hOWbm+WNgeWEhOS6uu+8iOS4lueVjOS6uuWPo+S4ieWIhuS5i+S6jO+8ieWcqOiyp+eqruijoe+8jOmAmeaYr+abuOijoeW8leeahCAxOTkwIOW5tOS7o+aVuOWtl++8iOesrCA4NCDpoIHvvInjgILpgZPlvrfnmoTmnKzos6rmmK/lsI3lvLHogIXnmoTosqzku7vooZ3li5XvvIzmiorosqfnqq7lrprnvarvvIzpgJnlgIvooZ3li5XlsLHog73pl5zmjonjgILnqq7kurrkuIDml6bmmK/nvarniq/miJbmvZvlnKjnvarniq/vvIzlsLHkuI3lho3mmK/pgZPlvrfllY/poYzjgIIKCj4gV2hlcmUgZWNvbm9teSBzcGVha3MsIGV0aGljcyBoYWQgYmV0dGVyIGtlZXAgc2lsZW50LiBVbmxlc3MsIG9mIGNvdXJzZSwgaXQgaXMgdGhlIHdvcmsgZXRoaWMKPgo+IOe2k+a/n+mWi+WPo+eahOWcsOaWue+8jOWAq+eQhuacgOWlvemWieWYtOOAgueVtueEtu+8jOW3peS9nOWAq+eQhumZpOWkluOAgu+8iOesrCA4NSDpoIHvvIkKCiMjIOesrOS4iemDqOS7vQoKIyMjIOS6lOOAgeaWsOiyp+majue0mueahOWxleacmwoK5bel5qWt5pmC5Luj5oqK56qu5Lq66YeN5paw5a6a576p5oiQ5Yue5YuV5b6M5YKZ6LuN77yM56mp5a6a5bCx5qWt5piv55CG5oOz77yM5aSx5qWt562J5pa86LKn56qu77yM56qu5Lq66KKr5o6o6YCy5bel5bug77yM5b+F6KaB5pmC6KKr6KaB5rGC5o6l5Y+X5ZG96YGL44CC5oqK56qu5Lq66KiT57e05oiQ5pyq5L6G55qE5bel5Lq677yM5Zyo55W25pmC5pyJ57aT5r+f6Lef5pS/5rK75LiK55qE6YGT55CG44CC5raI6LK756S+5pyD6KOh6YCZ5Lqb6YGT55CG6YO95rKS5LqG77yM57aT5r+f5a245pyD5LqG55So5pu05bCR55qE5Lq66LO65pu05aSa6Yyi77yM56S+5pyD57SA5b6L5pS555Sx5raI6LK75ZOB55qE5ZC45byV5Yqb57at5oyB44CC56qu5Lq65aSx5Y675LqG5L2N572u77yM5rKS5pyJ5L2N572u77yM5bCx5rKS5pyJ5Lq65bCN5LuW5YCR6LKg5pyJ6YGT5b63576p5YuZ44CCCgrmlL/msrvkuIrnmoTmqKPlrZDmmK8gQmlsbCBDbGludG9uIOiqquimgeOAjOe1gue1kOaIkeWAkeaJgOefpemBk+eahOemj+WIqeWci+WutuOAje+8jOWbm+WIhuS5i+S4ieeahOWci+acg+itsOWToeeGseWIh+aUr+aMgeWJiua4m+emj+WIqe+8iOesrCAxMTQg6aCB77yJ44CCQmF1bWFuIOW8lSBQaWVycmUgQm91cmRpZXUg55qE6Kmx77yM5Lq66KaB5YWI5oqK5o+h54++5Zyo5omN6IO95oeJ5bCN5pyq5L6G77yM6ICM5paw6LKn5bCN54++5Zyo5rKS5pyJ5oqK5o+h77yI56ysIDExNSDpoIHvvInjgILmiYDku6Xnqq7kurrnmoToi6bpm6Plvojpm6PljK/miJDlhbHlkIznmoTkuovmpa3vvIzmr4/lgIvkurrlkIToh6rmib/lj5fjgIIKCuabuOijoee1pueahOWHuui3r+acieWFqeaine+8jOWKoOi1t+S+huWPquacieW5vumggeOAguesrOS4gOaineaYryBDbGF1cyBPZmZlIOeahOS4u+W8te+8jOaKiuWAi+S6uueahOaUtuWFpeasiuWIqei3n+Wvpumam+eahOizuumMouiDveWKm+iEq+mJpO+8jOS5n+WwseaYr+WfuuacrOaUtuWFpeOAgkJhdW1hbiDoo5zkuobkuIDmop3vvIzmiorlt6XkvZzot5/li57li5XluILloLTohKvpiaTjgILku5boiInlrrbli5nli57li5XvvIznlLfkurrlh7rploDlt6XkvZzmmYLmiorlhbbku5blv4XopoHnmoTnlJ/mtLvli57li5XnlZnntablrrboo6HnmoTlpbPkurrvvIzpgJnkupvli57li5Xlvp7mraTkuI3lho3ooqvnlbbmiJDlt6XkvZzvvIzlnKjntpPmv5/kuIrnnIvkuI3opovvvJvlt6XkvZzlgKvnkIblkIzmhI/pgJnnqK7mrafoppbvvIzli57li5XluILloLTkuYvlpJbnmoTli57li5XkuIDlvovkuI3nrpfmlbjvvIjnrKwgMTE5IOmgge+8ieOAguesrOS6jOaineaYr+eUqOW3peiXneWAq+eQhu+8iGNyYWZ0IGV0aGlj77yJ5Y+W5Luj5bel5L2c5YCr55CG77yM5L6G5rqQ5pivIFZlYmxlbiDnmoQgaW5zdGluY3Qgb2Ygd29ya21hbnNoaXDvvJoKCj4gaXQgbXV0aWxhdGVzIGh1bWFuIG5hdHVyZSB0byBzdWdnZXN0IHRoYXQgd2l0aG91dCB0aGF0IHByaWNlIHRhZyBodW1hbnMgd291bGQgcHJlZmVyIHRvIHJlbWFpbiBpZGxlIGFuZCBsZXQgdGhlaXIgc2tpbGxzIGFuZCBpbWFnaW5hdGlvbiByb3QgYW5kIHJ1c3QuCj4KPiDoqqrlsJHkuobpgqPlvLXmqJnlg7nniYzvvIzkurrlsLHlr6flj6/plpLokZfvvIzorpPoh6rlt7HnmoTmioDog73ot5/mg7Plg4/lipvniJvmjonjgIHnlJ/pj73vvIzmmK/lsI3kurrmgKfnmoTmr4DlgrfjgILvvIjnrKwgMTIwIOmgge+8iQoK5YWo5pu45pS25ZyoIENvcm5lbGl1cyBDYXN0b3JpYWRpcyDnmoTkuIDlj6Xlm57nrZTvvIzlpKfmhI/mmK/kurrpoZ7mnIPmlLnororvvIzlsLHlg4/lt7LntpPmlLnororpgY7lhankuInmrKHpgqPmqKPvvJvpgJnlj6XnmoToi7Hmlofljp/lj6XmiJHlnKjmkJzlsIvniYfmrrXoo6HmspLnnIvliLDvvIzlj6rnorroqo3kuobnrKwgMTI4IOmggeeahOiou+mHi+W8leeahOaYryBDYXN0b3JpYWRpcyAxOTkwIOW5tOeahCAqTGUgbW9uZGUgbW9yY2Vsw6kq44CCCgojIyDnrKzkuozniYjlpJrnmoTkuIDnq6AKCjIwMDUg5bm056ys5LqM54mI5Zyo56ys5Zub56ug5b6M6Z2i5Yqg5LqG44CIV29yayBhbmQgcmVkdW5kYW5jeSBpbiB0aGUgZ2xvYmFsaXplZCB3b3JsZOOAie+8jOe5geS4reitr+acrOaykuacie+8jDIwMjEg5bm055qE57Ch6auU6YOt5qWg6K2v5pys5pyJ44CC6YCZ5LiA56ug6IO95b6e5Y6f5pu454mH5q6156K66KqN55qE5Y+q5pyJ6Ki76YeL5byV5LqG5ZOq5Lqb5pu477yaSGVybWFuIE1lcml2YWxlIDE4NjEg5bm055qE5q6W5rCR6Kyb56i/44CBTmFvbWkgS2xlaW4g55qEICpObyBMb2dvKuOAgeS4gOevh+ism+OAjOmbtuWuueW/jeOAjeaAjum6vOWCs+WIsOatkOa0sueahOaWh+eroO+8jOi3nyBIZW5yeSBHaXJvdXgg6KuH44CM5YWo55CD6LOH5pys5Li7576p6IiH6aeQ6Ziy5ZyL5a6244CN55qE6KuW5paH77yI56ysIDEyNuKAkzEyNyDpoIHvvInjgILlvp7pgJnkupvoqLvph4vnnIvvvIzpgJnkuIDnq6DmiorjgIzpgY7liannmoTkurrjgI3mlL7liLDlhajnkIPnnIvvvIzlvp7mrpbmsJHlr6vliLDpm7blrrnlv43ot5/nm6PnjYTvvIzntLDnr4DopoHoroDljp/mm7jjgIIKCiMjIOeJiOacrAoK5Y6f5pu45piv6KuW6L+w77yM5pu46KOh55qE5pW45a2X5piv5byV55So55qE77yM5Lul6Iux5ZyL6Lef576O5ZyLIDE5OTAg5bm05Luj55qE6LOH5paZ54K65Li744CCCg==8:["$","div",null,{"id":"root","children":["$","main",null,{"id":"main","className":"reading","children":["$","$L13",null,{"htmlContent":"$14","rawContent":"$15","base64Content":"$16","title":"工作、消費與新貧 Work, Consumerism and the New Poor","createdAt":"2026-11-03T12:15:24.000Z","updatedAt":"$undefined","tags":["book","sociology","bauman"],"altHtmlContent":"$undefined","altTitle":"$undefined","currentLang":"$undefined","altLang":"$undefined","canonicalPath":"$undefined"}]}]}]
